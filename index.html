@@ -3,30 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>cerveja🍺🇧🇬🦧 Wrapped 2026</title>
-  <meta name="description" content="El resumen oficial e interactivo de 2026 del grupo cerveja🍺🇧🇬🦧: 38.171 mensajes, 131 encuestas, lore real y ruleta Carnaval 2027." />
-  <meta name="theme-color" content="#0a0a0f" />
+  <title>cerveja🍺🇧🇬🦧 — Archivo Oficial 2026</title>
+  <meta name="description" content="Resumen oficial de 2026 del grupo cerveja🍺🇧🇬🦧: 38.171 mensajes, 131 encuestas, lore real y ruleta Carnaval 2027." />
+  <meta name="theme-color" content="#111111" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,500&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #07070c;
-      --surface: rgba(255, 255, 255, 0.07);
-      --surface-strong: rgba(255, 255, 255, 0.13);
-      --border: rgba(255, 255, 255, 0.14);
-      --text: #f7f7fb;
-      --muted: rgba(247, 247, 251, 0.68);
-      --accent: #c8ff00;
-      --pink: #ff2e93;
-      --cyan: #00f0ff;
-      --orange: #ff7a00;
-      --violet: #9b5cff;
-      --gold: #ffd43b;
-      --radius: 20px;
-      --font-display: 'Syne', system-ui, sans-serif;
-      --font-sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
-      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --ink: #111111;
+      --paper: #F4EFE6;
+      --white: #FFFDF9;
+      --lime: #D8FF3E;
+      --red: #E5392E;
+      --yellow: #FFD60A;
+      --blue: #1D4ED8;
+      --green: #14532D;
+      --mint: #E5F0E3;
+      --pink: #FF6B9D;
+      --license: #F9D8E0;
+
+      /* Per-slide defaults (overridden by .theme-X) */
+      --s-bg: var(--paper);
+      --s-head-ink: var(--ink);
+      --s-head-muted: #4A4843;
+      --s-accent: var(--lime);
+      --s-accent-ink: var(--ink);
+      --s-bar-track: rgba(17, 17, 17, 0.18);
+      --s-bar-fill: var(--ink);
+      --s-nav-bg: var(--white);
+
+      --font-display: 'Archivo Black', Impact, system-ui, sans-serif;
+      --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+      --border: 2px solid #111111;
+      --shadow: 4px 4px 0 #111111;
+      --shadow-sm: 2px 2px 0 #111111;
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -36,23 +48,22 @@
       padding: 0;
       width: 100%;
       height: 100%;
-      background: var(--bg);
-      color: var(--text);
+      background: #1B1B1B;
+      color: var(--ink);
       font-family: var(--font-sans);
       overflow: hidden;
     }
 
-    /* Desktop ambient backdrop */
-    .ambient-bg {
+    /* Clean architectural desk grid on desktop (ZERO gradients) */
+    .desk-bg {
       position: fixed;
       inset: 0;
       z-index: 0;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(200, 255, 0, 0.14), transparent 45%),
-        radial-gradient(circle at 80% 75%, rgba(255, 46, 147, 0.18), transparent 45%),
-        radial-gradient(circle at 50% 50%, rgba(0, 240, 255, 0.08), transparent 60%),
-        #07070c;
-      transition: background 0.6s ease;
+      background-color: #201F1D;
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px);
+      background-size: 28px 28px;
     }
 
     .app-shell {
@@ -63,133 +74,133 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 0;
     }
 
     .story-frame {
       position: relative;
       width: 100%;
       height: 100%;
-      max-width: 480px;
-      max-height: 100%;
-      background: #10101a;
+      max-width: 470px;
+      background: var(--s-bg);
       display: flex;
       flex-direction: column;
       overflow: hidden;
-      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75);
+      transition: background-color 0.25s ease;
     }
 
     @media (min-width: 540px) {
       .app-shell { padding: 18px; }
       .story-frame {
-        height: min(92vh, 880px);
-        border-radius: 30px;
-        border: 1px solid rgba(255, 255, 255, 0.14);
+        height: min(92vh, 860px);
+        border: 3px solid #111111;
+        border-radius: 18px;
+        box-shadow: 10px 10px 0 #000000;
       }
     }
 
-    /* Story themes */
-    .theme-0 { background: radial-gradient(circle at 85% 15%, #3a4f00 0%, #14170a 45%, #09090f 100%); --accent: #c8ff00; }
-    .theme-1 { background: radial-gradient(circle at 15% 15%, #004e64 0%, #0b1824 50%, #070b12 100%); --accent: #00f0ff; }
-    .theme-2 { background: radial-gradient(circle at 85% 20%, #4b1d7a 0%, #180c29 50%, #0b0714 100%); --accent: #d79bff; }
-    .theme-3 { background: radial-gradient(circle at 20% 20%, #7a1045 0%, #240818 50%, #0f060c 100%); --accent: #ff4da6; }
-    .theme-4 { background: radial-gradient(circle at 80% 15%, #753000 0%, #241005 50%, #0d0806 100%); --accent: #ff922b; }
-    .theme-5 { background: radial-gradient(circle at 20% 15%, #0e4f3c 0%, #09201a 50%, #06100e 100%); --accent: #38f2af; }
-    .theme-6 { background: radial-gradient(circle at 80% 20%, #1d2b8a 0%, #0c1030 50%, #070917 100%); --accent: #5eead4; }
-    .theme-7 { background: radial-gradient(circle at 15% 20%, #6b4e00 0%, #241a06 50%, #0e0b05 100%); --accent: #ffd43b; }
-    .theme-8 { background: radial-gradient(circle at 80% 20%, #8a0f3b 0%, #2a0715 50%, #11050b 100%); --accent: #ff6b9d; }
-    .theme-9 { background: radial-gradient(circle at 50% 10%, #1f4d2e 0%, #0c1f16 50%, #07100c 100%); --accent: #a3ff12; }
-    .theme-10 { background: radial-gradient(circle at 20% 15%, #4a148c 0%, #1a0933 50%, #0b0614 100%); --accent: #ffda47; }
-    .theme-11 { background: radial-gradient(circle at 50% 15%, #5c2400 0%, #220b2e 55%, #090612 100%); --accent: #c8ff00; }
-
-    /* Subtle noise overlay */
-    .story-frame::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      opacity: 0.06;
-      background-image: radial-gradient(rgba(255,255,255,0.6) 1px, transparent 0);
-      background-size: 18px 18px;
-      z-index: 0;
+    /* ============================
+       FLAT EDITORIAL SLIDE THEMES
+       (ZERO GRADIENTS, PURE PRINT)
+    ============================ */
+    /* 0: Portada Zine */
+    .theme-0 { --s-bg: #F4EFE6; --s-head-ink: #111111; --s-head-muted: #494640; --s-accent: #D8FF3E; --s-accent-ink: #111111; --s-bar-track: rgba(17,17,17,0.18); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
+    /* 1: Cifras - Swiss Black */
+    .theme-1 { --s-bg: #121212; --s-head-ink: #F4EFE6; --s-head-muted: #B8B3A8; --s-accent: #D8FF3E; --s-accent-ink: #111111; --s-bar-track: rgba(255,255,255,0.22); --s-bar-fill: #D8FF3E; --s-nav-bg: #121212; }
+    /* 2: Podio - Cobalt Blue */
+    .theme-2 { --s-bg: #1D4ED8; --s-head-ink: #FFFDF9; --s-head-muted: #DBEAFE; --s-accent: #FFD60A; --s-accent-ink: #111111; --s-bar-track: rgba(255,255,255,0.28); --s-bar-fill: #FFD60A; --s-nav-bg: #1D4ED8; }
+    /* 3: Encuestas - Mint Chat Paper */
+    .theme-3 { --s-bg: #E5F0E3; --s-head-ink: #111111; --s-head-muted: #3A4D39; --s-accent: #18A957; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.18); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
+    /* 4: Crónica Negra - Newsprint */
+    .theme-4 { --s-bg: #EFE7D6; --s-head-ink: #111111; --s-head-muted: #4A443A; --s-accent: #E5392E; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.2); --s-bar-fill: #E5392E; --s-nav-bg: #FFFDF9; }
+    /* 5: Academia - Notebook Grid */
+    .theme-5 {
+      --s-bg: #FAF8F2;
+      --s-head-ink: #111111; --s-head-muted: #4B5563; --s-accent: #1D4ED8; --s-accent-ink: #FFFDF9;
+      --s-bar-track: rgba(17,17,17,0.18); --s-bar-fill: #1D4ED8; --s-nav-bg: #FFFDF9;
+      background-image:
+        linear-gradient(to right, rgba(29,78,216,0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(29,78,216,0.08) 1px, transparent 1px);
+      background-size: 20px 20px;
     }
+    /* 6: Era IA & Spotify - Mustard */
+    .theme-6 { --s-bg: #F4B900; --s-head-ink: #111111; --s-head-muted: #3D2F00; --s-accent: #111111; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.22); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
+    /* 7: Exiliados - Highway Forest Green */
+    .theme-7 { --s-bg: #14532D; --s-head-ink: #FFFDF9; --s-head-muted: #D1FAE5; --s-accent: #FFD60A; --s-accent-ink: #111111; --s-bar-track: rgba(255,255,255,0.25); --s-bar-fill: #FFD60A; --s-nav-bg: #14532D; }
+    /* 8: Universo Sergio - Pop Rose */
+    .theme-8 { --s-bg: #FF6B9D; --s-head-ink: #111111; --s-head-muted: #3D0E1E; --s-accent: #FFD60A; --s-accent-ink: #111111; --s-bar-track: rgba(17,17,17,0.22); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
+    /* 9: Cromos - Warm Paper */
+    .theme-9 { --s-bg: #F4EFE6; --s-head-ink: #111111; --s-head-muted: #4A4843; --s-accent: #E5392E; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.18); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
+    /* 10: Trivia - Stark Black + Yellow */
+    .theme-10 { --s-bg: #121212; --s-head-ink: #FFFDF9; --s-head-muted: #BDB8AE; --s-accent: #FFD60A; --s-accent-ink: #111111; --s-bar-track: rgba(255,255,255,0.22); --s-bar-fill: #FFD60A; --s-nav-bg: #121212; }
+    /* 11: Final Ruleta - Acid Lime */
+    .theme-11 { --s-bg: #D8FF3E; --s-head-ink: #111111; --s-head-muted: #2F3806; --s-accent: #111111; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.2); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
 
-    /* Progress bar */
+    /* Progress Bar */
     .progress-bar {
       position: relative;
       z-index: 10;
       display: flex;
-      gap: 5px;
+      gap: 4px;
       padding: 12px 14px 8px;
     }
 
     .progress-seg {
       flex: 1;
-      height: 4px;
-      border-radius: 99px;
-      background: rgba(255, 255, 255, 0.22);
-      overflow: hidden;
+      height: 5px;
+      background: var(--s-bar-track);
       cursor: pointer;
-      transition: transform 0.15s ease;
+      overflow: hidden;
     }
-
-    .progress-seg:hover { transform: scaleY(1.8); }
-
     .progress-fill {
       height: 100%;
       width: 0%;
-      background: var(--accent);
-      border-radius: 99px;
-      transition: width 0.35s ease;
+      background: var(--s-bar-fill);
+      transition: width 0.25s ease;
     }
-
     .progress-seg.done .progress-fill,
-    .progress-seg.active .progress-fill {
-      width: 100%;
-    }
-    .progress-seg.done .progress-fill { opacity: 0.65; }
+    .progress-seg.active .progress-fill { width: 100%; }
+    .progress-seg.done .progress-fill { opacity: 0.5; }
 
-    /* Header bar */
+    /* Top Header */
     .top-meta {
       position: relative;
       z-index: 10;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 2px 16px 10px;
-      font-size: 12px;
-      color: var(--muted);
+      padding: 2px 14px 10px;
     }
 
-    .group-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+    .group-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
       font-weight: 700;
-      color: #fff;
-      background: rgba(255, 255, 255, 0.09);
-      padding: 4px 10px;
-      border-radius: 99px;
-      border: 1px solid rgba(255,255,255,0.12);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: var(--white);
+      color: var(--ink);
+      border: var(--border);
+      padding: 4px 9px;
+      box-shadow: var(--shadow-sm);
     }
 
     .menu-btn {
-      background: rgba(255, 255, 255, 0.09);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      color: #fff;
-      border-radius: 99px;
+      background: var(--white);
+      color: var(--ink);
+      border: var(--border);
       padding: 4px 10px;
-      font-size: 12px;
+      font-size: 11.5px;
+      font-weight: 700;
       font-family: var(--font-mono);
       cursor: pointer;
-      transition: background 0.2s;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.1s;
     }
-    .menu-btn:hover { background: rgba(255, 255, 255, 0.2); }
+    .menu-btn:active { transform: translate(2px, 2px); box-shadow: none; }
 
-    /* Slides viewport */
+    /* Slides Viewport */
     .slides-container {
       position: relative;
-      z-index: 5;
       flex: 1;
       overflow: hidden;
     }
@@ -199,182 +210,221 @@
       inset: 0;
       overflow-y: auto;
       overflow-x: hidden;
-      padding: 6px 18px 24px;
+      padding: 4px 16px 24px;
       display: none;
       flex-direction: column;
-      gap: 14px;
+      gap: 13px;
       scrollbar-width: thin;
-      scrollbar-color: rgba(255,255,255,0.2) transparent;
+      scrollbar-color: rgba(17,17,17,0.35) transparent;
     }
 
     .slide.active {
       display: flex;
-      animation: slideIn 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+      animation: snapIn 0.24s ease-out;
     }
 
-    @keyframes slideIn {
-      from { opacity: 0; transform: translateY(14px) scale(0.985); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
+    @keyframes snapIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Typography */
+    /* Editorial Typography */
+    .slide-head {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
     .kicker {
+      display: inline-block;
+      align-self: flex-start;
       font-family: var(--font-mono);
-      font-size: 11px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
+      font-size: 10.5px;
       font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--s-accent);
+      color: var(--s-accent-ink);
+      border: var(--border);
+      padding: 2px 8px;
     }
 
     h1, h2, h3 {
       margin: 0;
       font-family: var(--font-display);
-      line-height: 1.08;
+      letter-spacing: -0.02em;
+      line-height: 1.03;
+      text-transform: uppercase;
     }
 
-    h1 { font-size: 38px; letter-spacing: -0.02em; }
-    h2 { font-size: 27px; letter-spacing: -0.015em; }
-    h3 { font-size: 17px; }
+    h1 { font-size: 36px; color: var(--s-head-ink); }
+    h2 { font-size: 25px; color: var(--s-head-ink); }
+    h3 { font-size: 15px; color: var(--ink); letter-spacing: -0.01em; }
 
     .lead {
       margin: 0;
-      font-size: 14px;
-      line-height: 1.45;
-      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.42;
+      color: var(--s-head-muted);
+      font-weight: 500;
     }
 
-    /* Cards & Glass */
+    /* Crisp Paper Cards (ZERO blur, ZERO glassmorphism) */
     .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      background: var(--white);
+      color: var(--ink);
+      border: var(--border);
+      border-radius: 8px;
+      padding: 13px;
+      box-shadow: var(--shadow);
     }
 
-    .card-accent {
-      background: linear-gradient(135deg, rgba(255,255,255,0.11), rgba(255,255,255,0.04));
-      border: 1px solid rgba(255,255,255,0.2);
+    .card-flat {
+      background: var(--white);
+      color: var(--ink);
+      border: var(--border);
+      border-radius: 8px;
+      padding: 12px;
     }
 
-    /* Big Hero Cover */
+    .card-yellow { background: #FFF4B8; }
+    .card-lime { background: #EAFF8A; }
+    .card-pink { background: var(--license); }
+    .card-ink { background: #141414; color: #FFFDF9; border: 2px solid #FFFDF9; box-shadow: 4px 4px 0 #D8FF3E; }
+
+    .card p, .card .sub {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.42;
+      color: #373531;
+    }
+
+    /* Portada Poster */
     .cover-wrap {
       flex: 1;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      gap: 16px;
-      padding: 8px 0;
+      gap: 14px;
+      padding: 4px 0;
     }
 
-    .cover-photo-box {
+    .poster-box {
       position: relative;
       width: 100%;
       height: 195px;
-      border-radius: 22px;
+      border: 3px solid #111111;
+      border-radius: 8px;
+      background: #111111;
+      box-shadow: 6px 6px 0 #111111;
       overflow: hidden;
-      border: 1px solid rgba(255,255,255,0.18);
-      background: linear-gradient(135deg, rgba(200,255,0,0.2), rgba(255,46,147,0.22));
       display: flex;
       align-items: center;
       justify-content: center;
     }
+    .poster-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-    .cover-photo-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .img-fallback {
+    .poster-fallback {
       position: absolute;
       inset: 0;
+      background-color: #111111;
+      background-image: radial-gradient(rgba(216,255,62,0.22) 1.5px, transparent 0);
+      background-size: 14px 14px;
+      color: #FFFDF9;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      text-align: center;
+      gap: 8px;
       padding: 16px;
+      text-align: center;
     }
 
-    .big-emojis {
-      font-size: 56px;
-      filter: drop-shadow(0 8px 20px rgba(0,0,0,0.45));
-      animation: floaty 3s ease-in-out infinite;
+    .stamp-ribbon {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: var(--red);
+      color: #FFFDF9;
+      border: 2px solid #111111;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      transform: rotate(3deg);
+      z-index: 3;
     }
 
-    @keyframes floaty {
-      0%, 100% { transform: translateY(0px) rotate(-2deg); }
-      50% { transform: translateY(-8px) rotate(2deg); }
-    }
-
-    .badge-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
-
-    .badge {
+    .chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
       font-family: var(--font-mono);
       font-size: 11px;
-      padding: 5px 10px;
-      border-radius: 99px;
-      background: rgba(255,255,255,0.1);
-      border: 1px solid rgba(255,255,255,0.15);
-      color: #fff;
+      font-weight: 700;
+      padding: 4px 8px;
+      background: var(--white);
+      color: var(--ink);
+      border: var(--border);
+      box-shadow: var(--shadow-sm);
     }
 
-    .cta-btn {
+    /* Tactile Buttons */
+    .btn {
       width: 100%;
-      border: none;
-      border-radius: 16px;
-      padding: 15px 18px;
+      border: var(--border);
+      border-radius: 6px;
+      padding: 13px 16px;
       font-family: var(--font-display);
-      font-size: 17px;
-      font-weight: 800;
-      background: var(--accent);
-      color: #0b0b12;
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      background: var(--s-accent);
+      color: var(--s-accent-ink);
+      box-shadow: var(--shadow);
       cursor: pointer;
-      box-shadow: 0 10px 28px rgba(0,0,0,0.35);
-      transition: transform 0.16s ease, filter 0.16s ease;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
     }
-    .cta-btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
-    .cta-btn:active { transform: scale(0.98); }
+    .btn:hover:not(:disabled) { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 #111111; }
+    .btn:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #111111; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-dark { background: #111111; color: #FFFDF9; }
+    .btn-lime { background: var(--lime); color: #111111; }
+    .btn-yellow { background: var(--yellow); color: #111111; }
+    .btn-red { background: var(--red); color: #FFFDF9; }
 
-    /* Stat grids */
+    /* Stat Grid */
     .stat-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 10px;
     }
 
-    .stat-box {
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.13);
-      border-radius: 16px;
-      padding: 12px;
+    .stat-tile {
+      border: var(--border);
+      border-radius: 8px;
+      padding: 11px;
+      box-shadow: var(--shadow);
+      color: var(--ink);
     }
+    .stat-tile.t1 { background: #D8FF3E; }
+    .stat-tile.t2 { background: #FFFDF9; }
+    .stat-tile.t3 { background: #FFD60A; }
+    .stat-tile.t4 { background: #93C5FD; }
 
     .stat-num {
       font-family: var(--font-display);
-      font-size: 28px;
-      font-weight: 800;
-      color: var(--accent);
-      line-height: 1.05;
+      font-size: 27px;
+      line-height: 1;
+      color: var(--ink);
+    }
+    .stat-lbl {
+      font-size: 11.5px;
+      line-height: 1.28;
+      margin-top: 5px;
+      color: #222;
+      font-weight: 500;
     }
 
-    .stat-label {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 4px;
-      line-height: 1.25;
-    }
-
-    /* Tabs / Pills */
+    /* Tabs */
     .tabs {
       display: flex;
       gap: 6px;
@@ -382,33 +432,38 @@
     }
 
     .tab-btn {
-      border: 1px solid rgba(255,255,255,0.16);
-      background: rgba(255,255,255,0.06);
-      color: var(--muted);
-      border-radius: 99px;
-      padding: 6px 12px;
+      border: var(--border);
+      border-radius: 4px;
+      background: var(--white);
+      color: var(--ink);
+      padding: 5px 10px;
       font-size: 12px;
       font-weight: 700;
-      font-family: var(--font-sans);
+      font-family: var(--font-mono);
       cursor: pointer;
-      transition: all 0.2s ease;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.1s;
     }
-
+    .tab-btn:active { transform: translate(1px, 1px); box-shadow: none; }
     .tab-btn.active {
-      background: var(--accent);
-      color: #09090f;
-      border-color: var(--accent);
+      background: #111111;
+      color: #FFFDF9;
+    }
+    .theme-1 .tab-btn.active,
+    .theme-10 .tab-btn.active {
+      background: #D8FF3E;
+      color: #111111;
     }
 
-    /* Mini Bar Chart */
+    /* Bar Chart (Flat Swiss Style) */
     .mini-chart {
       display: flex;
       align-items: flex-end;
-      gap: 5px;
-      height: 125px;
-      padding-top: 16px;
+      gap: 4px;
+      height: 126px;
+      padding-top: 14px;
+      border-bottom: 2px solid #111111;
     }
-
     .chart-col {
       flex: 1;
       display: flex;
@@ -418,119 +473,251 @@
       justify-content: flex-end;
       gap: 4px;
     }
-
     .chart-bar {
       width: 100%;
-      border-radius: 6px 6px 2px 2px;
-      background: rgba(255,255,255,0.22);
-      transition: height 0.45s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s;
-      min-height: 4px;
-      position: relative;
+      background: #111111;
+      border: 1.5px solid #111111;
+      border-bottom: none;
+      min-height: 5px;
+      transition: height 0.35s ease;
+    }
+    .chart-bar.peak { background: var(--red); }
+    .chart-lbl {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--ink);
+      padding-bottom: 2px;
     }
 
-    .chart-bar.peak { background: var(--accent); box-shadow: 0 0 14px rgba(0,240,255,0.4); }
-    .chart-lbl { font-family: var(--font-mono); font-size: 9px; color: var(--muted); }
-
-    /* Ranking bars */
+    /* Leaderboard Bars */
     .rank-list { display: flex; flex-direction: column; gap: 7px; }
     .rank-row {
       display: grid;
-      grid-template-columns: 24px 1fr auto;
+      grid-template-columns: 28px 1fr auto;
       align-items: center;
       gap: 8px;
-      font-size: 13px;
+      font-size: 12.5px;
     }
-    .rank-pos { font-family: var(--font-mono); font-size: 11px; color: var(--muted); text-align: center; }
+    .rank-pos {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      background: #ECE7DC;
+      border: 1.5px solid #111;
+      text-align: center;
+      padding: 2px 0;
+    }
+    .rank-pos.top1 { background: var(--yellow); }
     .rank-mid { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
     .rank-name { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .rank-track { width: 100%; height: 7px; border-radius: 99px; background: rgba(255,255,255,0.1); overflow: hidden; }
-    .rank-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--accent), #fff); }
-    .rank-val { font-family: var(--font-mono); font-size: 11px; color: var(--accent); font-weight: 700; }
+    .rank-track {
+      width: 100%;
+      height: 8px;
+      background: #ECE7DC;
+      border: 1.5px solid #111111;
+    }
+    .rank-fill { height: 100%; background: #1D4ED8; }
+    .rank-row:first-child .rank-fill { background: var(--red); }
+    .rank-val { font-family: var(--font-mono); font-size: 11.5px; font-weight: 700; color: #111; }
 
-    /* Interactive Poll */
+    /* WhatsApp Print Poll */
     .poll-opt {
       position: relative;
       width: 100%;
       text-align: left;
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.16);
-      color: #fff;
-      border-radius: 14px;
-      padding: 12px 14px;
+      background: #F7F5F0;
+      border: var(--border);
+      border-radius: 6px;
+      color: var(--ink);
+      padding: 11px 12px;
       font-family: var(--font-sans);
-      font-size: 14px;
-      font-weight: 600;
+      font-size: 13.5px;
+      font-weight: 700;
       cursor: pointer;
       overflow: hidden;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
-      transition: border-color 0.2s, transform 0.15s;
+      gap: 8px;
     }
-    .poll-opt:hover { border-color: var(--accent); }
-    .poll-opt:active { transform: scale(0.99); }
+    .poll-opt:hover { background: #EFECE3; }
     .poll-opt .poll-bar {
       position: absolute;
       left: 0; top: 0; bottom: 0;
       width: 0%;
-      background: rgba(255, 77, 166, 0.28);
-      transition: width 0.5s ease;
+      background: #C6F6D5;
+      border-right: 0px solid #111;
+      transition: width 0.4s ease;
       z-index: 0;
     }
-    .poll-opt.selected { border-color: var(--accent); }
-    .poll-opt.selected .poll-bar { background: rgba(255, 77, 166, 0.45); }
+    .poll-opt.voted .poll-bar { border-right: 2px solid #111; }
+    .poll-opt.selected .poll-bar { background: var(--yellow); }
     .poll-opt span { position: relative; z-index: 1; }
-    .poll-pct { font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
+    .poll-pct { font-family: var(--font-mono); font-size: 12px; font-weight: 700; }
 
-    /* Timeline items */
+    /* Newspaper Masthead (Slide 4) */
+    .news-masthead {
+      border-top: 3px solid #111;
+      border-bottom: 3px double #111;
+      padding: 6px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
     .timeline { display: flex; flex-direction: column; gap: 10px; }
     .tl-item {
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-left: 3px solid var(--accent);
-      border-radius: 14px;
-      padding: 11px 12px;
+      background: var(--white);
+      border: var(--border);
+      border-left: 6px solid var(--red);
+      border-radius: 6px;
+      padding: 10px 12px;
+      box-shadow: var(--shadow-sm);
     }
     .tl-date {
       font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--accent);
+      font-size: 10.5px;
       font-weight: 700;
-      margin-bottom: 3px;
+      color: var(--red);
+      text-transform: uppercase;
+      margin-bottom: 2px;
     }
-    .tl-title { font-weight: 700; font-size: 14px; margin-bottom: 3px; }
-    .tl-desc { font-size: 12.5px; color: var(--muted); line-height: 1.4; }
+    .tl-title { font-family: var(--font-display); font-size: 14.5px; text-transform: uppercase; margin-bottom: 3px; }
+    .tl-desc { font-size: 12.5px; color: #333; line-height: 1.4; }
 
-    /* Report card */
+    /* Report Card (Slide 5) */
+    .report-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 2px solid #111;
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .stamp-box {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      border: 2px solid var(--red);
+      color: var(--red);
+      padding: 3px 6px;
+      transform: rotate(-4deg);
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
     .grade-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 8px 0;
-      border-bottom: 1px dashed rgba(255,255,255,0.12);
+      padding: 7px 0;
+      border-bottom: 1.5px dashed #BDB8AE;
       gap: 8px;
+      font-size: 13px;
     }
     .grade-row:last-child { border-bottom: none; }
-    .grade-pill {
+    .grade-badge {
       font-family: var(--font-mono);
       font-weight: 700;
-      font-size: 13px;
-      padding: 4px 9px;
-      border-radius: 8px;
-      background: rgba(255, 69, 58, 0.2);
-      color: #ff8a80;
+      font-size: 12px;
+      padding: 3px 8px;
+      border: 1.5px solid #111;
+      background: #FFD6D6;
+      color: #991B1B;
       white-space: nowrap;
     }
-    .grade-pill.pass { background: rgba(56, 242, 175, 0.2); color: #38f2af; }
+    .grade-badge.pass { background: #D8FF3E; color: #111111; }
 
-    /* Sergio Arena */
+    /* Optional Photo Strip */
+    .photo-strip {
+      position: relative;
+      width: 100%;
+      height: 112px;
+      border: var(--border);
+      border-radius: 6px;
+      background: #111111;
+      color: #FFFDF9;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .photo-strip img { width: 100%; height: 100%; object-fit: cover; }
+    .strip-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      background: #181818;
+    }
+
+    /* Highway Sign & Driver License (Slide 7) */
+    .road-sign {
+      background: #FFFDF9;
+      border: 3px solid #111;
+      border-radius: 8px;
+      padding: 13px;
+      box-shadow: 5px 5px 0 #0B2E19;
+    }
+    .license-card {
+      background: var(--license);
+      border: 2px solid #111;
+      border-radius: 8px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+    }
+    .license-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #111;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .eu-flag {
+      background: #1D4ED8;
+      color: #FFD60A;
+      border: 1.5px solid #111;
+      padding: 1px 6px;
+      font-weight: 700;
+    }
+
+    /* Sergio Arena (Slide 8) */
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      text-decoration: none;
+      padding: 13px 14px;
+      border: var(--border);
+      border-radius: 6px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      text-transform: uppercase;
+      background: #111111;
+      color: var(--yellow);
+      box-shadow: var(--shadow);
+    }
+
     .arena-box {
       position: relative;
-      min-height: 118px;
-      background: rgba(0,0,0,0.28);
-      border: 1px dashed rgba(255, 107, 157, 0.45);
-      border-radius: 16px;
+      min-height: 120px;
+      background: #FFFDF9;
+      border: 2px dashed #111111;
+      border-radius: 8px;
       padding: 14px;
       display: flex;
       flex-direction: column;
@@ -538,125 +725,171 @@
       justify-content: center;
       gap: 12px;
       overflow: hidden;
+      box-shadow: var(--shadow);
     }
-
-    .arena-btns {
-      display: flex;
-      gap: 12px;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-    }
-
+    .arena-btns { display: flex; gap: 10px; justify-content: center; width: 100%; }
     .btn-match {
-      background: #ff2e93;
-      color: #fff;
-      border: none;
-      border-radius: 12px;
-      padding: 10px 18px;
+      background: var(--lime);
+      color: #111;
+      border: var(--border);
+      border-radius: 6px;
+      padding: 9px 16px;
       font-weight: 700;
       font-family: var(--font-sans);
       cursor: pointer;
-      font-size: 14px;
+      box-shadow: var(--shadow-sm);
     }
-
     .btn-reject {
-      background: rgba(255,255,255,0.12);
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.25);
-      border-radius: 12px;
-      padding: 10px 16px;
+      background: var(--red);
+      color: #FFFDF9;
+      border: var(--border);
+      border-radius: 6px;
+      padding: 9px 14px;
       font-weight: 700;
       font-family: var(--font-sans);
       cursor: pointer;
-      font-size: 14px;
-      transition: transform 0.14s ease, left 0.14s ease, top 0.14s ease;
+      box-shadow: var(--shadow-sm);
+      transition: left 0.12s ease, top 0.12s ease;
     }
 
-    /* FIFA Cards Grid */
-    .fifa-grid {
+    .poem-box {
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #1E1E1E;
+      white-space: pre-line;
+      background: #FAF5E8;
+      padding: 12px;
+      border: 1.5px solid #111;
+      border-left: 5px solid #111;
+      margin-top: 10px;
+      display: none;
+    }
+    .poem-box.open { display: block; }
+
+    /* Collectible Sticker Cards (Slide 9) */
+    .sticker-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 10px;
     }
-
-    .fifa-card {
-      position: relative;
-      background: linear-gradient(155deg, rgba(255,212,59,0.2), rgba(20,25,20,0.85) 55%, rgba(163,255,18,0.12));
-      border: 1px solid rgba(255, 212, 59, 0.35);
-      border-radius: 18px;
-      padding: 11px;
+    .sticker-card {
+      background: var(--white);
+      border: var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
       cursor: pointer;
-      transition: transform 0.18s ease, border-color 0.2s;
       display: flex;
       flex-direction: column;
-      gap: 7px;
+      transition: transform 0.12s;
     }
-    .fifa-card:hover { transform: translateY(-2px); border-color: var(--accent); }
-    .fifa-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
-    .fifa-ovr { font-family: var(--font-display); font-size: 24px; font-weight: 800; color: #ffd43b; line-height: 1; }
-    .fifa-pos { font-family: var(--font-mono); font-size: 10px; color: var(--muted); }
-    .fifa-avatar {
-      width: 48px; height: 48px;
-      border-radius: 14px;
+    .sticker-card:hover { transform: translate(-1px, -2px); }
+    .sticker-band {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 8px;
+      border-bottom: var(--border);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .sticker-ovr {
+      background: #111;
+      color: #FFFDF9;
+      padding: 1px 6px;
+      font-size: 12px;
+    }
+    .sticker-body {
+      padding: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+    .sticker-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sticker-avatar {
+      width: 42px;
+      height: 42px;
+      border: var(--border);
+      border-radius: 4px;
       overflow: hidden;
-      background: rgba(255,255,255,0.1);
-      border: 1px solid rgba(255,255,255,0.2);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 26px;
-      position: relative;
+      background: #ECE7DC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
       flex-shrink: 0;
     }
-    .fifa-avatar img { width: 100%; height: 100%; object-fit: cover; }
-    .fifa-name { font-family: var(--font-display); font-size: 15px; font-weight: 800; }
-    .fifa-tag { font-size: 11px; color: var(--accent); font-weight: 700; }
-    .fifa-mini { font-size: 11.5px; color: var(--muted); line-height: 1.3; }
-    .fifa-stats {
-      display: flex; justify-content: space-between;
-      border-top: 1px solid rgba(255,255,255,0.12);
-      padding-top: 6px;
+    .sticker-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .sticker-name { font-family: var(--font-display); font-size: 14px; text-transform: uppercase; line-height: 1.05; }
+    .sticker-sub { font-size: 11px; color: #555; font-weight: 700; }
+    .sticker-tag { font-size: 11px; color: #111; line-height: 1.28; }
+    .sticker-foot {
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 8px;
+      background: #F4EFE6;
+      border-top: 1.5px solid #111;
       font-family: var(--font-mono);
-      font-size: 10px;
-      color: #fff;
+      font-size: 9.5px;
+      font-weight: 700;
     }
 
-    /* Trivia */
-    .quiz-quote {
+    /* Bar Tab Receipt */
+    .receipt {
+      background: #FFFDF9;
+      border: var(--border);
+      border-top: 6px solid #111;
+      padding: 12px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      line-height: 1.5;
+      box-shadow: var(--shadow);
+    }
+
+    /* Trivia (Slide 10) */
+    .quiz-poster {
+      background: var(--yellow);
+      color: #111;
+      border: var(--border);
+      border-radius: 6px;
+      padding: 16px 14px;
       font-family: var(--font-display);
-      font-size: 20px;
-      line-height: 1.25;
-      color: #fff;
-      padding: 14px;
-      border-radius: 16px;
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.16);
+      font-size: 18px;
+      line-height: 1.22;
+      box-shadow: var(--shadow-sm);
     }
-
     .quiz-opts {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
+      margin-top: 12px;
     }
-
     .quiz-opt {
-      padding: 12px 10px;
-      border-radius: 13px;
-      border: 1px solid rgba(255,255,255,0.18);
-      background: rgba(255,255,255,0.07);
-      color: #fff;
+      padding: 11px 8px;
+      border: var(--border);
+      border-radius: 6px;
+      background: var(--white);
+      color: var(--ink);
       font-weight: 700;
       font-family: var(--font-sans);
       font-size: 13.5px;
       cursor: pointer;
-      transition: all 0.15s;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.1s;
     }
-    .quiz-opt:hover:not(:disabled) { border-color: var(--accent); background: rgba(255,255,255,0.14); }
-    .quiz-opt.correct { background: rgba(56, 242, 175, 0.28); border-color: #38f2af; color: #b8ffe3; }
-    .quiz-opt.wrong { background: rgba(255, 69, 58, 0.26); border-color: #ff453a; color: #ffc2be; }
+    .quiz-opt:hover:not(:disabled) { background: #F4EFE6; }
+    .quiz-opt:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: none; }
+    .quiz-opt.correct { background: #D8FF3E; color: #111; }
+    .quiz-opt.wrong { background: #FFCECE; color: #991B1B; }
 
-    /* Wheel */
+    /* Wheel (Slide 11) */
     .wheel-wrap {
-      position: relative;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -666,8 +899,7 @@
       width: 0; height: 0;
       border-left: 11px solid transparent;
       border-right: 11px solid transparent;
-      border-top: 20px solid var(--accent);
-      filter: drop-shadow(0 3px 6px rgba(0,0,0,0.6));
+      border-top: 20px solid #111111;
       margin-bottom: -10px;
       z-index: 2;
     }
@@ -676,144 +908,112 @@
       height: 256px;
       max-width: 100%;
       border-radius: 50%;
-      box-shadow: 0 12px 34px rgba(0,0,0,0.55);
+      border: 3px solid #111111;
+      box-shadow: 5px 5px 0 #111111;
+      background: #FFFDF9;
     }
 
-    /* Footer nav */
+    select.styled-select {
+      width: 100%;
+      padding: 10px 12px;
+      border: var(--border);
+      border-radius: 6px;
+      background: #F4EFE6;
+      color: #111;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    /* Bottom Navigation (Crisp Solid, ZERO gradient fade) */
     .bottom-nav {
       position: relative;
       z-index: 10;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
       gap: 10px;
-      padding: 10px 14px 14px;
-      background: linear-gradient(to top, rgba(7,7,12,0.94), rgba(7,7,12,0.4) 80%, transparent);
+      padding: 10px 14px 12px;
+      background: var(--s-nav-bg);
+      border-top: var(--border);
+    }
+    .theme-1 .bottom-nav,
+    .theme-2 .bottom-nav,
+    .theme-7 .bottom-nav,
+    .theme-10 .bottom-nav {
+      border-top-color: rgba(255,255,255,0.22);
     }
 
     .nav-btn {
       flex: 1;
-      border: 1px solid rgba(255,255,255,0.18);
-      background: rgba(255,255,255,0.09);
-      color: #fff;
-      padding: 11px 12px;
-      border-radius: 14px;
-      font-family: var(--font-sans);
+      border: var(--border);
+      border-radius: 6px;
+      background: var(--white);
+      color: var(--ink);
+      padding: 10px 12px;
+      font-family: var(--font-mono);
       font-weight: 700;
-      font-size: 13.5px;
+      font-size: 12.5px;
+      text-transform: uppercase;
       cursor: pointer;
-      transition: background 0.18s, transform 0.12s;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.1s;
     }
-    .nav-btn:hover { background: rgba(255,255,255,0.18); }
-    .nav-btn:active { transform: scale(0.97); }
+    .nav-btn:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: none; }
     .nav-btn.primary {
-      background: var(--accent);
-      color: #09090f;
-      border-color: var(--accent);
+      background: #111111;
+      color: #FFFDF9;
     }
-    .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+    .theme-1 .nav-btn.primary,
+    .theme-10 .nav-btn.primary {
+      background: var(--s-accent);
+      color: #111111;
+    }
+    .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; box-shadow: none; }
 
-    /* Modal & Drawer */
+    /* Modals */
     .overlay-modal {
       position: fixed;
       inset: 0;
       z-index: 100;
-      background: rgba(0, 0, 0, 0.78);
-      backdrop-filter: blur(8px);
+      background: rgba(17, 17, 17, 0.78);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 18px;
+      padding: 16px;
     }
     .overlay-modal.open { display: flex; }
     .modal-box {
       width: 100%;
-      max-width: 420px;
-      max-height: 85vh;
+      max-width: 410px;
+      max-height: 84vh;
       overflow-y: auto;
-      background: #131320;
-      border: 1px solid rgba(255,255,255,0.18);
-      border-radius: 24px;
-      padding: 18px;
+      background: var(--paper);
+      color: var(--ink);
+      border: 3px solid #111111;
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: 8px 8px 0 #000000;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
     }
-
     .drawer-item {
       display: flex;
       align-items: center;
-      gap: 10px;
-      padding: 10px 12px;
-      border-radius: 12px;
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(255,255,255,0.1);
-      color: #fff;
+      gap: 8px;
+      padding: 9px 11px;
+      border: var(--border);
+      border-radius: 6px;
+      background: var(--white);
+      color: var(--ink);
       cursor: pointer;
       text-align: left;
-      font-family: var(--font-sans);
-      font-size: 13.5px;
-      font-weight: 600;
-    }
-    .drawer-item.active { border-color: var(--accent); background: rgba(200,255,0,0.12); }
-
-    .poem-box {
-      font-size: 13px;
-      line-height: 1.55;
-      color: #eee;
-      white-space: pre-line;
-      background: rgba(0,0,0,0.35);
-      padding: 12px;
-      border-radius: 12px;
-      border-left: 3px solid var(--accent);
-      display: none;
-    }
-    .poem-box.open { display: block; }
-
-    select.styled-select {
-      width: 100%;
-      padding: 11px 12px;
-      border-radius: 12px;
-      background: #181828;
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.22);
-      font-family: var(--font-sans);
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .link-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      text-decoration: none;
-      padding: 12px 14px;
-      border-radius: 14px;
+      font-family: var(--font-mono);
+      font-size: 12px;
       font-weight: 700;
-      font-size: 14px;
-      background: linear-gradient(135deg, #ff2e93, #ff7a00);
-      color: #fff;
-      box-shadow: 0 8px 22px rgba(255, 46, 147, 0.3);
+      box-shadow: var(--shadow-sm);
     }
+    .drawer-item.active { background: var(--lime); }
 
-    /* Optional photo banner inside stories */
-    .story-banner {
-      position: relative;
-      width: 100%;
-      height: 120px;
-      border-radius: 16px;
-      overflow: hidden;
-      border: 1px solid rgba(255,255,255,0.15);
-      background: rgba(255,255,255,0.06);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .story-banner img { width: 100%; height: 100%; object-fit: cover; }
-
-    /* Confetti canvas */
     #confettiCanvas {
       position: fixed;
       inset: 0;
@@ -823,252 +1023,279 @@
   </style>
 </head>
 <body>
-  <div class="ambient-bg" id="ambientBg"></div>
+  <div class="desk-bg"></div>
   <canvas id="confettiCanvas"></canvas>
 
   <div class="app-shell">
     <main class="story-frame theme-0" id="storyFrame">
-      <!-- Top Segmented Progress Bar -->
+      <!-- Top Progress -->
       <div class="progress-bar" id="progressBar"></div>
 
-      <!-- Top Meta Header -->
+      <!-- Top Meta -->
       <div class="top-meta">
-        <span class="group-pill">cerveja🍺🇧🇬🦧 · 2026</span>
-        <button class="menu-btn" id="openDrawerBtn" type="button">☰ <span id="slideCounter">1 / 12</span></button>
+        <span class="group-tag">cerveja🍺🇧🇬🦧 // 2026</span>
+        <button class="menu-btn" id="openDrawerBtn" type="button">ÍNDICE · <span id="slideCounter">01/12</span></button>
       </div>
 
-      <!-- Slides Container -->
+      <!-- Slides -->
       <div class="slides-container" id="slidesContainer">
 
         <!-- SLIDE 0: PORTADA -->
         <section class="slide active" data-index="0">
           <div class="cover-wrap">
-            <span class="kicker">EDICIÓN OFICIAL · 1 ENE — 31 DIC 2026</span>
-            <h1>cerveja🍺🇧🇬🦧<br><span style="color:var(--accent)">Wrapped 2026</span></h1>
-            <p class="lead">Un año entero resumido sin paja: 38.171 mensajes, 13 piezas, 121 intervenciones de Meta AI, 200 cubatas y un solo culpable en las encuestas.</p>
+            <div class="slide-head">
+              <span class="kicker">ARCHIVO ANUAL · 01 ENE — 31 DIC 2026</span>
+              <h1>cerveja🍺🇧🇬🦧<br>WRAPPED ’26</h1>
+              <p class="lead">Un año entero sin filtros ni paja: 38.171 mensajes, 13 piezas, 121 apariciones de Meta AI, 200 cubatas y un sospechoso habitual en cada encuesta.</p>
+            </div>
 
-            <div class="cover-photo-box">
+            <div class="poster-box">
+              <span class="stamp-ribbon">EDICIÓN OFICIAL</span>
               <img src="img/portada.jpg" alt="cerveja 2026" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="img-fallback" style="display:none">
-                <div class="big-emojis">🍺🇧🇬🦧</div>
-                <div style="font-family:var(--font-mono);font-size:11px;color:var(--muted)">CUELLAR · MADRID · PUCELA · BURGOS · SALAMANCA</div>
+              <div class="poster-fallback" style="display:none">
+                <div style="font-size:54px;line-height:1">🍺🇧🇬🦧</div>
+                <div style="font-family:var(--font-display);font-size:18px;letter-spacing:0.03em;color:#D8FF3E">CUÉLLAR · MADRID · PUCELA</div>
+                <div style="font-family:var(--font-mono);font-size:11px;color:#CCC">BURGOS · SALAMANCA · FUENTESAÚCO</div>
               </div>
             </div>
 
-            <div class="badge-row">
-              <span class="badge">📊 38.171 msgs</span>
-              <span class="badge">📅 341 días activos</span>
-              <span class="badge">🤡 97 encuestas con Sergio</span>
-              <span class="badge">🔥 200+ cubatas</span>
+            <div class="chip-row">
+              <span class="chip">38.171 MSGS</span>
+              <span class="chip">341 DÍAS</span>
+              <span class="chip">97× SERGIO</span>
+              <span class="chip">200+ CUBATAS</span>
             </div>
 
-            <button class="cta-btn" type="button" onclick="goToSlide(1)">EMPEZAR WRAPPED →</button>
-            <div style="text-align:center;font-size:11px;color:var(--muted);font-family:var(--font-mono)">Desliza, usa las flechas o toca el índice arriba</div>
+            <button class="btn btn-lime" type="button" onclick="goToSlide(1)">ABRIR EL ARCHIVO 2026 →</button>
+            <div style="text-align:center;font-family:var(--font-mono);font-size:10.5px;color:var(--s-head-muted)">DESLIZA · FLECHAS ← → · O TOCA ÍNDICE ARRIBA</div>
           </div>
         </section>
 
-        <!-- SLIDE 1: CIFRAS QUE DAN MIEDO -->
+        <!-- SLIDE 1: CIFRAS -->
         <section class="slide" data-index="1">
-          <span class="kicker">01 · RADIOGRAFÍA DEL CAOS</span>
-          <h2>Las cifras que dan miedo</h2>
-          <p class="lead">Datos 100% reales extraídos del chat completo del 1 de enero al 31 de diciembre.</p>
+          <div class="slide-head">
+            <span class="kicker">01 // RADIOGRAFÍA REAL</span>
+            <h2>Las cifras que dan miedo</h2>
+            <p class="lead">Extraídas del chat entero del 1 de enero al 31 de diciembre de 2026.</p>
+          </div>
 
           <div class="stat-grid">
-            <div class="stat-box">
+            <div class="stat-tile t1">
               <div class="stat-num" data-count="38171">38.171</div>
-              <div class="stat-label">mensajes totales en <b>341 días</b> activos</div>
+              <div class="stat-lbl">mensajes totales en <b>341 días</b> activos</div>
             </div>
-            <div class="stat-box">
+            <div class="stat-tile t2">
               <div class="stat-num" data-count="2014">2.014</div>
-              <div class="stat-label">stickers (incluidos los trampa con audio)</div>
+              <div class="stat-lbl">stickers (incluidos los trampa con audio)</div>
             </div>
-            <div class="stat-box">
+            <div class="stat-tile t3">
               <div class="stat-num">200+</div>
-              <div class="stat-label">cubatas de Nico desde mayo <i>("si no me acuerdo pongo 6")</i></div>
+              <div class="stat-lbl">cubatas de Nico desde mayo <i>("si no me acuerdo pongo 6")</i></div>
             </div>
-            <div class="stat-box">
+            <div class="stat-tile t4">
               <div class="stat-num">812</div>
-              <div class="stat-label">mensajes el día récord (<b>12 de junio</b>)</div>
+              <div class="stat-lbl">mensajes el día récord (<b>12 de junio</b>)</div>
             </div>
           </div>
 
           <div class="card">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px">
-              <h3 id="chartTitle">Actividad por mes</h3>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
+              <h3 id="chartTitle">MENSAJES POR MES</h3>
               <div class="tabs">
-                <button class="tab-btn active" type="button" onclick="renderActivityChart('month', this)">Meses</button>
-                <button class="tab-btn" type="button" onclick="renderActivityChart('hour', this)">Horas</button>
+                <button class="tab-btn active" type="button" onclick="renderActivityChart('month', this)">MESES</button>
+                <button class="tab-btn" type="button" onclick="renderActivityChart('hour', this)">HORAS</button>
               </div>
             </div>
             <div class="mini-chart" id="activityChart"></div>
-            <p class="lead" id="chartCaption" style="font-size:12px;margin-top:8px"></p>
+            <p id="chartCaption" style="font-size:12px;margin-top:8px"></p>
           </div>
 
-          <div class="card" style="font-size:12.5px;color:var(--muted)">
-            🦉 <b style="color:#fff">Escuadrón Madrugada (01:00–06:59):</b> Nico (<b style="color:var(--accent)">787</b> msgs), Pedro (<b>306</b>), Dani (<b>237</b>), Imanol (<b>167</b>) y Nicolás El Rallado (<b>143</b>).
+          <div class="card card-yellow" style="font-size:12.5px">
+            <b>🦉 ESCUADRÓN MADRUGADA (01:00–06:59):</b><br>
+            Nico (<b>787</b>) · Pedro (<b>306</b>) · Dani (<b>237</b>) · Imanol (<b>167</b>) · Nicolás El Rallado (<b>143</b>).
           </div>
         </section>
 
-        <!-- SLIDE 2: PODIO DE COTORRAS & DICCIONARIO -->
+        <!-- SLIDE 2: PODIO & DICCIONARIO -->
         <section class="slide" data-index="2">
-          <span class="kicker">02 · RANKING & VOCABULARIO</span>
-          <h2>Los más cotorras de 2026</h2>
-          <p class="lead">Nico mandó literalmente <b>1 de cada 3 mensajes</b> del grupo. Y hasta Meta AI dejó huella.</p>
+          <div class="slide-head">
+            <span class="kicker">02 // RANKING & VOCABULARIO</span>
+            <h2>Los más cotorras</h2>
+            <p class="lead">Nico mandó literalmente <b>1 de cada 3 mensajes</b> del año. Hasta Meta AI puntuó.</p>
+          </div>
 
           <div class="card">
             <div class="rank-list" id="rankingList"></div>
           </div>
 
           <div class="card">
-            <h3 style="margin-bottom:8px">Contador oficial de Lore (toca una palabra)</h3>
+            <h3 style="margin-bottom:8px">CONTADOR DE LORE (TOCA UNA PALABRA)</h3>
             <div class="tabs" id="loreChips" style="margin-bottom:10px"></div>
-            <div id="loreDetail" style="font-size:13px;color:var(--muted);line-height:1.45"></div>
+            <div id="loreDetail" style="font-size:13px;line-height:1.42;border-top:2px solid #111;padding-top:9px"></div>
           </div>
         </section>
 
         <!-- SLIDE 3: LA LEY DE LAS ENCUESTAS -->
         <section class="slide" data-index="3">
-          <span class="kicker">03 · DEMOCRACIA EN CERVEJA</span>
-          <h2>La Ley de las Encuestas</h2>
-          <p class="lead">En 2026 hubo <b>131 encuestas</b> (90 creadas por Nico). En <b>97 de ellas (74%)</b> la última opción fue obligatoriamente <b>Sergio</b>.</p>
-
-          <div class="card card-accent">
-            <div style="font-weight:700;font-size:15px;margin-bottom:10px">📊 Encuesta oficial: ¿Qué define mejor 2026?</div>
-            <div style="display:flex;flex-direction:column;gap:8px" id="pollContainer"></div>
-            <div id="pollFeedback" style="font-size:12px;color:var(--accent);margin-top:10px;min-height:18px;font-family:var(--font-mono)"></div>
+          <div class="slide-head">
+            <span class="kicker">03 // DEMOCRACIA EN CERVEJA</span>
+            <h2>La Ley de las Encuestas</h2>
+            <p class="lead"><b>131 encuestas</b> en 2026 (90 creadas por Nico). En <b>97 de ellas (74%)</b> la última opción fue obligatoriamente <b>Sergio</b>.</p>
           </div>
 
           <div class="card">
+            <div style="font-family:var(--font-display);font-size:14.5px;text-transform:uppercase;margin-bottom:10px">📊 ¿Qué momento define mejor 2026?</div>
+            <div style="display:flex;flex-direction:column;gap:7px" id="pollContainer"></div>
+            <div id="pollFeedback" style="font-family:var(--font-mono);font-size:11.5px;font-weight:700;margin-top:9px;min-height:18px;color:#14532D"></div>
+          </div>
+
+          <div class="card" style="border-left:6px solid var(--red)">
             <div class="tl-date">ESCÁNDALO ELECTORAL · 3 DE OCTUBRE</div>
             <div class="tl-title">🥒 El Pucherazo de Olombrada</div>
             <div class="tl-desc">
-              En plena votación por la hora del taxi, Pedro y Nico coaccionaron a David para quitar su voto de las 6:30 bajo amenaza literal de comprarle <b>salsa de pepinillos para mezclar el alcohol</b>. David pidió auxilio a Yeray (<i>"manipulación de los votos, es político"</i>). Ganaron las 7:00.
+              Pedro y Nico coaccionaron a David para quitar su voto de las 6:30 bajo amenaza de mezclarle el alcohol con <b>salsa de pepinillos</b>. David invocó a Yeray (<i>"manipulación de los votos, es político"</i>). Ganaron las 7:00.
             </div>
           </div>
 
-          <div class="card" style="font-size:12.5px;color:var(--muted)">
-            🗳️ <b style="color:#fff">Bonus 29N (Elecciones Generales):</b> En la mesa electoral de Vasil y Sergio apareció un <b style="color:var(--accent)">chorizo dentro de un sobre</b>. La noche acabó con Vasil amenazando con activar el modo dictador de admin único.
+          <div class="card card-yellow" style="font-size:12.5px">
+            <b>🗳️ BONUS 29N (ELECCIONES):</b> En la mesa de Vasil y Sergio apareció un <b>chorizo dentro de un sobre</b>. La bronca acabó con Vasil amenazando con activar el modo dictador de admin único.
           </div>
         </section>
 
-        <!-- SLIDE 4: CRÓNICA NEGRA DE FIESTAS -->
+        <!-- SLIDE 4: CRÓNICA NEGRA -->
         <section class="slide" data-index="4">
-          <span class="kicker">04 · BREAKING NEWS 2026</span>
-          <h2>Crónica Negra de Fiestas</h2>
-          <p class="lead">Solo crema pura. Filtra por temporada para revivir cada desastre.</p>
+          <div class="news-masthead">
+            <span>EL HERALDO DE CERVEJA</span>
+            <span>SUCESOS · 2026</span>
+          </div>
 
-          <div class="story-banner">
+          <div class="slide-head">
+            <h2>Crónica Negra de Fiestas</h2>
+            <p class="lead">Filtra por temporada para repasar el expediente nocturno del año.</p>
+          </div>
+
+          <div class="photo-strip">
             <img src="img/fiestas.jpg" alt="Fiestas 2026" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="img-fallback" style="display:none;flex-direction:row;gap:12px">
-              <span style="font-size:34px">🍻</span>
-              <div style="text-align:left">
-                <div style="font-weight:700;font-size:14px">TOROS · OLOMBRADA · HALLOWEEN · CAPEA · FUENTESAÚCO</div>
-                <div style="font-size:11px;color:var(--muted)">Añade img/fiestas.jpg para mostrar foto del grupo aquí</div>
+            <div class="strip-fallback" style="display:none">
+              <span style="font-size:32px">🗞️</span>
+              <div>
+                <div style="font-family:var(--font-display);font-size:13px;color:#FFD60A;text-transform:uppercase">TOROS · OLOMBRADA · HALLOWEEN · CAPEA · FUENTESAÚCO</div>
+                <div style="font-family:var(--font-mono);font-size:10.5px;color:#CCC">Opcional: sube img/fiestas.jpg para mostrar foto aquí</div>
               </div>
             </div>
           </div>
 
           <div class="tabs" id="partyTabs">
-            <button class="tab-btn active" type="button" onclick="renderPartyTimeline('early', this)">Ene – Ago</button>
-            <button class="tab-btn" type="button" onclick="renderPartyTimeline('toros', this)">Toros & Sep</button>
-            <button class="tab-btn" type="button" onclick="renderPartyTimeline('late', this)">Oct – Dic</button>
+            <button class="tab-btn active" type="button" onclick="renderPartyTimeline('early', this)">ENE–AGO</button>
+            <button class="tab-btn" type="button" onclick="renderPartyTimeline('toros', this)">TOROS & SEP</button>
+            <button class="tab-btn" type="button" onclick="renderPartyTimeline('late', this)">OCT–DIC</button>
           </div>
 
           <div class="timeline" id="partyTimeline"></div>
         </section>
 
-        <!-- SLIDE 5: ACADEMIA AQUÍ NADIE VA A CLASE -->
+        <!-- SLIDE 5: ACADEMIA -->
         <section class="slide" data-index="5">
-          <span class="kicker">05 · EXPEDIENTE ACADÉMICO</span>
-          <h2>Academia "Aquí Nadie Va a Clase"</h2>
-          <p class="lead">569 menciones a estudiar/exámenes… y un porcentaje de asistencia digno de estudio clínico.</p>
+          <div class="slide-head">
+            <span class="kicker">05 // BOLETÍN DE CALIFICACIONES</span>
+            <h2>Academia "Aquí Nadie Va a Clase"</h2>
+            <p class="lead">569 menciones a estudiar/exámenes y una asistencia digna de estudio clínico.</p>
+          </div>
 
           <div class="tabs" id="studentTabs"></div>
 
-          <div class="card card-accent" id="studentCard"></div>
+          <div class="card" id="studentCard"></div>
 
-          <div class="card" style="font-size:12.5px;color:var(--muted)">
-            🏆 <b style="color:#fff">Guerra del YPT & Profe del Año:</b> David metiendo 50h para un examen donde aprueban 4 de 70 vs. Imanol cronometrando trompeta; y el profesor de FP de Jose cagándose en todo, tirando las gafas y largándose de clase por dos calculadoras.
+          <div class="card card-yellow" style="font-size:12.5px">
+            <b>🏆 GUERRA DEL YPT & PROFE DEL AÑO:</b> David metiendo 50h para un examen donde aprueban 4 de 70 vs. Imanol cronometrando trompeta; y el profe de FP de Jose tirando las gafas y largándose de clase por dos calculadoras.
           </div>
         </section>
 
-        <!-- SLIDE 6: LA ERA IA, GAMING & WRAPPED MUSICAL -->
+        <!-- SLIDE 6: ERA IA, TOKEN & SPOTIFY -->
         <section class="slide" data-index="6">
-          <span class="kicker">06 · PANTALLAS & DOPAMINA</span>
-          <h2>Era IA, Token y Edades Musicales</h2>
-
-          <div class="card">
-            <h3>🤖 2026: El año que nos carreó la IA</h3>
-            <div class="tl-desc" style="margin-top:6px">
-              • <b>213 menciones</b> a Gemini, ChatGPT, Claude y Meta AI (que llegó a escribir <b>121 veces</b> en el grupo en junio).<br>
-              • Dani haciéndose un TFG con <b>Gemini Argon 4</b> vs. Nico quemando el 14% de cuota diaria en una tangente.<br>
-              • <b>El debate laboral:</b> Jose (<i>"os vais a quedar todos sin trabajo menos yo"</i>) vs. Imanol (<i>"a la IA le pongo análisis musical y da volteretas"</i>).
-            </div>
+          <div class="slide-head">
+            <span class="kicker">06 // PANTALLAS & DOPAMINA</span>
+            <h2>Era IA, Token & Edades Musicales</h2>
           </div>
 
           <div class="card">
-            <h3>🎮 Fiebre del Token & Stickers Trampa</h3>
-            <div class="tl-desc" style="margin-top:6px">
-              • <b>El Token de Fortnite:</b> Vasil (+2.000 cofres) y Pedro perdiendo la cordura… para que le saliera a <b>Sergio</b>.<br>
-              • <b>Stickers con audio (nov–dic):</b> Reventaron en clase a Pablo delante de una profe, en el metro a Yeray y delante de la pareja de Imanol.<br>
-              • <b>Vicios del año:</b> Clash Royale en clase, Moncloas Fighter y <i>Trakatra: Asalto al Boyberry</i>.
-            </div>
+            <h3>🤖 2026: EL AÑO QUE NOS CARREÓ LA IA</h3>
+            <p style="margin-top:6px">
+              • <b>213 menciones</b> a Gemini, ChatGPT, Claude y Meta AI (que escribió <b>121 veces</b> en junio).<br>
+              • Dani sacándose un TFG con <b>Gemini Argon 4</b> vs. Nico quemando el 14% de cuota en una tangente.<br>
+              • <b>Debate laboral:</b> Jose (<i>"os quedáis sin curro menos yo"</i>) vs. Imanol (<i>"con análisis musical la IA da volteretas"</i>).
+            </p>
           </div>
 
           <div class="card">
-            <h3 style="margin-bottom:8px">🎵 Edades Musicales (Spotify Wrapped)</h3>
+            <h3>🎮 FIEBRE DEL TOKEN & STICKERS TRAMPA</h3>
+            <p style="margin-top:6px">
+              • <b>Token de Fortnite:</b> Vasil (+2.000 cofres) y Pedro perdiendo la cordura… para que le saliera a <b>Sergio</b>.<br>
+              • <b>Stickers con audio (nov–dic):</b> Sonaron en clase delante de una profe (Pablo), en el metro (Yeray) y delante de la pareja de Imanol.<br>
+              • <b>Vicios 2026:</b> Clash Royale en clase, Moncloas Fighter y <i>Trakatra: Asalto al Boyberry</i>.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-bottom:8px">🎵 EDADES MUSICALES (SPOTIFY WRAPPED)</h3>
             <div class="rank-list">
-              <div class="rank-row"><span class="rank-pos">👴</span><div class="rank-mid"><span class="rank-name">Nico (por Los Beatles)</span><div class="rank-track"><div class="rank-fill" style="width:100%"></div></div></div><span class="rank-val">76 años</span></div>
-              <div class="rank-row"><span class="rank-pos">🎩</span><div class="rank-mid"><span class="rank-name">Yeray</span><div class="rank-track"><div class="rank-fill" style="width:87%"></div></div></div><span class="rank-val">66 años</span></div>
-              <div class="rank-row"><span class="rank-pos">🚜</span><div class="rank-mid"><span class="rank-name">Jose</span><div class="rank-track"><div class="rank-fill" style="width:79%"></div></div></div><span class="rank-val">60 años</span></div>
-              <div class="rank-row"><span class="rank-pos">⭐</span><div class="rank-mid"><span class="rank-name">Sergio (Fan #1 Superestrella)</span><div class="rank-track"><div class="rank-fill" style="width:51%"></div></div></div><span class="rank-val">39 años</span></div>
-              <div class="rank-row"><span class="rank-pos">🍷</span><div class="rank-mid"><span class="rank-name">Pablo ("ya compro vino en el chino")</span><div class="rank-track"><div class="rank-fill" style="width:39%"></div></div></div><span class="rank-val">30 años</span></div>
+              <div class="rank-row"><span class="rank-pos top1">👴</span><div class="rank-mid"><span class="rank-name">Nico (por Los Beatles)</span><div class="rank-track"><div class="rank-fill" style="width:100%;background:#111"></div></div></div><span class="rank-val">76 AÑOS</span></div>
+              <div class="rank-row"><span class="rank-pos">🎩</span><div class="rank-mid"><span class="rank-name">Yeray</span><div class="rank-track"><div class="rank-fill" style="width:87%;background:#111"></div></div></div><span class="rank-val">66 AÑOS</span></div>
+              <div class="rank-row"><span class="rank-pos">🚜</span><div class="rank-mid"><span class="rank-name">Jose</span><div class="rank-track"><div class="rank-fill" style="width:79%;background:#111"></div></div></div><span class="rank-val">60 AÑOS</span></div>
+              <div class="rank-row"><span class="rank-pos">⭐</span><div class="rank-mid"><span class="rank-name">Sergio (Fan #1 Superestrella)</span><div class="rank-track"><div class="rank-fill" style="width:51%;background:#E5392E"></div></div></div><span class="rank-val">39 AÑOS</span></div>
+              <div class="rank-row"><span class="rank-pos">🍷</span><div class="rank-mid"><span class="rank-name">Pablo ("ya compro vino en el chino")</span><div class="rank-track"><div class="rank-fill" style="width:39%;background:#1D4ED8"></div></div></div><span class="rank-val">30 AÑOS</span></div>
             </div>
           </div>
         </section>
 
-        <!-- SLIDE 7: MAPA DE EXILIADOS & PELIGROS AL VOLANTE -->
+        <!-- SLIDE 7: MAPA EXILIADOS + CARNETS -->
         <section class="slide" data-index="7">
-          <span class="kicker">07 · LA DIÁSPORA DE SEPTIEMBRE</span>
-          <h2>Mapa de Exiliados + Carnets</h2>
-          <p class="lead">Toca cada ciudad para ver cómo sobrevivió el grupo lejos de casa.</p>
+          <div class="slide-head">
+            <span class="kicker">07 // LA DIÁSPORA DE SEPTIEMBRE</span>
+            <h2>Mapa de Exiliados + Carnets</h2>
+            <p class="lead">Selecciona destino para leer el parte de cada sede del grupo.</p>
+          </div>
 
           <div class="tabs" id="cityTabs"></div>
-          <div class="card card-accent" id="cityCard"></div>
+          <div class="road-sign" id="cityCard"></div>
 
-          <div class="card">
-            <h3 style="margin-bottom:8px">🚦 Nuevos Peligros al Volante 2026</h3>
-            <div class="tl-desc" style="display:flex;flex-direction:column;gap:6px">
-              <div>🚗 <b>Sergio:</b> <i>"Sergio al volante, peligro constante"</i>. Remodelando casas y con el coche vetado para Olombrada.</div>
-              <div>🚗 <b>David:</b> Teórico aprobado tras año y medio: <i>"cuidado por Cuéllar que si os veo os atropello"</i>.</div>
-              <div>🚗 <b>Imanol (10 dic):</b> Saca el coche y ese mismo día sale un atropello en <i>esCuéllar</i>: <i>"Imanol bro, lo de -1 abuela era coña"</i>.</div>
-              <div>🎓 <b>Nicolás El Rallado:</b> Veterano oficial de la autoescuela.</div>
+          <div class="license-card">
+            <div class="license-top">
+              <span><span class="eu-flag">E</span> PERMISO DE CONDUCCIÓN · 2026</span>
+              <span>PELIGRO VIAL</span>
+            </div>
+            <div style="font-size:12.5px;line-height:1.42;display:flex;flex-direction:column;gap:5px">
+              <div><b>1. SERGIO:</b> <i>"Al volante, peligro constante"</i>. Coche vetado para Olombrada.</div>
+              <div><b>2. DAVID:</b> Teórico tras año y medio: <i>"si os veo por Cuéllar os atropello"</i>.</div>
+              <div><b>3. IMANOL (10 DIC):</b> Estrena coche y sale un atropello en <i>esCuéllar</i>: <i>"bro, lo de -1 abuela era coña"</i>.</div>
+              <div><b>4. NICOLÁS:</b> Veterano oficial de la autoescuela.</div>
             </div>
           </div>
         </section>
 
-        <!-- SLIDE 8: EL UNIVERSO SERGIO -->
+        <!-- SLIDE 8: UNIVERSO SERGIO -->
         <section class="slide" data-index="8">
-          <span class="kicker">08 · PROTAGONISTA ABSOLUTO (660 MENCIONES)</span>
-          <h2>El Universo Sergio™</h2>
-          <p class="lead">De intentar patrocinar el desfile por 27 € (<i>"prohibido divertirse"</i>) a tener web propia, bot y poema épico.</p>
+          <div class="slide-head">
+            <span class="kicker">08 // 660 MENCIONES EN EL CHAT</span>
+            <h2>El Universo Sergio™</h2>
+            <p class="lead">Del cartel vetado por 27 € (<i>"prohibido divertirse"</i>) a tener web propia, bot y poema épico.</p>
+          </div>
 
-          <div class="story-banner" style="height:110px">
+          <div class="photo-strip" style="height:100px">
             <img src="img/sergio.jpg" alt="Sergio" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="img-fallback" style="display:none;flex-direction:row;gap:12px">
-              <span style="font-size:38px">💘</span>
-              <div style="text-align:left">
-                <div style="font-weight:700;font-size:14px">sergio-bot · CV actualizado · Anuncios de IA</div>
-                <div style="font-size:11px;color:var(--muted)"><i>"¿Quién hostias te escribe un correo en big 2026?"</i></div>
+            <div class="strip-fallback" style="display:none">
+              <span style="font-size:34px">💘</span>
+              <div>
+                <div style="font-family:var(--font-display);font-size:13px;color:#FFD60A">SERGIO-BOT · CV · ANUNCIOS DE IA</div>
+                <div style="font-family:var(--font-mono);font-size:10.5px;color:#DDD">«¿Quién hostias te escribe un correo en big 2026?»</div>
               </div>
             </div>
           </div>
 
           <a class="link-btn" href="https://100584680-cell.github.io/Sergio/" target="_blank" rel="noopener noreferrer">
-            🌐 Abrir la Página Oficial de Sergio ↗
+            🌐 ABRIR LA PÁGINA OFICIAL DE SERGIO ↗
           </a>
 
-          <!-- Interactive Dodge Button -->
           <div class="arena-box" id="sergioArena">
             <div style="font-size:13px;font-weight:700;text-align:center" id="arenaText">Intenta rechazar a Sergio (como en su web):</div>
             <div class="arena-btns">
@@ -1083,9 +1310,9 @@
                 <div class="tl-date">28 DE DICIEMBRE · OBRA LITERARIA</div>
                 <div class="tl-title">📜 El Poema Épico de Abel</div>
               </div>
-              <button class="tab-btn active" type="button" onclick="togglePoem(this)">Leer</button>
+              <button class="tab-btn active" type="button" onclick="togglePoem(this)">LEER</button>
             </div>
-            <div class="poem-box" id="abelPoem" style="margin-top:10px">En la cueva del teclado vive Sergio,
+            <div class="poem-box" id="abelPoem">En la cueva del teclado vive Sergio,
 rey sin sol, aprendiz de todo oficio,
 con los ojos pegados al colegio
 virtual donde cumple su suplicio.
@@ -1107,86 +1334,94 @@ esperando que alguien le diga qué…</div>
           </div>
         </section>
 
-        <!-- SLIDE 9: LOS 13 CROMOS FIFA + BIO & MOROSOS -->
+        <!-- SLIDE 9: LOS 13 CROMOS -->
         <section class="slide" data-index="9">
-          <span class="kicker">09 · PLANTILLA OFICIAL 2026</span>
-          <h2>Los 13 Cromos del Grupo</h2>
-          <p class="lead">Toca cualquier carta para ver su frase del año y estadísticas reales. (Incluye carta secreta).</p>
+          <div class="slide-head">
+            <span class="kicker">09 // ÁLBUM OFICIAL 2026</span>
+            <h2>Los 13 Cromos (+ Secreta)</h2>
+            <p class="lead">Toca cualquier cromo para abrir su ficha completa, frase del año y estadísticas reales.</p>
+          </div>
 
-          <div class="fifa-grid" id="fifaGrid"></div>
+          <div class="sticker-grid" id="fifaGrid"></div>
 
-          <div class="card">
-            <div class="tl-date">DESCRIPCIÓN OFICIAL & MURO DE MOROSOS</div>
-            <div class="tl-desc" style="margin-top:4px">
-              🥇 <b>Imanol:</b> Insinuador de oro ⚽ · Especulador de oro 🏘️ · Correa de oro 🐕‍🦺 · <i>"nos cae mal"</i>.<br>
-              💸 <b>Morosos históricos:</b> Pedro (10 € a Dani) · Abel (café a Dani 😘) · David (taxi a Nico y cena a Imanol).<br>
-              🏖️ <b>Mención especial:</b> La traición del gato de Nico (que se fue con la de la moto) y la gala del <b>Balón de Playa 2026</b>.
+          <div class="receipt">
+            <div style="font-weight:700;border-bottom:1.5px dashed #111;padding-bottom:4px;margin-bottom:6px">
+              TICKET OFICIAL // BIO & MURO DE MOROSOS
             </div>
+            • <b>IMANOL:</b> Insinuador de oro · Especulador · Correa de oro 🐕‍🦺<br>
+            • <b>PEDRO:</b> Debe 10 € a Dani<br>
+            • <b>ABEL:</b> Debe un café a Dani 😘<br>
+            • <b>DAVID:</b> Taxi a Nico + cena a Imanol<br>
+            • <b>MENCIÓN:</b> Traición del gato de Nico & Gala <b>Balón de Playa 2026</b>.
           </div>
         </section>
 
-        <!-- SLIDE 10: TRIVIA QUIÉN SOLTÓ ESTA PERLA -->
+        <!-- SLIDE 10: TRIVIA -->
         <section class="slide" data-index="10">
-          <span class="kicker">10 · MINIJUEGO INTERACTIVO</span>
-          <h2>¿Quién soltó esta perla?</h2>
-          <p class="lead">10 citas literales de 2026. 10 miembros distintos. A ver cuánto conoces al grupo.</p>
+          <div class="slide-head">
+            <span class="kicker">10 // MINIJUEGO</span>
+            <h2>¿Quién soltó esta perla?</h2>
+            <p class="lead">10 citas literales de 2026. 10 autores distintos. Demuestra cuánto lees el grupo.</p>
+          </div>
 
           <div class="card" id="quizBox">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-family:var(--font-mono);font-size:12px;color:var(--accent)">
-              <span id="quizProgress">PREGUNTA 1 / 10</span>
-              <span id="quizScore">PUNTOS: 0</span>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-family:var(--font-mono);font-size:11.5px;font-weight:700">
+              <span id="quizProgress">PREGUNTA 01/10</span>
+              <span id="quizScore" style="background:#111;color:#FFD60A;padding:2px 8px">PUNTOS: 0</span>
             </div>
-            <div class="quiz-quote" id="quizQuote"></div>
-            <div class="quiz-opts" id="quizOpts" style="margin-top:12px"></div>
-            <div id="quizFeedback" style="font-size:12.5px;margin-top:10px;min-height:36px;color:var(--muted);line-height:1.35"></div>
-            <button class="cta-btn" id="quizNextBtn" type="button" style="margin-top:8px;display:none" onclick="nextQuizQuestion()">Siguiente pregunta →</button>
+            <div class="quiz-poster" id="quizQuote"></div>
+            <div class="quiz-opts" id="quizOpts"></div>
+            <div id="quizFeedback" style="font-size:12.5px;margin-top:10px;min-height:36px;color:#333;line-height:1.38"></div>
+            <button class="btn btn-dark" id="quizNextBtn" type="button" style="margin-top:8px;display:none" onclick="nextQuizQuestion()">SIGUIENTE PREGUNTA →</button>
           </div>
         </section>
 
-        <!-- SLIDE 11: RULETA CARNAVAL 2027 + TARJETA PNG -->
+        <!-- SLIDE 11: RULETA CARNAVAL 2027 & TARJETA PNG -->
         <section class="slide" data-index="11">
-          <span class="kicker">11 · GRAN FINAL · FELIZ 2027</span>
-          <h2>Ruleta Carnaval 2027</h2>
-          <p class="lead">Los finalistas oficiales del 17 de diciembre. <i>(Regla: prohibido hacerlo a mano).</i></p>
+          <div class="slide-head">
+            <span class="kicker">11 // GRAN FINAL · FELIZ 2027</span>
+            <h2>Ruleta Carnaval 2027</h2>
+            <p class="lead">Finalistas oficiales del 17 de diciembre. <i>(Regla nº1: prohibido hacerlo a mano).</i></p>
+          </div>
 
           <div class="card wheel-wrap">
             <div class="wheel-pointer"></div>
             <canvas id="wheelCanvas" width="320" height="320"></canvas>
-            <div id="wheelResult" style="font-family:var(--font-display);font-size:17px;color:var(--accent);text-align:center;min-height:24px">¡Gira la ruleta para decidir 2027!</div>
-            <button class="cta-btn" id="spinBtn" type="button" onclick="spinWheel()">🎰 GIRAR RULETA</button>
+            <div id="wheelResult" style="font-family:var(--font-display);font-size:15.5px;text-align:center;min-height:22px;text-transform:uppercase">¡GIRA PARA DECIDIR CARNAVAL 2027!</div>
+            <button class="btn btn-dark" id="spinBtn" type="button" onclick="spinWheel()">🎰 GIRAR RULETA</button>
           </div>
 
-          <div class="card card-accent">
-            <h3 style="margin-bottom:6px">🪪 Tu Tarjeta Personalizada (PNG)</h3>
-            <p class="lead" style="font-size:12px;margin-bottom:10px">Elige quién eres y descarga tu tarjeta oficial con tus stats reales para pasarla por el grupo.</p>
+          <div class="card">
+            <h3 style="margin-bottom:4px">🪪 TU TARJETA POSTER (PNG)</h3>
+            <p style="font-size:12px;margin-bottom:10px">Elige tu nombre y descarga tu póster personalizado con tus stats reales para pasar por WhatsApp.</p>
             <select class="styled-select" id="memberSelect" onchange="updateSharePreview()"></select>
-            <div id="sharePreview" style="margin-top:10px;padding:12px;border-radius:14px;background:rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.12);font-size:12.5px;line-height:1.45"></div>
-            <button class="cta-btn" type="button" style="margin-top:10px;background:#00f0ff;color:#080810" onclick="downloadPersonalCard()">⬇️ Descargar mi Tarjeta PNG</button>
+            <div id="sharePreview" style="margin-top:10px;padding:10px;background:#F4EFE6;border:2px solid #111;font-size:12.5px;line-height:1.4"></div>
+            <button class="btn btn-yellow" type="button" style="margin-top:10px" onclick="downloadPersonalCard()">⬇️ DESCARGAR MI POSTER PNG</button>
           </div>
         </section>
 
       </div>
 
-      <!-- Bottom Navigation -->
+      <!-- Solid Bottom Navigation -->
       <nav class="bottom-nav">
-        <button class="nav-btn" id="prevBtn" type="button" onclick="prevSlide()">← Anterior</button>
-        <button class="nav-btn primary" id="nextBtn" type="button" onclick="nextSlide()">Siguiente →</button>
+        <button class="nav-btn" id="prevBtn" type="button" onclick="prevSlide()">← ATRÁS</button>
+        <button class="nav-btn primary" id="nextBtn" type="button" onclick="nextSlide()">SIGUIENTE →</button>
       </nav>
     </main>
   </div>
 
-  <!-- Story Index Drawer Modal -->
+  <!-- Drawer Modal -->
   <div class="overlay-modal" id="drawerModal" onclick="if(event.target===this) closeModal('drawerModal')">
     <div class="modal-box">
       <div style="display:flex;justify-content:space-between;align-items:center">
-        <h3>Índice de Stories</h3>
-        <button class="menu-btn" type="button" onclick="closeModal('drawerModal')">✕</button>
+        <h3>ÍNDICE DEL ARCHIVO</h3>
+        <button class="menu-btn" type="button" onclick="closeModal('drawerModal')">✕ CERRAR</button>
       </div>
-      <div id="drawerList" style="display:flex;flex-direction:column;gap:7px"></div>
+      <div id="drawerList" style="display:flex;flex-direction:column;gap:6px"></div>
     </div>
   </div>
 
-  <!-- FIFA Card Detail Modal -->
+  <!-- Cromo Modal -->
   <div class="overlay-modal" id="fifaModal" onclick="if(event.target===this) closeModal('fifaModal')">
     <div class="modal-box" id="fifaModalContent"></div>
   </div>
@@ -1196,7 +1431,7 @@ esperando que alguien le diga qué…</div>
        DATA (100% REAL 2026 STATS)
     ============================ */
     const STORY_TITLES = [
-      "00 · Portada Wrapped 2026",
+      "00 · Portada Wrapped ’26",
       "01 · Las cifras que dan miedo",
       "02 · Podio de cotorras & Lore",
       "03 · La Ley de las Encuestas",
@@ -1205,7 +1440,7 @@ esperando que alguien le diga qué…</div>
       "06 · Era IA, Token & Spotify",
       "07 · Mapa de Exiliados + Carnets",
       "08 · El Universo Sergio™",
-      "09 · Los 13 Cromos FIFA",
+      "09 · Los 13 Cromos (+ Secreta)",
       "10 · Trivia: ¿Quién soltó esto?",
       "11 · Ruleta Carnaval 2027 & PNG"
     ];
@@ -1222,6 +1457,8 @@ esperando que alguien le diga qué…</div>
       { l: "16", v: 4522 }, { l: "18", v: 5260 }, { l: "20", v: 5219 }, { l: "22", v: 6577, peak: true }
     ];
 
+    const BAND_COLORS = ['#D8FF3E', '#93C5FD', '#FFD60A', '#FF9F68', '#FCA5A5', '#A7F3D0', '#F9A8D4'];
+
     const MEMBERS = [
       {
         id: "nico", name: "Nico", handle: "nicopico🥸", emoji: "🥸", ovr: 97, pos: "MCO",
@@ -1235,9 +1472,9 @@ esperando que alguien le diga qué…</div>
       {
         id: "dani", name: "Dani", handle: "Daniel", emoji: "💻", ovr: 93, pos: "ING",
         msgs: 4532, pct: 11.9, stickers: 168, night: 237, polls: 16,
-        tag: "Creador de Webs & Gemini Pro",
-        stats: ["IA 99", "MAD 88", "FOT 12"],
-        bio: "25 €/mes en IA, programador de la web de Sergio y de este Wrapped, rey de los desayunos en La Cañada y autor de las fotos rotas en modo doble.",
+        tag: "Fantasma de Aula & Gemini Pro",
+        stats: ["IA 99", "MAD 88", "CL 01"],
+        bio: "No pisa clase ni medio día («vuelve a clase» -> «no»), pide Fortnite a las 10:09 AM, deja 260 diapositivas para las 22:53, gasta 25 €/mes en IA y programó la web de Sergio y este Wrapped.",
         quote: "«Ojalá salga el PSOE de nuevo para decir +4 añitos» (8 nov)",
         img: "img/cromos/dani.jpg"
       },
@@ -1253,7 +1490,7 @@ esperando que alguien le diga qué…</div>
       {
         id: "nicolas", name: "Nicolás", handle: "El Rallado", emoji: "🧱", ovr: 89, pos: "BUR",
         msgs: 2808, pct: 7.4, stickers: 63, night: 143, polls: 2,
-        tag: "Exiliado en Burgos · Veterano Autoescuela",
+        tag: "Exiliado en Burgos · Autoescuela",
         stats: ["VIN 94", "CAD 10", "OBR 91"],
         bio: "Odia AutoCAD y 120 piedras, entra a Geología faltando 5 min, saca 9 y 10 bebiendo vino y mira cómo trabajan en obra como el final boss de los jubilados.",
         quote: "«Vagabundo antes que trabajador» (21 oct)",
@@ -1280,7 +1517,7 @@ esperando que alguien le diga qué…</div>
       {
         id: "sergio", name: "Sergio", handle: "Sergio nazario", emoji: "🍳", ovr: 91, pos: "MVP",
         msgs: 1886, pct: 4.9, stickers: 217, night: 79, polls: 2,
-        tag: "Opción 4 en 97 Encuestas · Rey del Token",
+        tag: "Opción 4 en 97 Encuestas · Token",
         stats: ["ENC 99", "TOK 98", "MEM 05"],
         bio: "Billete falso de 100 € en Año Nuevo, peligro al volante, único con el Token del Fortnite, protagonista de su propia web y musa del poema épico de Abel.",
         quote: "«¿Quién hostias te escribe un correo en big 2026?» (1 dic)",
@@ -1353,14 +1590,14 @@ esperando que alguien le diga qué…</div>
 
     const LORE_WORDS = [
       { k: "Sergio", n: 660, top: "Nico (263), Nicolás (93), Dani (58)", note: "Mencionado casi 2 veces al día de media todo el año." },
-      { k: "Estudiar / Examen", n: 569, top: "Nico (190), Nicolás (101), Dani (59)", note: "Hablar de estudiar: 569 veces. Ir a clase: bastante menos." },
-      { k: "Fiesta / Salir", n: 325, top: "Nico (128), Imanol (37), Nicolás (32)", note: "El motor que mantiene vivo este grupo de enero a diciembre." },
-      { k: "IA / Gemini / GPT", n: 213, top: "Dani (86), Nico (66), Meta AI (14)", note: "De resolver tangentes a calcular 109 m de film verde." },
-      { k: "Café / Palacio", n: 172, top: "Dani (42), Abel (30), Vasil (27)", note: "El Palacio y La Cañada: vuestras verdaderas segundas casas." },
+      { k: "Estudiar", n: 569, top: "Nico (190), Nicolás (101), Dani (59)", note: "Hablar de estudiar: 569 veces. Ir a clase: bastante menos." },
+      { k: "Fiesta", n: 325, top: "Nico (128), Imanol (37), Nicolás (32)", note: "El motor que mantiene vivo este grupo de enero a diciembre." },
+      { k: "IA / GPT", n: 213, top: "Dani (86), Nico (66), Meta AI (14)", note: "De resolver tangentes a calcular 109 m de film verde." },
+      { k: "Café", n: 172, top: "Dani (42), Abel (30), Vasil (27)", note: "El Palacio y La Cañada: vuestras verdaderas segundas casas." },
       { k: "Estival", n: 160, top: "Nico (73), Dani (14), Imanol (13)", note: "Del aforo cerrado a la guerra de entradas de 10 € y +18." },
       { k: "Facto", n: 79, top: "Imanol (22), Nico (16), Sergio (10)", note: "Imanol lidera el ministerio oficial de los factos." },
       { k: "Aura", n: 52, top: "Nico (12), Imanol (12), Dani (10)", note: "Ganada en disfraces, perdida cuando Jose no prende la lumbre." },
-      { k: "Correa", n: 42, top: "Nico (17), Imanol (9), Nicolás (6)", note: "El premio más prestigioso de la bio oficial del grupo." },
+      { k: "Correa", n: 42, top: "Nico (17), Imanol (9), Nicolás (6)", note: "El galardón más prestigioso de la bio oficial del grupo." },
       { k: "Burgos", n: 41, top: "Nicolás (15), Nico (10), Sergio (7)", note: "La ciudad que recibió más hate que el Real Valladolid." }
     ];
 
@@ -1388,7 +1625,20 @@ esperando que alguien le diga qué…</div>
 
     const STUDENTS = [
       {
+        name: "Dani",
+        stamp: "DESAPARECIDO",
+        sub: "Ingeniería (Madrid) · Fantasma de Aula",
+        grades: [
+          { m: "Asistencia real (sin firma)", g: "0,5 DÍAS", pass: false },
+          { m: "Diapositivas a las 22:53", g: "260 / 500", pass: false },
+          { m: "Fortnite a las 10:09 AM", g: "SIEMPRE", pass: true },
+          { m: "2º Bach + Calculadora Hacks", g: "CARREADO", pass: true }
+        ],
+        note: "Cuando pisó clase en septiembre Nico flipó («otra cosa sorprendente: Dani en clase»); cuando le pidió «vuelve a ir a clase» respondió simplemente «no». Su mantra: «Dani del pasado decidió no ir a clase», «haber ido a Madrid que ahí no se hace nada» y «una ingeniería debería contar el doble que bachillerato/letras (y en la UVa el triple)»."
+      },
+      {
         name: "Nico",
+        stamp: "RECADERO",
         sub: "2º Bachillerato · Biblioteca & Gemini",
         grades: [
           { m: "Física (MAS)", g: "0,6", pass: false },
@@ -1400,6 +1650,7 @@ esperando que alguien le diga qué…</div>
       },
       {
         name: "Vasil",
+        stamp: "INVICTO",
         sub: "FP · Modo 'Vasil del Pasado'",
         grades: [
           { m: "Ortografía (Abril)", g: "30 faltas", pass: false },
@@ -1410,6 +1661,7 @@ esperando que alguien le diga qué…</div>
       },
       {
         name: "Nicolás",
+        stamp: "120 PIEDRAS",
         sub: "Burgos · Ingeniería & Vino",
         grades: [
           { m: "Geología (Entró faltando 5 min)", g: "EXPULSADO", pass: false },
@@ -1420,6 +1672,7 @@ esperando que alguien le diga qué…</div>
       },
       {
         name: "David",
+        stamp: "EXTRAORDINARIA",
         sub: "UVa · El Extraordinario",
         grades: [
           { m: "Récord días seguidos clase", g: "2 DÍAS", pass: true },
@@ -1430,6 +1683,7 @@ esperando que alguien le diga qué…</div>
       },
       {
         name: "Yeray & Pedro",
+        stamp: "+0,47",
         sub: "Políticas (Madrid) & Bach",
         grades: [
           { m: "Yeray: Derecho (por foto/asistencia)", g: "9,0", pass: true },
@@ -1442,23 +1696,23 @@ esperando que alguien le diga qué…</div>
 
     const CITIES = [
       {
-        name: "Cuéllar", emoji: "🏰", who: "Cuartel General",
+        name: "Cuéllar", code: "SG-01", emoji: "🏰", who: "Cuartel General",
         text: "El Palacio, La Cañada, La Avenida, la peña y la montaña rusa del Estival + Fontys (del caos de menores a las entradas de 10 € con 600 personas). Mención a la cruzada antivaper para proteger el aroma a lavanda del Froiz."
       },
       {
-        name: "Burgos", emoji: "❄️", who: "Nicolás El Rallado",
+        name: "Burgos", code: "BU-09", emoji: "❄️", who: "Nicolás El Rallado",
         text: "AutoCAD, 120 piedras, tintos gigantes a 4 €, bono de pintas, un concierto therian en directo, 1h30 de bus aguantando críticas de geometría y un piso desconocido a las 4:12 AM («solo era un cruising spot oculto»)."
       },
       {
-        name: "Salamanca", emoji: "🐸", who: "Jairo",
+        name: "Salamanca", code: "SA-37", emoji: "🐸", who: "Jairo",
         text: "Novatadas de pitufo, oveja y pijo; haciendo mudanzas de desconocidos; 250 € entre tragaperras y bingo; un kebab CON PORTERO a las 6 AM y un volquete histórico en la habitación."
       },
       {
-        name: "Valladolid", emoji: "🟣", who: "David & Abel",
+        name: "Valladolid", code: "VA-47", emoji: "🟣", who: "David & Abel",
         text: "Jueves universitarios, colchón hinchable para tres, la UVa casi en llamas, ferias de septiembre y el milagroso 5–0 del Pucela el 12 de octubre («haced foto que no se repite»)."
       },
       {
-        name: "Madrid", emoji: "🚇", who: "Dani & Yeray",
+        name: "Madrid", code: "M-28", emoji: "🚇", who: "Dani & Yeray",
         text: "Cercanías, 12 °C mientras Cuéllar está a -2 °C, aviso de bomba en la calle de Yeray, debate con Almeida, panettones a 26 € y el eterno grito de guerra: «bombardeen Somosaguas»."
       }
     ];
@@ -1523,9 +1777,9 @@ esperando que alguien le diga qué…</div>
       slides[idx].scrollTop = 0;
 
       storyFrame.className = `story-frame theme-${idx}`;
-      slideCounter.textContent = `${idx + 1} / ${totalSlides}`;
+      slideCounter.textContent = `${String(idx + 1).padStart(2, '0')}/${totalSlides}`;
       prevBtn.disabled = idx === 0;
-      nextBtn.textContent = idx === totalSlides - 1 ? '↻ Volver al inicio' : 'Siguiente →';
+      nextBtn.textContent = idx === totalSlides - 1 ? '↻ INICIO' : 'SIGUIENTE →';
 
       const segs = progressBar.querySelectorAll('.progress-seg');
       segs.forEach((seg, i) => {
@@ -1552,7 +1806,6 @@ esperando que alguien le diga qué…</div>
     function openModal(id) { document.getElementById(id).classList.add('open'); }
     function closeModal(id) { document.getElementById(id).classList.remove('open'); }
 
-    // Keyboard nav
     document.addEventListener('keydown', (e) => {
       if (document.querySelector('.overlay-modal.open')) {
         if (e.key === 'Escape') { closeModal('drawerModal'); closeModal('fifaModal'); }
@@ -1562,7 +1815,6 @@ esperando que alguien le diga qué…</div>
       if (e.key === 'ArrowLeft') prevSlide();
     });
 
-    // Touch swipe nav
     let touchStartX = 0, touchStartY = 0;
     storyFrame.addEventListener('touchstart', (e) => {
       touchStartX = e.touches[0].clientX;
@@ -1578,7 +1830,7 @@ esperando que alguien le diga qué…</div>
     }, { passive: true });
 
     /* ============================
-       SLIDE 1: COUNTS & CHARTS
+       SLIDE 1: COUNTS & CHART
     ============================ */
     let countedOnce = false;
     function animateCounts() {
@@ -1586,7 +1838,7 @@ esperando que alguien le diga qué…</div>
       countedOnce = true;
       document.querySelectorAll('[data-count]').forEach(el => {
         const target = parseInt(el.dataset.count, 10);
-        const dur = 750;
+        const dur = 650;
         const start = performance.now();
         function step(now) {
           const p = Math.min(1, (now - start) / dur);
@@ -1614,10 +1866,10 @@ esperando que alguien le diga qué…</div>
         </div>`;
       }).join('');
 
-      document.getElementById('chartTitle').textContent = mode === 'month' ? 'Mensajes por mes' : 'Mensajes por franja (2h)';
+      document.getElementById('chartTitle').textContent = mode === 'month' ? 'MENSAJES POR MES' : 'MENSAJES POR FRANJA (2H)';
       document.getElementById('chartCaption').innerHTML = mode === 'month'
-        ? '📈 Meses pico: <b>Octubre (6.033)</b> y <b>Junio (5.614)</b>. El mes más tranquilo: Abril (1.369).'
-        : '🌙 Hora punta absoluta: <b>21:00–22:59 (6.577 msgs)</b>. Pero entre las 01:00 y 06:59 se mandaron <b>2.058</b> mensajes.';
+        ? '📈 Meses pico en rojo: <b>Octubre (6.033)</b> y <b>Junio (5.614)</b>. El más tranquilo: Abril (1.369).'
+        : '🌙 Hora punta: <b>21:00–22:59 (6.577 msgs)</b>. Entre 01:00 y 06:59 se mandaron <b>2.058</b> mensajes.';
     }
 
     /* ============================
@@ -1626,12 +1878,11 @@ esperando que alguien le diga qué…</div>
     function initRankingAndLore() {
       const list = document.getElementById('rankingList');
       const maxMsgs = MEMBERS[0].msgs;
-      const medals = ['🥇', '🥈', '🥉'];
       list.innerHTML = MEMBERS.map((m, i) => `
         <div class="rank-row">
-          <span class="rank-pos">${medals[i] || (i + 1) + 'º'}</span>
+          <span class="rank-pos ${i===0?'top1':''}">${i + 1}º</span>
           <div class="rank-mid">
-            <span class="rank-name">${m.emoji} ${m.name} <span style="font-weight:400;color:var(--muted);font-size:11px">(${m.pct}%)</span></span>
+            <span class="rank-name">${m.emoji} ${m.name} <span style="font-weight:500;color:#666;font-size:11px">(${m.pct}%)</span></span>
             <div class="rank-track"><div class="rank-fill" style="width:${Math.max(4, Math.round(m.msgs / maxMsgs * 100))}%"></div></div>
           </div>
           <span class="rank-val">${m.msgs.toLocaleString('es-ES')}</span>
@@ -1652,14 +1903,14 @@ esperando que alguien le diga qué…</div>
       }
       const w = LORE_WORDS[idx];
       document.getElementById('loreDetail').innerHTML = `
-        <div style="font-size:22px;font-family:var(--font-display);font-weight:800;color:var(--accent)">${w.n} veces en 2026</div>
-        <div style="margin-top:4px"><b style="color:#fff">Top spammers:</b> ${w.top}</div>
-        <div style="margin-top:4px">${w.note}</div>
+        <div style="font-family:var(--font-display);font-size:22px;color:#1D4ED8">${w.n} VECES EN 2026</div>
+        <div style="margin-top:3px"><b>Top spammers:</b> ${w.top}</div>
+        <div style="margin-top:3px;color:#444">${w.note}</div>
       `;
     }
 
     /* ============================
-       SLIDE 3: INTERACTIVE POLL
+       SLIDE 3: POLL
     ============================ */
     const SERGIO_EMOJIS = ['🤡', '☠️', '🍳', '🤮', '🧌', '🍑', '🥵', '🚑'];
     let sergioEmojiIdx = 0;
@@ -1667,16 +1918,16 @@ esperando que alguien le diga qué…</div>
 
     function initPoll() {
       const opts = [
-        { label: "El 0,6 en Física y los 200 cubatas de Nico", pct: 18 },
-        { label: "La capea del 7N y el hombro de Yeray", pct: 15 },
-        { label: "Tortugas Ninja al vacío en Halloween", pct: 11 },
-        { label: "Sergio", isSergio: true, pct: 56 }
+        { label: "El 0,6 en Física y los 200 cubatas de Nico" },
+        { label: "La capea del 7N y el hombro de Yeray" },
+        { label: "Tortugas Ninja al vacío en Halloween" },
+        { label: "Sergio", isSergio: true }
       ];
       const box = document.getElementById('pollContainer');
       box.innerHTML = opts.map((o, i) => `
         <button class="poll-opt" type="button" data-idx="${i}" onclick="votePoll(${i})">
           <div class="poll-bar"></div>
-          <span class="poll-label">${o.isSergio ? 'Sergio <span id="sergioEmoji">🤡</span>' : o.label}</span>
+          <span>${o.isSergio ? 'Sergio <span id="sergioEmoji">🤡</span>' : o.label}</span>
           <span class="poll-pct"></span>
         </button>
       `).join('');
@@ -1694,13 +1945,14 @@ esperando que alguien le diga qué…</div>
       const pcts = choice === 3 ? [12, 10, 8, 70] : [22, 16, 13, 49];
       const btns = document.querySelectorAll('#pollContainer .poll-opt');
       btns.forEach((b, i) => {
+        b.classList.add('voted');
         b.classList.toggle('selected', i === choice);
         b.querySelector('.poll-bar').style.width = pcts[i] + '%';
         b.querySelector('.poll-pct').textContent = pcts[i] + '%';
       });
       document.getElementById('pollFeedback').textContent = choice === 3
-        ? "✔ Como dicta la Constitución de cerveja: Sergio arrasa."
-        : "⚠ Da igual lo que votes: Sergio gana igual (o te toca salsa de pepinillos).";
+        ? "✔ COMO DICTA LA CONSTITUCIÓN DE CERVEJA: SERGIO ARRASA."
+        : "⚠ DA IGUAL LO QUE VOTES: SERGIO GANA IGUAL (O SALSA DE PEPINILLOS).";
       if (!pollVoted) { pollVoted = true; fireConfetti(35); }
     }
 
@@ -1728,7 +1980,7 @@ esperando que alguien le diga qué…</div>
     function initStudents() {
       const tabs = document.getElementById('studentTabs');
       tabs.innerHTML = STUDENTS.map((s, i) =>
-        `<button class="tab-btn ${i===0?'active':''}" type="button" onclick="selectStudent(${i}, this)">${s.name}</button>`
+        `<button class="tab-btn ${i===0?'active':''}" type="button" onclick="selectStudent(${i}, this)">${s.name.toUpperCase()}</button>`
       ).join('');
       selectStudent(0);
     }
@@ -1740,27 +1992,32 @@ esperando que alguien le diga qué…</div>
       }
       const s = STUDENTS[idx];
       document.getElementById('studentCard').innerHTML = `
-        <div class="kicker">${s.sub}</div>
-        <h3 style="font-size:20px;margin:4px 0 8px">${s.name}</h3>
+        <div class="report-header">
+          <div>
+            <div style="font-family:var(--font-mono);font-size:10.5px;font-weight:700;color:#1D4ED8">${s.sub.toUpperCase()}</div>
+            <div style="font-family:var(--font-display);font-size:21px;margin-top:2px">${s.name.toUpperCase()}</div>
+          </div>
+          <span class="stamp-box">${s.stamp}</span>
+        </div>
         <div>
           ${s.grades.map(g => `
             <div class="grade-row">
-              <span style="font-size:13px">${g.m}</span>
-              <span class="grade-pill ${g.pass?'pass':''}">${g.g}</span>
+              <span>${g.m}</span>
+              <span class="grade-badge ${g.pass?'pass':''}">${g.g}</span>
             </div>
           `).join('')}
         </div>
-        <p class="lead" style="font-size:12.5px;margin-top:10px">${s.note}</p>
+        <p style="font-size:12.5px;margin-top:10px;padding-top:8px;border-top:2px solid #111;color:#222">${s.note}</p>
       `;
     }
 
     /* ============================
-       SLIDE 7: CITIES MAP
+       SLIDE 7: CITIES
     ============================ */
     function initCities() {
       const tabs = document.getElementById('cityTabs');
       tabs.innerHTML = CITIES.map((c, i) =>
-        `<button class="tab-btn ${i===0?'active':''}" type="button" onclick="selectCity(${i}, this)">${c.emoji} ${c.name}</button>`
+        `<button class="tab-btn ${i===0?'active':''}" type="button" onclick="selectCity(${i}, this)">${c.emoji} ${c.name.toUpperCase()}</button>`
       ).join('');
       selectCity(0);
     }
@@ -1772,14 +2029,17 @@ esperando que alguien le diga qué…</div>
       }
       const c = CITIES[idx];
       document.getElementById('cityCard').innerHTML = `
-        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
-          <span style="font-size:32px">${c.emoji}</span>
-          <div>
-            <h3 style="font-size:19px">${c.name}</h3>
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent)">${c.who}</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #111;padding-bottom:7px;margin-bottom:8px">
+          <div style="display:flex;align-items:center;gap:8px">
+            <span style="font-size:28px">${c.emoji}</span>
+            <div>
+              <div style="font-family:var(--font-display);font-size:18px;line-height:1">${c.name.toUpperCase()}</div>
+              <div style="font-family:var(--font-mono);font-size:11px;font-weight:700;color:#14532D">${c.who}</div>
+            </div>
           </div>
+          <span style="font-family:var(--font-mono);font-size:11px;font-weight:700;background:#111;color:#FFD60A;padding:3px 7px">${c.code}</span>
         </div>
-        <div class="tl-desc" style="font-size:13px">${c.text}</div>
+        <div style="font-size:13px;line-height:1.42;color:#222">${c.text}</div>
       `;
     }
 
@@ -1793,11 +2053,11 @@ esperando que alguien le diga qué…</div>
     function dodgeReject(e) {
       e.preventDefault();
       dodgeCount++;
-      const maxX = Math.max(40, sergioArena.clientWidth - rejectBtn.offsetWidth - 20);
-      const maxY = Math.max(30, sergioArena.clientHeight - rejectBtn.offsetHeight - 16);
+      const maxX = Math.max(40, sergioArena.clientWidth - rejectBtn.offsetWidth - 18);
+      const maxY = Math.max(30, sergioArena.clientHeight - rejectBtn.offsetHeight - 14);
       rejectBtn.style.position = 'absolute';
-      rejectBtn.style.left = (10 + Math.random() * maxX) + 'px';
-      rejectBtn.style.top = (8 + Math.random() * maxY) + 'px';
+      rejectBtn.style.left = (9 + Math.random() * maxX) + 'px';
+      rejectBtn.style.top = (7 + Math.random() * maxY) + 'px';
       const lines = [
         "En Cuéllar solo rechaza Sergio 💅",
         "No se puede, como en la realidad 🏃‍♂️",
@@ -1812,71 +2072,77 @@ esperando que alguien le diga qué…</div>
     rejectBtn.addEventListener('click', dodgeReject);
 
     function matchSergio() {
-      document.getElementById('arenaText').innerHTML = "💖 <span style='color:#ff6b9d'>¡MATCH CONFIRMADO!</span> Sergio ya está preparando el kalimotxo.";
+      document.getElementById('arenaText').innerHTML = "💖 <b>¡MATCH CONFIRMADO!</b> Sergio ya está preparando el kalimotxo.";
       fireConfetti(70);
     }
 
     function togglePoem(btn) {
       const box = document.getElementById('abelPoem');
       const open = box.classList.toggle('open');
-      btn.textContent = open ? 'Ocultar' : 'Leer';
+      btn.textContent = open ? 'OCULTAR' : 'LEER';
     }
 
     /* ============================
-       SLIDE 9: FIFA CARDS
+       SLIDE 9: COLLECTIBLE STICKERS
     ============================ */
     function initFifaGrid() {
       const grid = document.getElementById('fifaGrid');
-      grid.innerHTML = MEMBERS.map((m, i) => `
-        <div class="fifa-card" onclick="openFifaModal(${i})">
-          <div class="fifa-top">
-            <div>
-              <div class="fifa-ovr">${m.ovr}</div>
-              <div class="fifa-pos">${m.pos} · #${i + 1}</div>
-            </div>
-            <div class="fifa-avatar">
-              <img src="${m.img}" alt="${m.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <span style="display:none;align-items:center;justify-content:center;width:100%;height:100%">${m.emoji}</span>
-            </div>
+      grid.innerHTML = MEMBERS.map((m, i) => {
+        const band = BAND_COLORS[i % BAND_COLORS.length];
+        return `
+        <div class="sticker-card" onclick="openFifaModal(${i})">
+          <div class="sticker-band" style="background:${band}">
+            <span>#${i + 1} · ${m.pos}</span>
+            <span class="sticker-ovr">${m.ovr}</span>
           </div>
-          <div>
-            <div class="fifa-name">${m.name}</div>
-            <div class="fifa-tag">${m.tag}</div>
+          <div class="sticker-body">
+            <div class="sticker-head">
+              <div class="sticker-avatar">
+                <img src="${m.img}" alt="${m.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <span style="display:none;align-items:center;justify-content:center;width:100%;height:100%">${m.emoji}</span>
+              </div>
+              <div style="min-width:0">
+                <div class="sticker-name">${m.name}</div>
+                <div class="sticker-sub">${m.msgs.toLocaleString('es-ES')} msgs</div>
+              </div>
+            </div>
+            <div class="sticker-tag">${m.tag}</div>
           </div>
-          <div class="fifa-mini">${m.msgs.toLocaleString('es-ES')} msgs · ${m.stickers} stickers</div>
-          <div class="fifa-stats">
+          <div class="sticker-foot">
             <span>${m.stats[0]}</span>
             <span>${m.stats[1]}</span>
             <span>${m.stats[2]}</span>
           </div>
         </div>
-      `).join('');
+      `;
+      }).join('');
     }
 
     function openFifaModal(idx) {
       const m = MEMBERS[idx];
+      const band = BAND_COLORS[idx % BAND_COLORS.length];
       document.getElementById('fifaModalContent').innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
-          <div style="display:flex;gap:12px;align-items:center">
-            <div class="fifa-avatar" style="width:62px;height:62px;font-size:34px">
-              <img src="${m.img}" alt="${m.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <span style="display:none;align-items:center;justify-content:center;width:100%;height:100%">${m.emoji}</span>
-            </div>
-            <div>
-              <div class="kicker">${m.pos} · OVR ${m.ovr} · #${idx + 1} EN EL CHAT</div>
-              <h2 style="font-size:24px">${m.name}</h2>
-              <div style="font-size:12px;color:var(--muted)">${m.handle}</div>
-            </div>
-          </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;background:${band};border:2px solid #111;padding:8px 10px">
+          <span style="font-family:var(--font-mono);font-size:11.5px;font-weight:700">#${idx + 1} DEL CHAT · POS ${m.pos} · OVR ${m.ovr}</span>
           <button class="menu-btn" type="button" onclick="closeModal('fifaModal')">✕</button>
         </div>
-        <div class="badge-row">
-          <span class="badge">💬 ${m.msgs.toLocaleString('es-ES')} msgs (${m.pct}%)</span>
-          <span class="badge">🎭 ${m.stickers} stickers</span>
-          <span class="badge">🌙 ${m.night} madrugada</span>
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="sticker-avatar" style="width:64px;height:64px;font-size:34px">
+            <img src="${m.img}" alt="${m.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <span style="display:none;align-items:center;justify-content:center;width:100%;height:100%">${m.emoji}</span>
+          </div>
+          <div>
+            <div style="font-family:var(--font-display);font-size:24px;text-transform:uppercase;line-height:1">${m.name}</div>
+            <div style="font-family:var(--font-mono);font-size:11.5px;color:#555;margin-top:3px">${m.handle}</div>
+          </div>
         </div>
-        <div class="card" style="font-size:13.5px;line-height:1.45">${m.bio}</div>
-        <div class="card" style="border-left:3px solid var(--accent);font-size:13px;font-style:italic;color:#fff">${m.quote}</div>
+        <div class="chip-row">
+          <span class="chip">${m.msgs.toLocaleString('es-ES')} MSGS (${m.pct}%)</span>
+          <span class="chip">${m.stickers} STICKERS</span>
+          <span class="chip">${m.night} MADRUGADA</span>
+        </div>
+        <div class="card-flat" style="font-size:13px;line-height:1.45">${m.bio}</div>
+        <div class="card-flat card-yellow" style="font-size:13px;font-weight:700;font-style:italic">${m.quote}</div>
       `;
       openModal('fifaModal');
     }
@@ -1890,17 +2156,17 @@ esperando que alguien le diga qué…</div>
       const box = document.getElementById('quizBox');
       if (qIdx >= QUIZ.length) {
         let rank = "Eres literalmente Sergio 🤡";
-        if (qScore >= 9) rank = "👑 Dios Supremo de la Peña";
-        else if (qScore >= 7) rank = "🍺 Veterano del Descoloke";
-        else if (qScore >= 5) rank = "📚 Nini de Categoría";
-        else if (qScore >= 3) rank = "🚌 Exiliado despistado";
+        if (qScore >= 9) rank = "👑 DIOS SUPREMO DE LA PEÑA";
+        else if (qScore >= 7) rank = "🍺 VETERANO DEL DESCOLOKE";
+        else if (qScore >= 5) rank = "📚 NINI DE CATEGORÍA";
+        else if (qScore >= 3) rank = "🚌 EXILIADO DESPISTADO";
         box.innerHTML = `
-          <div style="text-align:center;padding:12px 4px">
-            <div class="kicker">RESULTADO FINAL</div>
-            <div style="font-family:var(--font-display);font-size:48px;font-weight:800;color:var(--accent);margin:6px 0">${qScore} / ${QUIZ.length}</div>
-            <h3 style="font-size:20px;margin-bottom:8px">${rank}</h3>
-            <p class="lead" style="margin-bottom:14px">Pasa captura por el grupo para demostrar quién lee y quién solo manda stickers.</p>
-            <button class="cta-btn" type="button" onclick="resetQuiz()">↻ Jugar otra vez</button>
+          <div style="text-align:center;padding:10px 4px">
+            <div style="font-family:var(--font-mono);font-size:11px;font-weight:700">RESULTADO FINAL</div>
+            <div style="font-family:var(--font-display);font-size:50px;margin:6px 0">${qScore} / ${QUIZ.length}</div>
+            <div style="display:inline-block;background:#FFD60A;border:2px solid #111;padding:4px 10px;font-family:var(--font-display);font-size:15px;margin-bottom:10px">${rank}</div>
+            <p style="margin-bottom:14px">Pasa captura por el grupo para ver quién lee y quién solo manda stickers.</p>
+            <button class="btn btn-dark" type="button" onclick="resetQuiz()">↻ JUGAR OTRA VEZ</button>
           </div>
         `;
         if (qScore >= 6) fireConfetti(70);
@@ -1908,7 +2174,7 @@ esperando que alguien le diga qué…</div>
       }
 
       const item = QUIZ[qIdx];
-      document.getElementById('quizProgress').textContent = `PREGUNTA ${qIdx + 1} / ${QUIZ.length}`;
+      document.getElementById('quizProgress').textContent = `PREGUNTA ${String(qIdx + 1).padStart(2, '0')}/${QUIZ.length}`;
       document.getElementById('quizScore').textContent = `PUNTOS: ${qScore}`;
       document.getElementById('quizQuote').textContent = item.q;
       document.getElementById('quizFeedback').textContent = '';
@@ -1929,14 +2195,14 @@ esperando que alguien le diga qué…</div>
       if (choice === item.a) {
         qScore++;
         document.getElementById('quizScore').textContent = `PUNTOS: ${qScore}`;
-        document.getElementById('quizFeedback').innerHTML = `<b style="color:#38f2af">¡CLAVADO!</b> Fue <b>${item.a}</b> · ${item.ctx}`;
+        document.getElementById('quizFeedback').innerHTML = `<b style="color:#14532D">✔ CLAVADO.</b> Fue <b>${item.a}</b> · ${item.ctx}`;
       } else {
         btn.classList.add('wrong');
-        document.getElementById('quizFeedback').innerHTML = `<b style="color:#ff8a80">Fallo.</b> La soltó <b>${item.a}</b> · ${item.ctx}`;
+        document.getElementById('quizFeedback').innerHTML = `<b style="color:#E5392E">✘ FALLO.</b> La soltó <b>${item.a}</b> · ${item.ctx}`;
       }
       const nxt = document.getElementById('quizNextBtn');
       nxt.style.display = 'block';
-      nxt.textContent = qIdx === QUIZ.length - 1 ? 'Ver mi rango final 🏆' : 'Siguiente pregunta →';
+      nxt.textContent = qIdx === QUIZ.length - 1 ? 'VER MI RANGO FINAL 🏆' : 'SIGUIENTE PREGUNTA →';
     }
 
     function nextQuizQuestion() {
@@ -1947,13 +2213,14 @@ esperando que alguien le diga qué…</div>
     function resetQuiz() {
       qIdx = 0; qScore = 0;
       document.getElementById('quizBox').innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-family:var(--font-mono);font-size:12px;color:var(--accent)">
-          <span id="quizProgress"></span><span id="quizScore"></span>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-family:var(--font-mono);font-size:11.5px;font-weight:700">
+          <span id="quizProgress"></span>
+          <span id="quizScore" style="background:#111;color:#FFD60A;padding:2px 8px"></span>
         </div>
-        <div class="quiz-quote" id="quizQuote"></div>
-        <div class="quiz-opts" id="quizOpts" style="margin-top:12px"></div>
-        <div id="quizFeedback" style="font-size:12.5px;margin-top:10px;min-height:36px;color:var(--muted);line-height:1.35"></div>
-        <button class="cta-btn" id="quizNextBtn" type="button" style="margin-top:8px;display:none" onclick="nextQuizQuestion()">Siguiente pregunta →</button>
+        <div class="quiz-poster" id="quizQuote"></div>
+        <div class="quiz-opts" id="quizOpts"></div>
+        <div id="quizFeedback" style="font-size:12.5px;margin-top:10px;min-height:36px;color:#333;line-height:1.38"></div>
+        <button class="btn btn-dark" id="quizNextBtn" type="button" style="margin-top:8px;display:none" onclick="nextQuizQuestion()">SIGUIENTE PREGUNTA →</button>
       `;
       renderQuiz();
     }
@@ -1963,13 +2230,13 @@ esperando que alguien le diga qué…</div>
     ============================ */
     let wheelAngle = 0;
     let spinning = false;
-    const WHEEL_COLORS = ['#c8ff00', '#ff2e93', '#00f0ff', '#ff7a00', '#9b5cff', '#38f2af', '#ffd43b', '#ff5757'];
+    const WHEEL_COLORS = ['#FFFDF9', '#FFD60A', '#FF6B9D', '#93C5FD', '#D8FF3E', '#FDBA74'];
 
     function drawWheel() {
       const canvas = document.getElementById('wheelCanvas');
       if (!canvas) return;
       const ctx = canvas.getContext('2d');
-      const cx = canvas.width / 2, cy = canvas.height / 2, r = cx - 8;
+      const cx = canvas.width / 2, cy = canvas.height / 2, r = cx - 4;
       const n = CARNIVAL_ITEMS.length;
       const arc = (2 * Math.PI) / n;
 
@@ -1986,28 +2253,28 @@ esperando que alguien le diga qué…</div>
         ctx.closePath();
         ctx.fillStyle = WHEEL_COLORS[i % WHEEL_COLORS.length];
         ctx.fill();
-        ctx.strokeStyle = '#0c0c14';
+        ctx.strokeStyle = '#111111';
         ctx.lineWidth = 2;
         ctx.stroke();
 
         ctx.save();
         ctx.rotate(start + arc / 2);
         ctx.textAlign = 'right';
-        ctx.fillStyle = '#090910';
-        ctx.font = '700 11px "Space Grotesk", sans-serif';
-        ctx.fillText(CARNIVAL_ITEMS[i], r - 12, 4);
+        ctx.fillStyle = '#111111';
+        ctx.font = '700 11px "DM Sans", sans-serif';
+        ctx.fillText(CARNIVAL_ITEMS[i], r - 10, 4);
         ctx.restore();
       }
 
       ctx.beginPath();
       ctx.arc(0, 0, 22, 0, 2 * Math.PI);
-      ctx.fillStyle = '#0e0e18';
+      ctx.fillStyle = '#111111';
       ctx.fill();
-      ctx.strokeStyle = '#fff';
-      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#FFFDF9';
+      ctx.lineWidth = 2.5;
       ctx.stroke();
-      ctx.fillStyle = '#fff';
-      ctx.font = '700 13px sans-serif';
+      ctx.fillStyle = '#D8FF3E';
+      ctx.font = '700 13px monospace';
       ctx.textAlign = 'center';
       ctx.fillText('27', 0, 5);
       ctx.restore();
@@ -2017,11 +2284,11 @@ esperando que alguien le diga qué…</div>
       if (spinning) return;
       spinning = true;
       document.getElementById('spinBtn').disabled = true;
-      document.getElementById('wheelResult').textContent = 'Girando destino de Carnaval 2027...';
+      document.getElementById('wheelResult').textContent = 'GIRANDO DESTINO CARNAVAL 2027...';
 
       const startAngle = wheelAngle;
       const extraSpin = (5 + Math.random() * 4) * 2 * Math.PI;
-      const duration = 3400;
+      const duration = 3300;
       const startTime = performance.now();
 
       function animate(now) {
@@ -2036,10 +2303,9 @@ esperando que alguien le diga qué…</div>
           document.getElementById('spinBtn').disabled = false;
           const n = CARNIVAL_ITEMS.length;
           const arc = (2 * Math.PI) / n;
-          // Pointer is at top (-PI/2)
           let norm = ((-Math.PI / 2 - wheelAngle) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI);
           const winnerIdx = Math.floor(norm / arc) % n;
-          document.getElementById('wheelResult').innerHTML = `🎉 GANADOR 2027: <u>${CARNIVAL_ITEMS[winnerIdx]}</u>`;
+          document.getElementById('wheelResult').innerHTML = `🎉 GANADOR: <span style="background:#FFD60A;padding:1px 6px;border:2px solid #111">${CARNIVAL_ITEMS[winnerIdx]}</span>`;
           fireConfetti(85);
         }
       }
@@ -2047,7 +2313,7 @@ esperando que alguien le diga qué…</div>
     }
 
     /* ============================
-       PERSONAL PNG CARD GENERATOR
+       FLAT EDITORIAL POSTER PNG
     ============================ */
     function initShareSelector() {
       const sel = document.getElementById('memberSelect');
@@ -2061,10 +2327,10 @@ esperando que alguien le diga qué…</div>
       const idx = parseInt(document.getElementById('memberSelect').value, 10) || 0;
       const m = MEMBERS[idx];
       document.getElementById('sharePreview').innerHTML = `
-        <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent)">#${idx + 1} DEL GRUPO · OVR ${m.ovr}</div>
-        <div style="font-family:var(--font-display);font-size:20px;font-weight:800;margin:2px 0">${m.emoji} ${m.name}</div>
-        <div style="color:#fff;font-weight:600">${m.tag}</div>
-        <div style="color:var(--muted);margin-top:4px">${m.msgs.toLocaleString('es-ES')} mensajes (${m.pct}%) · ${m.stickers} stickers · ${m.night} de madrugada</div>
+        <div style="font-family:var(--font-mono);font-size:11px;font-weight:700">#${idx + 1} DEL GRUPO // OVR ${m.ovr}</div>
+        <div style="font-family:var(--font-display);font-size:19px;text-transform:uppercase;margin:2px 0">${m.emoji} ${m.name}</div>
+        <div style="font-weight:700">${m.tag}</div>
+        <div style="color:#444;margin-top:3px">${m.msgs.toLocaleString('es-ES')} mensajes (${m.pct}%) · ${m.stickers} stickers · ${m.night} madrugada</div>
       `;
     }
 
@@ -2088,105 +2354,115 @@ esperando que alguien le diga qué…</div>
     function downloadPersonalCard() {
       const idx = parseInt(document.getElementById('memberSelect').value, 10) || 0;
       const m = MEMBERS[idx];
+      const accent = BAND_COLORS[idx % BAND_COLORS.length];
       const c = document.createElement('canvas');
       c.width = 1080;
       c.height = 1350;
       const ctx = c.getContext('2d');
 
-      // Background gradient
-      const grd = ctx.createLinearGradient(0, 0, 1080, 1350);
-      grd.addColorStop(0, '#131b05');
-      grd.addColorStop(0.5, '#0c0b1a');
-      grd.addColorStop(1, '#26081a');
-      ctx.fillStyle = grd;
+      // Flat warm paper background (NO GRADIENTS)
+      ctx.fillStyle = '#F4EFE6';
       ctx.fillRect(0, 0, 1080, 1350);
 
-      // Glows
-      const g1 = ctx.createRadialGradient(900, 180, 30, 900, 180, 480);
-      g1.addColorStop(0, 'rgba(200,255,0,0.28)');
-      g1.addColorStop(1, 'rgba(200,255,0,0)');
-      ctx.fillStyle = g1;
-      ctx.fillRect(0, 0, 1080, 1350);
+      // Outer ink frame + hard shadow
+      ctx.fillStyle = '#111111';
+      ctx.fillRect(62, 62, 972, 1242);
+      ctx.fillStyle = '#FFFDF9';
+      ctx.fillRect(46, 46, 972, 1242);
+      ctx.strokeStyle = '#111111';
+      ctx.lineWidth = 6;
+      ctx.strokeRect(46, 46, 972, 1242);
 
-      // Border card
-      ctx.strokeStyle = 'rgba(255,255,255,0.2)';
-      ctx.lineWidth = 4;
+      // Top black masthead bar
+      ctx.fillStyle = '#111111';
+      ctx.fillRect(46, 46, 972, 94);
+      ctx.fillStyle = '#D8FF3E';
+      ctx.font = '700 30px monospace';
+      ctx.fillText('CERVEJA WRAPPED 2026 // ARCHIVO OFICIAL', 90, 104);
+
+      // Colored accent header strip
+      ctx.fillStyle = accent;
+      ctx.fillRect(46, 140, 972, 235);
+      ctx.strokeStyle = '#111111';
+      ctx.lineWidth = 5;
       ctx.beginPath();
-      ctx.roundRect(56, 56, 968, 1238, 44);
+      ctx.moveTo(46, 375);
+      ctx.lineTo(1018, 375);
       ctx.stroke();
 
-      // Header
-      ctx.fillStyle = '#c8ff00';
-      ctx.font = '700 32px monospace';
-      ctx.fillText('CERVEJA WRAPPED 2026 · TARJETA OFICIAL', 110, 145);
+      // OVR Stamp box
+      ctx.fillStyle = '#111111';
+      ctx.fillRect(96, 186, 250, 148);
+      ctx.fillStyle = '#FFFDF9';
+      ctx.fillRect(88, 178, 250, 148);
+      ctx.strokeRect(88, 178, 250, 148);
+      ctx.fillStyle = '#111111';
+      ctx.font = '700 24px monospace';
+      ctx.fillText(`#${idx + 1} · POS ${m.pos}`, 112, 218);
+      ctx.font = '900 84px sans-serif';
+      ctx.fillText(String(m.ovr), 112, 305);
 
-      // Rank & OVR
-      ctx.fillStyle = '#ffd43b';
-      ctx.font = '800 92px sans-serif';
-      ctx.fillText(`OVR ${m.ovr}`, 110, 265);
-      ctx.fillStyle = 'rgba(255,255,255,0.75)';
-      ctx.font = '700 34px monospace';
-      ctx.fillText(`#${idx + 1} EN EL CHAT · POS ${m.pos}`, 110, 320);
-
-      // Emoji badge
-      ctx.font = '150px sans-serif';
-      ctx.fillText(m.emoji, 770, 290);
+      // Emoji box on right
+      ctx.fillStyle = '#111111';
+      ctx.fillRect(796, 186, 170, 148);
+      ctx.fillStyle = '#FFFDF9';
+      ctx.fillRect(788, 178, 170, 148);
+      ctx.strokeRect(788, 178, 170, 148);
+      ctx.font = '104px sans-serif';
+      ctx.fillText(m.emoji, 818, 288);
 
       // Name & Tag
-      ctx.fillStyle = '#ffffff';
-      ctx.font = '800 84px sans-serif';
-      ctx.fillText(m.name, 110, 455);
-      ctx.fillStyle = '#00f0ff';
-      ctx.font = '700 36px sans-serif';
-      wrapCanvasText(ctx, m.tag, 110, 515, 860, 44);
+      ctx.fillStyle = '#111111';
+      ctx.font = '900 86px sans-serif';
+      ctx.fillText(m.name.toUpperCase(), 88, 480);
+      ctx.fillStyle = '#E5392E';
+      ctx.font = '700 34px monospace';
+      wrapCanvasText(ctx, m.tag.toUpperCase(), 88, 535, 890, 42);
 
-      // Stat Boxes
+      // 3 Hard-shadow stat boxes
       const boxes = [
-        { k: 'MENSAJES', v: m.msgs.toLocaleString('es-ES'), s: `${m.pct}% del grupo` },
-        { k: 'STICKERS', v: String(m.stickers), s: 'enviados en 2026' },
-        { k: 'MADRUGADA', v: String(m.night), s: 'entre 01h y 06h' }
+        { k: 'MENSAJES', v: m.msgs.toLocaleString('es-ES'), s: `${m.pct}% del chat`, bg: '#D8FF3E' },
+        { k: 'STICKERS', v: String(m.stickers), s: 'enviados en 2026', bg: '#FFFDF9' },
+        { k: 'MADRUGADA', v: String(m.night), s: 'de 01h a 06h', bg: '#FFD60A' }
       ];
       boxes.forEach((b, i) => {
-        const bx = 110 + i * 296;
-        ctx.fillStyle = 'rgba(255,255,255,0.08)';
-        ctx.beginPath();
-        ctx.roundRect(bx, 585, 272, 195, 26);
-        ctx.fill();
-        ctx.strokeStyle = 'rgba(255,255,255,0.16)';
-        ctx.lineWidth = 2;
-        ctx.stroke();
+        const bx = 88 + i * 304;
+        ctx.fillStyle = '#111111';
+        ctx.fillRect(bx + 8, 608, 280, 186);
+        ctx.fillStyle = b.bg;
+        ctx.fillRect(bx, 600, 280, 186);
+        ctx.strokeStyle = '#111111';
+        ctx.lineWidth = 4;
+        ctx.strokeRect(bx, 600, 280, 186);
 
-        ctx.fillStyle = '#c8ff00';
+        ctx.fillStyle = '#111111';
         ctx.font = '700 22px monospace';
-        ctx.fillText(b.k, bx + 24, 635);
-        ctx.fillStyle = '#ffffff';
-        ctx.font = '800 54px sans-serif';
-        ctx.fillText(b.v, bx + 24, 705);
-        ctx.fillStyle = 'rgba(255,255,255,0.65)';
+        ctx.fillText(b.k, bx + 20, 644);
+        ctx.font = '900 54px sans-serif';
+        ctx.fillText(b.v, bx + 20, 715);
         ctx.font = '500 22px sans-serif';
-        ctx.fillText(b.s, bx + 24, 748);
+        ctx.fillText(b.s, bx + 20, 758);
       });
 
       // Bio
-      ctx.fillStyle = 'rgba(255,255,255,0.88)';
-      ctx.font = '500 33px sans-serif';
-      wrapCanvasText(ctx, m.bio, 110, 865, 860, 46);
+      ctx.fillStyle = '#111111';
+      ctx.font = '500 31px sans-serif';
+      wrapCanvasText(ctx, m.bio, 88, 860, 888, 44);
 
-      // Quote box
-      ctx.fillStyle = 'rgba(255,46,147,0.15)';
-      ctx.beginPath();
-      ctx.roundRect(110, 1020, 860, 155, 24);
-      ctx.fill();
-      ctx.fillStyle = '#ff6b9d';
-      ctx.fillRect(110, 1020, 10, 155);
-      ctx.fillStyle = '#ffffff';
-      ctx.font = 'italic 600 30px sans-serif';
-      wrapCanvasText(ctx, m.quote, 145, 1078, 800, 42);
+      // Quote block
+      ctx.fillStyle = '#111111';
+      ctx.fillRect(96, 1028, 888, 150);
+      ctx.fillStyle = '#FFD60A';
+      ctx.fillRect(88, 1020, 888, 150);
+      ctx.strokeRect(88, 1020, 888, 150);
+      ctx.fillStyle = '#111111';
+      ctx.font = 'italic 700 29px sans-serif';
+      wrapCanvasText(ctx, m.quote, 118, 1076, 830, 42);
 
       // Footer
-      ctx.fillStyle = 'rgba(255,255,255,0.55)';
-      ctx.font = '700 26px monospace';
-      ctx.fillText('cerveja🍺🇧🇬🦧 · 38.171 MENSAJES · FELIZ 2027', 110, 1245);
+      ctx.fillStyle = '#111111';
+      ctx.font = '700 24px monospace';
+      ctx.fillText('cerveja🍺🇧🇬🦧 · 38.171 MENSAJES · FELIZ 2027', 88, 1244);
 
       const link = document.createElement('a');
       link.download = `cerveja-wrapped-2026-${m.id}.png`;
@@ -2210,18 +2486,18 @@ esperando que alguien le diga qué…</div>
     resizeConfetti();
 
     function fireConfetti(count = 60) {
-      const colors = ['#c8ff00', '#ff2e93', '#00f0ff', '#ffd43b', '#ff7a00', '#ffffff'];
+      const colors = ['#D8FF3E', '#E5392E', '#1D4ED8', '#FFD60A', '#FF6B9D', '#111111'];
       for (let i = 0; i < count; i++) {
         confettiPieces.push({
           x: window.innerWidth * (0.25 + Math.random() * 0.5),
           y: window.innerHeight * 0.45,
           vx: (Math.random() - 0.5) * 14,
           vy: -Math.random() * 14 - 4,
-          size: 5 + Math.random() * 7,
+          size: 6 + Math.random() * 7,
           color: colors[Math.floor(Math.random() * colors.length)],
           rot: Math.random() * 360,
           vrot: (Math.random() - 0.5) * 12,
-          life: 95 + Math.random() * 40
+          life: 90 + Math.random() * 35
         });
       }
       if (confettiPieces.length === count) requestAnimationFrame(stepConfetti);
