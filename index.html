@@ -108,13 +108,13 @@
     .theme-1 { --s-bg: #121212; --s-head-ink: #F4EFE6; --s-head-muted: #B8B3A8; --s-accent: #D8FF3E; --s-accent-ink: #111111; --s-bar-track: rgba(255,255,255,0.22); --s-bar-fill: #D8FF3E; --s-nav-bg: #121212; }
     /* 2: Podio - Cobalt Blue */
     .theme-2 { --s-bg: #1D4ED8; --s-head-ink: #FFFDF9; --s-head-muted: #DBEAFE; --s-accent: #FFD60A; --s-accent-ink: #111111; --s-bar-track: rgba(255,255,255,0.28); --s-bar-fill: #FFD60A; --s-nav-bg: #1D4ED8; }
-    /* 3: Encuestas - Mint Chat Paper */
-    .theme-3 { --s-bg: #E5F0E3; --s-head-ink: #111111; --s-head-muted: #3A4D39; --s-accent: #18A957; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.18); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
-    /* 4: Crónica Negra - Newsprint */
-    .theme-4 { --s-bg: #EFE7D6; --s-head-ink: #111111; --s-head-muted: #4A443A; --s-accent: #E5392E; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.2); --s-bar-fill: #E5392E; --s-nav-bg: #FFFDF9; }
+    /* 3: Encuestas - Verde WhatsApp oscuro */
+    .theme-3 { --s-bg: #075E54; --s-head-ink: #FFFDF9; --s-head-muted: #CDE8DF; --s-accent: #25D366; --s-accent-ink: #06281F; --s-bar-track: rgba(255,255,255,0.28); --s-bar-fill: #25D366; --s-nav-bg: #075E54; }
+    /* 4: Crónica Negra - Rojo sucesos */
+    .theme-4 { --s-bg: #C62828; --s-head-ink: #FFFDF9; --s-head-muted: #FFD9D6; --s-accent: #FFD60A; --s-accent-ink: #111111; --s-bar-track: rgba(255,255,255,0.3); --s-bar-fill: #FFD60A; --s-nav-bg: #C62828; }
     /* 5: Academia - Notebook Grid */
     .theme-5 {
-      --s-bg: #FAF8F2;
+      --s-bg: #DBEAFE;
       --s-head-ink: #111111; --s-head-muted: #4B5563; --s-accent: #1D4ED8; --s-accent-ink: #FFFDF9;
       --s-bar-track: rgba(17,17,17,0.18); --s-bar-fill: #1D4ED8; --s-nav-bg: #FFFDF9;
       background-image:
@@ -132,8 +132,8 @@
     .theme-9 { --s-bg: #121212; --s-head-ink: #FFFDF9; --s-head-muted: #BDB8AE; --s-accent: #FFD60A; --s-accent-ink: #111111; --s-bar-track: rgba(255,255,255,0.22); --s-bar-fill: #FFD60A; --s-nav-bg: #121212; }
     /* 10: Trivia - Stark Black + Yellow */
     .theme-10 { --s-bg: #D8FF3E; --s-head-ink: #111111; --s-head-muted: #2F3806; --s-accent: #111111; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.2); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
-    /* 11: Final Ruleta - Acid Lime */
-    .theme-11 { --s-bg: #D8FF3E; --s-head-ink: #111111; --s-head-muted: #2F3806; --s-accent: #111111; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.2); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
+    /* 11: Final Ruleta - Naranja */
+    .theme-11 { --s-bg: #FF8A00; --s-head-ink: #111111; --s-head-muted: #4A2A00; --s-accent: #111111; --s-accent-ink: #FFFDF9; --s-bar-track: rgba(17,17,17,0.22); --s-bar-fill: #111111; --s-nav-bg: #FFFDF9; }
 
     /* Progress Bar */
     .progress-bar {
@@ -939,6 +939,8 @@
     }
     .theme-1 .bottom-nav,
     .theme-2 .bottom-nav,
+    .theme-3 .bottom-nav,
+    .theme-4 .bottom-nav,
     .theme-7 .bottom-nav,
     .theme-9 .bottom-nav {
       border-top-color: rgba(255,255,255,0.22);
@@ -1166,6 +1168,9 @@
 
         <!-- SLIDE 4: CRÓNICA NEGRA -->
         <section class="slide" data-index="4">
+          <div class="slide-head">
+            <span class="kicker">04 // CRÓNICA NEGRA DE FIESTAS</span>
+          </div>
           <div class="news-masthead">
             <span>EL HERALDO DE CERVEJA</span>
             <span>SUCESOS · 2026</span>
