@@ -1,0 +1,2266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>cerveja🍺🇧🇬🦧 Wrapped 2026</title>
+  <meta name="description" content="El resumen oficial e interactivo de 2026 del grupo cerveja🍺🇧🇬🦧: 38.171 mensajes, 131 encuestas, lore real y ruleta Carnaval 2027." />
+  <meta name="theme-color" content="#0a0a0f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #07070c;
+      --surface: rgba(255, 255, 255, 0.07);
+      --surface-strong: rgba(255, 255, 255, 0.13);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f7f7fb;
+      --muted: rgba(247, 247, 251, 0.68);
+      --accent: #c8ff00;
+      --pink: #ff2e93;
+      --cyan: #00f0ff;
+      --orange: #ff7a00;
+      --violet: #9b5cff;
+      --gold: #ffd43b;
+      --radius: 20px;
+      --font-display: 'Syne', system-ui, sans-serif;
+      --font-sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      overflow: hidden;
+    }
+
+    /* Desktop ambient backdrop */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(200, 255, 0, 0.14), transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(255, 46, 147, 0.18), transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(0, 240, 255, 0.08), transparent 60%),
+        #07070c;
+      transition: background 0.6s ease;
+    }
+
+    .app-shell {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .story-frame {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      max-width: 480px;
+      max-height: 100%;
+      background: #10101a;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75);
+    }
+
+    @media (min-width: 540px) {
+      .app-shell { padding: 18px; }
+      .story-frame {
+        height: min(92vh, 880px);
+        border-radius: 30px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+      }
+    }
+
+    /* Story themes */
+    .theme-0 { background: radial-gradient(circle at 85% 15%, #3a4f00 0%, #14170a 45%, #09090f 100%); --accent: #c8ff00; }
+    .theme-1 { background: radial-gradient(circle at 15% 15%, #004e64 0%, #0b1824 50%, #070b12 100%); --accent: #00f0ff; }
+    .theme-2 { background: radial-gradient(circle at 85% 20%, #4b1d7a 0%, #180c29 50%, #0b0714 100%); --accent: #d79bff; }
+    .theme-3 { background: radial-gradient(circle at 20% 20%, #7a1045 0%, #240818 50%, #0f060c 100%); --accent: #ff4da6; }
+    .theme-4 { background: radial-gradient(circle at 80% 15%, #753000 0%, #241005 50%, #0d0806 100%); --accent: #ff922b; }
+    .theme-5 { background: radial-gradient(circle at 20% 15%, #0e4f3c 0%, #09201a 50%, #06100e 100%); --accent: #38f2af; }
+    .theme-6 { background: radial-gradient(circle at 80% 20%, #1d2b8a 0%, #0c1030 50%, #070917 100%); --accent: #5eead4; }
+    .theme-7 { background: radial-gradient(circle at 15% 20%, #6b4e00 0%, #241a06 50%, #0e0b05 100%); --accent: #ffd43b; }
+    .theme-8 { background: radial-gradient(circle at 80% 20%, #8a0f3b 0%, #2a0715 50%, #11050b 100%); --accent: #ff6b9d; }
+    .theme-9 { background: radial-gradient(circle at 50% 10%, #1f4d2e 0%, #0c1f16 50%, #07100c 100%); --accent: #a3ff12; }
+    .theme-10 { background: radial-gradient(circle at 20% 15%, #4a148c 0%, #1a0933 50%, #0b0614 100%); --accent: #ffda47; }
+    .theme-11 { background: radial-gradient(circle at 50% 15%, #5c2400 0%, #220b2e 55%, #090612 100%); --accent: #c8ff00; }
+
+    /* Subtle noise overlay */
+    .story-frame::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.06;
+      background-image: radial-gradient(rgba(255,255,255,0.6) 1px, transparent 0);
+      background-size: 18px 18px;
+      z-index: 0;
+    }
+
+    /* Progress bar */
+    .progress-bar {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      gap: 5px;
+      padding: 12px 14px 8px;
+    }
+
+    .progress-seg {
+      flex: 1;
+      height: 4px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.22);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    .progress-seg:hover { transform: scaleY(1.8); }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      border-radius: 99px;
+      transition: width 0.35s ease;
+    }
+
+    .progress-seg.done .progress-fill,
+    .progress-seg.active .progress-fill {
+      width: 100%;
+    }
+    .progress-seg.done .progress-fill { opacity: 0.65; }
+
+    /* Header bar */
+    .top-meta {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 2px 16px 10px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .group-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.09);
+      padding: 4px 10px;
+      border-radius: 99px;
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .menu-btn {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border-radius: 99px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-family: var(--font-mono);
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .menu-btn:hover { background: rgba(255, 255, 255, 0.2); }
+
+    /* Slides viewport */
+    .slides-container {
+      position: relative;
+      z-index: 5;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding: 6px 18px 24px;
+      display: none;
+      flex-direction: column;
+      gap: 14px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255,255,255,0.2) transparent;
+    }
+
+    .slide.active {
+      display: flex;
+      animation: slideIn 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Typography */
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      line-height: 1.08;
+    }
+
+    h1 { font-size: 38px; letter-spacing: -0.02em; }
+    h2 { font-size: 27px; letter-spacing: -0.015em; }
+    h3 { font-size: 17px; }
+
+    .lead {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    /* Cards & Glass */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .card-accent {
+      background: linear-gradient(135deg, rgba(255,255,255,0.11), rgba(255,255,255,0.04));
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    /* Big Hero Cover */
+    .cover-wrap {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+      padding: 8px 0;
+    }
+
+    .cover-photo-box {
+      position: relative;
+      width: 100%;
+      height: 195px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: linear-gradient(135deg, rgba(200,255,0,0.2), rgba(255,46,147,0.22));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cover-photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .img-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-align: center;
+      padding: 16px;
+    }
+
+    .big-emojis {
+      font-size: 56px;
+      filter: drop-shadow(0 8px 20px rgba(0,0,0,0.45));
+      animation: floaty 3s ease-in-out infinite;
+    }
+
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-8px) rotate(2deg); }
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 5px 10px;
+      border-radius: 99px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: #fff;
+    }
+
+    .cta-btn {
+      width: 100%;
+      border: none;
+      border-radius: 16px;
+      padding: 15px 18px;
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 800;
+      background: var(--accent);
+      color: #0b0b12;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+      transition: transform 0.16s ease, filter 0.16s ease;
+    }
+    .cta-btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    .cta-btn:active { transform: scale(0.98); }
+
+    /* Stat grids */
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .stat-box {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.13);
+      border-radius: 16px;
+      padding: 12px;
+    }
+
+    .stat-num {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.05;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+      line-height: 1.25;
+    }
+
+    /* Tabs / Pills */
+    .tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.06);
+      color: var(--muted);
+      border-radius: 99px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #09090f;
+      border-color: var(--accent);
+    }
+
+    /* Mini Bar Chart */
+    .mini-chart {
+      display: flex;
+      align-items: flex-end;
+      gap: 5px;
+      height: 125px;
+      padding-top: 16px;
+    }
+
+    .chart-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100%;
+      justify-content: flex-end;
+      gap: 4px;
+    }
+
+    .chart-bar {
+      width: 100%;
+      border-radius: 6px 6px 2px 2px;
+      background: rgba(255,255,255,0.22);
+      transition: height 0.45s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s;
+      min-height: 4px;
+      position: relative;
+    }
+
+    .chart-bar.peak { background: var(--accent); box-shadow: 0 0 14px rgba(0,240,255,0.4); }
+    .chart-lbl { font-family: var(--font-mono); font-size: 9px; color: var(--muted); }
+
+    /* Ranking bars */
+    .rank-list { display: flex; flex-direction: column; gap: 7px; }
+    .rank-row {
+      display: grid;
+      grid-template-columns: 24px 1fr auto;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+    }
+    .rank-pos { font-family: var(--font-mono); font-size: 11px; color: var(--muted); text-align: center; }
+    .rank-mid { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .rank-name { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .rank-track { width: 100%; height: 7px; border-radius: 99px; background: rgba(255,255,255,0.1); overflow: hidden; }
+    .rank-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--accent), #fff); }
+    .rank-val { font-family: var(--font-mono); font-size: 11px; color: var(--accent); font-weight: 700; }
+
+    /* Interactive Poll */
+    .poll-opt {
+      position: relative;
+      width: 100%;
+      text-align: left;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #fff;
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      overflow: hidden;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+    .poll-opt:hover { border-color: var(--accent); }
+    .poll-opt:active { transform: scale(0.99); }
+    .poll-opt .poll-bar {
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 0%;
+      background: rgba(255, 77, 166, 0.28);
+      transition: width 0.5s ease;
+      z-index: 0;
+    }
+    .poll-opt.selected { border-color: var(--accent); }
+    .poll-opt.selected .poll-bar { background: rgba(255, 77, 166, 0.45); }
+    .poll-opt span { position: relative; z-index: 1; }
+    .poll-pct { font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
+
+    /* Timeline items */
+    .timeline { display: flex; flex-direction: column; gap: 10px; }
+    .tl-item {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-left: 3px solid var(--accent);
+      border-radius: 14px;
+      padding: 11px 12px;
+    }
+    .tl-date {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    .tl-title { font-weight: 700; font-size: 14px; margin-bottom: 3px; }
+    .tl-desc { font-size: 12.5px; color: var(--muted); line-height: 1.4; }
+
+    /* Report card */
+    .grade-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px dashed rgba(255,255,255,0.12);
+      gap: 8px;
+    }
+    .grade-row:last-child { border-bottom: none; }
+    .grade-pill {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 4px 9px;
+      border-radius: 8px;
+      background: rgba(255, 69, 58, 0.2);
+      color: #ff8a80;
+      white-space: nowrap;
+    }
+    .grade-pill.pass { background: rgba(56, 242, 175, 0.2); color: #38f2af; }
+
+    /* Sergio Arena */
+    .arena-box {
+      position: relative;
+      min-height: 118px;
+      background: rgba(0,0,0,0.28);
+      border: 1px dashed rgba(255, 107, 157, 0.45);
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      overflow: hidden;
+    }
+
+    .arena-btns {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .btn-match {
+      background: #ff2e93;
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 10px 18px;
+      font-weight: 700;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .btn-reject {
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 12px;
+      padding: 10px 16px;
+      font-weight: 700;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      font-size: 14px;
+      transition: transform 0.14s ease, left 0.14s ease, top 0.14s ease;
+    }
+
+    /* FIFA Cards Grid */
+    .fifa-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .fifa-card {
+      position: relative;
+      background: linear-gradient(155deg, rgba(255,212,59,0.2), rgba(20,25,20,0.85) 55%, rgba(163,255,18,0.12));
+      border: 1px solid rgba(255, 212, 59, 0.35);
+      border-radius: 18px;
+      padding: 11px;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.2s;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .fifa-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .fifa-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+    .fifa-ovr { font-family: var(--font-display); font-size: 24px; font-weight: 800; color: #ffd43b; line-height: 1; }
+    .fifa-pos { font-family: var(--font-mono); font-size: 10px; color: var(--muted); }
+    .fifa-avatar {
+      width: 48px; height: 48px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px;
+      position: relative;
+      flex-shrink: 0;
+    }
+    .fifa-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .fifa-name { font-family: var(--font-display); font-size: 15px; font-weight: 800; }
+    .fifa-tag { font-size: 11px; color: var(--accent); font-weight: 700; }
+    .fifa-mini { font-size: 11.5px; color: var(--muted); line-height: 1.3; }
+    .fifa-stats {
+      display: flex; justify-content: space-between;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 6px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: #fff;
+    }
+
+    /* Trivia */
+    .quiz-quote {
+      font-family: var(--font-display);
+      font-size: 20px;
+      line-height: 1.25;
+      color: #fff;
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+    }
+
+    .quiz-opts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .quiz-opt {
+      padding: 12px 10px;
+      border-radius: 13px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.07);
+      color: #fff;
+      font-weight: 700;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--accent); background: rgba(255,255,255,0.14); }
+    .quiz-opt.correct { background: rgba(56, 242, 175, 0.28); border-color: #38f2af; color: #b8ffe3; }
+    .quiz-opt.wrong { background: rgba(255, 69, 58, 0.26); border-color: #ff453a; color: #ffc2be; }
+
+    /* Wheel */
+    .wheel-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .wheel-pointer {
+      width: 0; height: 0;
+      border-left: 11px solid transparent;
+      border-right: 11px solid transparent;
+      border-top: 20px solid var(--accent);
+      filter: drop-shadow(0 3px 6px rgba(0,0,0,0.6));
+      margin-bottom: -10px;
+      z-index: 2;
+    }
+    #wheelCanvas {
+      width: 256px;
+      height: 256px;
+      max-width: 100%;
+      border-radius: 50%;
+      box-shadow: 0 12px 34px rgba(0,0,0,0.55);
+    }
+
+    /* Footer nav */
+    .bottom-nav {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px 14px;
+      background: linear-gradient(to top, rgba(7,7,12,0.94), rgba(7,7,12,0.4) 80%, transparent);
+    }
+
+    .nav-btn {
+      flex: 1;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.09);
+      color: #fff;
+      padding: 11px 12px;
+      border-radius: 14px;
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      transition: background 0.18s, transform 0.12s;
+    }
+    .nav-btn:hover { background: rgba(255,255,255,0.18); }
+    .nav-btn:active { transform: scale(0.97); }
+    .nav-btn.primary {
+      background: var(--accent);
+      color: #09090f;
+      border-color: var(--accent);
+    }
+    .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+    /* Modal & Drawer */
+    .overlay-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .overlay-modal.open { display: flex; }
+    .modal-box {
+      width: 100%;
+      max-width: 420px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: #131320;
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 24px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .drawer-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #fff;
+      cursor: pointer;
+      text-align: left;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .drawer-item.active { border-color: var(--accent); background: rgba(200,255,0,0.12); }
+
+    .poem-box {
+      font-size: 13px;
+      line-height: 1.55;
+      color: #eee;
+      white-space: pre-line;
+      background: rgba(0,0,0,0.35);
+      padding: 12px;
+      border-radius: 12px;
+      border-left: 3px solid var(--accent);
+      display: none;
+    }
+    .poem-box.open { display: block; }
+
+    select.styled-select {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 12px;
+      background: #181828;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.22);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      text-decoration: none;
+      padding: 12px 14px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 14px;
+      background: linear-gradient(135deg, #ff2e93, #ff7a00);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(255, 46, 147, 0.3);
+    }
+
+    /* Optional photo banner inside stories */
+    .story-banner {
+      position: relative;
+      width: 100%;
+      height: 120px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(255,255,255,0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .story-banner img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Confetti canvas */
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 200;
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg" id="ambientBg"></div>
+  <canvas id="confettiCanvas"></canvas>
+
+  <div class="app-shell">
+    <main class="story-frame theme-0" id="storyFrame">
+      <!-- Top Segmented Progress Bar -->
+      <div class="progress-bar" id="progressBar"></div>
+
+      <!-- Top Meta Header -->
+      <div class="top-meta">
+        <span class="group-pill">cerveja🍺🇧🇬🦧 · 2026</span>
+        <button class="menu-btn" id="openDrawerBtn" type="button">☰ <span id="slideCounter">1 / 12</span></button>
+      </div>
+
+      <!-- Slides Container -->
+      <div class="slides-container" id="slidesContainer">
+
+        <!-- SLIDE 0: PORTADA -->
+        <section class="slide active" data-index="0">
+          <div class="cover-wrap">
+            <span class="kicker">EDICIÓN OFICIAL · 1 ENE — 31 DIC 2026</span>
+            <h1>cerveja🍺🇧🇬🦧<br><span style="color:var(--accent)">Wrapped 2026</span></h1>
+            <p class="lead">Un año entero resumido sin paja: 38.171 mensajes, 13 piezas, 121 intervenciones de Meta AI, 200 cubatas y un solo culpable en las encuestas.</p>
+
+            <div class="cover-photo-box">
+              <img src="img/portada.jpg" alt="cerveja 2026" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="img-fallback" style="display:none">
+                <div class="big-emojis">🍺🇧🇬🦧</div>
+                <div style="font-family:var(--font-mono);font-size:11px;color:var(--muted)">CUELLAR · MADRID · PUCELA · BURGOS · SALAMANCA</div>
+              </div>
+            </div>
+
+            <div class="badge-row">
+              <span class="badge">📊 38.171 msgs</span>
+              <span class="badge">📅 341 días activos</span>
+              <span class="badge">🤡 97 encuestas con Sergio</span>
+              <span class="badge">🔥 200+ cubatas</span>
+            </div>
+
+            <button class="cta-btn" type="button" onclick="goToSlide(1)">EMPEZAR WRAPPED →</button>
+            <div style="text-align:center;font-size:11px;color:var(--muted);font-family:var(--font-mono)">Desliza, usa las flechas o toca el índice arriba</div>
+          </div>
+        </section>
+
+        <!-- SLIDE 1: CIFRAS QUE DAN MIEDO -->
+        <section class="slide" data-index="1">
+          <span class="kicker">01 · RADIOGRAFÍA DEL CAOS</span>
+          <h2>Las cifras que dan miedo</h2>
+          <p class="lead">Datos 100% reales extraídos del chat completo del 1 de enero al 31 de diciembre.</p>
+
+          <div class="stat-grid">
+            <div class="stat-box">
+              <div class="stat-num" data-count="38171">38.171</div>
+              <div class="stat-label">mensajes totales en <b>341 días</b> activos</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num" data-count="2014">2.014</div>
+              <div class="stat-label">stickers (incluidos los trampa con audio)</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">200+</div>
+              <div class="stat-label">cubatas de Nico desde mayo <i>("si no me acuerdo pongo 6")</i></div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">812</div>
+              <div class="stat-label">mensajes el día récord (<b>12 de junio</b>)</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px">
+              <h3 id="chartTitle">Actividad por mes</h3>
+              <div class="tabs">
+                <button class="tab-btn active" type="button" onclick="renderActivityChart('month', this)">Meses</button>
+                <button class="tab-btn" type="button" onclick="renderActivityChart('hour', this)">Horas</button>
+              </div>
+            </div>
+            <div class="mini-chart" id="activityChart"></div>
+            <p class="lead" id="chartCaption" style="font-size:12px;margin-top:8px"></p>
+          </div>
+
+          <div class="card" style="font-size:12.5px;color:var(--muted)">
+            🦉 <b style="color:#fff">Escuadrón Madrugada (01:00–06:59):</b> Nico (<b style="color:var(--accent)">787</b> msgs), Pedro (<b>306</b>), Dani (<b>237</b>), Imanol (<b>167</b>) y Nicolás El Rallado (<b>143</b>).
+          </div>
+        </section>
+
+        <!-- SLIDE 2: PODIO DE COTORRAS & DICCIONARIO -->
+        <section class="slide" data-index="2">
+          <span class="kicker">02 · RANKING & VOCABULARIO</span>
+          <h2>Los más cotorras de 2026</h2>
+          <p class="lead">Nico mandó literalmente <b>1 de cada 3 mensajes</b> del grupo. Y hasta Meta AI dejó huella.</p>
+
+          <div class="card">
+            <div class="rank-list" id="rankingList"></div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-bottom:8px">Contador oficial de Lore (toca una palabra)</h3>
+            <div class="tabs" id="loreChips" style="margin-bottom:10px"></div>
+            <div id="loreDetail" style="font-size:13px;color:var(--muted);line-height:1.45"></div>
+          </div>
+        </section>
+
+        <!-- SLIDE 3: LA LEY DE LAS ENCUESTAS -->
+        <section class="slide" data-index="3">
+          <span class="kicker">03 · DEMOCRACIA EN CERVEJA</span>
+          <h2>La Ley de las Encuestas</h2>
+          <p class="lead">En 2026 hubo <b>131 encuestas</b> (90 creadas por Nico). En <b>97 de ellas (74%)</b> la última opción fue obligatoriamente <b>Sergio</b>.</p>
+
+          <div class="card card-accent">
+            <div style="font-weight:700;font-size:15px;margin-bottom:10px">📊 Encuesta oficial: ¿Qué define mejor 2026?</div>
+            <div style="display:flex;flex-direction:column;gap:8px" id="pollContainer"></div>
+            <div id="pollFeedback" style="font-size:12px;color:var(--accent);margin-top:10px;min-height:18px;font-family:var(--font-mono)"></div>
+          </div>
+
+          <div class="card">
+            <div class="tl-date">ESCÁNDALO ELECTORAL · 3 DE OCTUBRE</div>
+            <div class="tl-title">🥒 El Pucherazo de Olombrada</div>
+            <div class="tl-desc">
+              En plena votación por la hora del taxi, Pedro y Nico coaccionaron a David para quitar su voto de las 6:30 bajo amenaza literal de comprarle <b>salsa de pepinillos para mezclar el alcohol</b>. David pidió auxilio a Yeray (<i>"manipulación de los votos, es político"</i>). Ganaron las 7:00.
+            </div>
+          </div>
+
+          <div class="card" style="font-size:12.5px;color:var(--muted)">
+            🗳️ <b style="color:#fff">Bonus 29N (Elecciones Generales):</b> En la mesa electoral de Vasil y Sergio apareció un <b style="color:var(--accent)">chorizo dentro de un sobre</b>. La noche acabó con Vasil amenazando con activar el modo dictador de admin único.
+          </div>
+        </section>
+
+        <!-- SLIDE 4: CRÓNICA NEGRA DE FIESTAS -->
+        <section class="slide" data-index="4">
+          <span class="kicker">04 · BREAKING NEWS 2026</span>
+          <h2>Crónica Negra de Fiestas</h2>
+          <p class="lead">Solo crema pura. Filtra por temporada para revivir cada desastre.</p>
+
+          <div class="story-banner">
+            <img src="img/fiestas.jpg" alt="Fiestas 2026" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="img-fallback" style="display:none;flex-direction:row;gap:12px">
+              <span style="font-size:34px">🍻</span>
+              <div style="text-align:left">
+                <div style="font-weight:700;font-size:14px">TOROS · OLOMBRADA · HALLOWEEN · CAPEA · FUENTESAÚCO</div>
+                <div style="font-size:11px;color:var(--muted)">Añade img/fiestas.jpg para mostrar foto del grupo aquí</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tabs" id="partyTabs">
+            <button class="tab-btn active" type="button" onclick="renderPartyTimeline('early', this)">Ene – Ago</button>
+            <button class="tab-btn" type="button" onclick="renderPartyTimeline('toros', this)">Toros & Sep</button>
+            <button class="tab-btn" type="button" onclick="renderPartyTimeline('late', this)">Oct – Dic</button>
+          </div>
+
+          <div class="timeline" id="partyTimeline"></div>
+        </section>
+
+        <!-- SLIDE 5: ACADEMIA AQUÍ NADIE VA A CLASE -->
+        <section class="slide" data-index="5">
+          <span class="kicker">05 · EXPEDIENTE ACADÉMICO</span>
+          <h2>Academia "Aquí Nadie Va a Clase"</h2>
+          <p class="lead">569 menciones a estudiar/exámenes… y un porcentaje de asistencia digno de estudio clínico.</p>
+
+          <div class="tabs" id="studentTabs"></div>
+
+          <div class="card card-accent" id="studentCard"></div>
+
+          <div class="card" style="font-size:12.5px;color:var(--muted)">
+            🏆 <b style="color:#fff">Guerra del YPT & Profe del Año:</b> David metiendo 50h para un examen donde aprueban 4 de 70 vs. Imanol cronometrando trompeta; y el profesor de FP de Jose cagándose en todo, tirando las gafas y largándose de clase por dos calculadoras.
+          </div>
+        </section>
+
+        <!-- SLIDE 6: LA ERA IA, GAMING & WRAPPED MUSICAL -->
+        <section class="slide" data-index="6">
+          <span class="kicker">06 · PANTALLAS & DOPAMINA</span>
+          <h2>Era IA, Token y Edades Musicales</h2>
+
+          <div class="card">
+            <h3>🤖 2026: El año que nos carreó la IA</h3>
+            <div class="tl-desc" style="margin-top:6px">
+              • <b>213 menciones</b> a Gemini, ChatGPT, Claude y Meta AI (que llegó a escribir <b>121 veces</b> en el grupo en junio).<br>
+              • Dani haciéndose un TFG con <b>Gemini Argon 4</b> vs. Nico quemando el 14% de cuota diaria en una tangente.<br>
+              • <b>El debate laboral:</b> Jose (<i>"os vais a quedar todos sin trabajo menos yo"</i>) vs. Imanol (<i>"a la IA le pongo análisis musical y da volteretas"</i>).
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>🎮 Fiebre del Token & Stickers Trampa</h3>
+            <div class="tl-desc" style="margin-top:6px">
+              • <b>El Token de Fortnite:</b> Vasil (+2.000 cofres) y Pedro perdiendo la cordura… para que le saliera a <b>Sergio</b>.<br>
+              • <b>Stickers con audio (nov–dic):</b> Reventaron en clase a Pablo delante de una profe, en el metro a Yeray y delante de la pareja de Imanol.<br>
+              • <b>Vicios del año:</b> Clash Royale en clase, Moncloas Fighter y <i>Trakatra: Asalto al Boyberry</i>.
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-bottom:8px">🎵 Edades Musicales (Spotify Wrapped)</h3>
+            <div class="rank-list">
+              <div class="rank-row"><span class="rank-pos">👴</span><div class="rank-mid"><span class="rank-name">Nico (por Los Beatles)</span><div class="rank-track"><div class="rank-fill" style="width:100%"></div></div></div><span class="rank-val">76 años</span></div>
+              <div class="rank-row"><span class="rank-pos">🎩</span><div class="rank-mid"><span class="rank-name">Yeray</span><div class="rank-track"><div class="rank-fill" style="width:87%"></div></div></div><span class="rank-val">66 años</span></div>
+              <div class="rank-row"><span class="rank-pos">🚜</span><div class="rank-mid"><span class="rank-name">Jose</span><div class="rank-track"><div class="rank-fill" style="width:79%"></div></div></div><span class="rank-val">60 años</span></div>
+              <div class="rank-row"><span class="rank-pos">⭐</span><div class="rank-mid"><span class="rank-name">Sergio (Fan #1 Superestrella)</span><div class="rank-track"><div class="rank-fill" style="width:51%"></div></div></div><span class="rank-val">39 años</span></div>
+              <div class="rank-row"><span class="rank-pos">🍷</span><div class="rank-mid"><span class="rank-name">Pablo ("ya compro vino en el chino")</span><div class="rank-track"><div class="rank-fill" style="width:39%"></div></div></div><span class="rank-val">30 años</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 7: MAPA DE EXILIADOS & PELIGROS AL VOLANTE -->
+        <section class="slide" data-index="7">
+          <span class="kicker">07 · LA DIÁSPORA DE SEPTIEMBRE</span>
+          <h2>Mapa de Exiliados + Carnets</h2>
+          <p class="lead">Toca cada ciudad para ver cómo sobrevivió el grupo lejos de casa.</p>
+
+          <div class="tabs" id="cityTabs"></div>
+          <div class="card card-accent" id="cityCard"></div>
+
+          <div class="card">
+            <h3 style="margin-bottom:8px">🚦 Nuevos Peligros al Volante 2026</h3>
+            <div class="tl-desc" style="display:flex;flex-direction:column;gap:6px">
+              <div>🚗 <b>Sergio:</b> <i>"Sergio al volante, peligro constante"</i>. Remodelando casas y con el coche vetado para Olombrada.</div>
+              <div>🚗 <b>David:</b> Teórico aprobado tras año y medio: <i>"cuidado por Cuéllar que si os veo os atropello"</i>.</div>
+              <div>🚗 <b>Imanol (10 dic):</b> Saca el coche y ese mismo día sale un atropello en <i>esCuéllar</i>: <i>"Imanol bro, lo de -1 abuela era coña"</i>.</div>
+              <div>🎓 <b>Nicolás El Rallado:</b> Veterano oficial de la autoescuela.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 8: EL UNIVERSO SERGIO -->
+        <section class="slide" data-index="8">
+          <span class="kicker">08 · PROTAGONISTA ABSOLUTO (660 MENCIONES)</span>
+          <h2>El Universo Sergio™</h2>
+          <p class="lead">De intentar patrocinar el desfile por 27 € (<i>"prohibido divertirse"</i>) a tener web propia, bot y poema épico.</p>
+
+          <div class="story-banner" style="height:110px">
+            <img src="img/sergio.jpg" alt="Sergio" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="img-fallback" style="display:none;flex-direction:row;gap:12px">
+              <span style="font-size:38px">💘</span>
+              <div style="text-align:left">
+                <div style="font-weight:700;font-size:14px">sergio-bot · CV actualizado · Anuncios de IA</div>
+                <div style="font-size:11px;color:var(--muted)"><i>"¿Quién hostias te escribe un correo en big 2026?"</i></div>
+              </div>
+            </div>
+          </div>
+
+          <a class="link-btn" href="https://100584680-cell.github.io/Sergio/" target="_blank" rel="noopener noreferrer">
+            🌐 Abrir la Página Oficial de Sergio ↗
+          </a>
+
+          <!-- Interactive Dodge Button -->
+          <div class="arena-box" id="sergioArena">
+            <div style="font-size:13px;font-weight:700;text-align:center" id="arenaText">Intenta rechazar a Sergio (como en su web):</div>
+            <div class="arena-btns">
+              <button class="btn-match" type="button" onclick="matchSergio()">💖 Hacer Match</button>
+              <button class="btn-reject" id="rejectBtn" type="button">❌ Rechazar</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <div>
+                <div class="tl-date">28 DE DICIEMBRE · OBRA LITERARIA</div>
+                <div class="tl-title">📜 El Poema Épico de Abel</div>
+              </div>
+              <button class="tab-btn active" type="button" onclick="togglePoem(this)">Leer</button>
+            </div>
+            <div class="poem-box" id="abelPoem" style="margin-top:10px">En la cueva del teclado vive Sergio,
+rey sin sol, aprendiz de todo oficio,
+con los ojos pegados al colegio
+virtual donde cumple su suplicio.
+
+No se asoma ni a ver cómo amanece,
+la partida le manda y él obedece;
+si hay un lobby abierto, ahí se mete,
+y en el chat hace el juego que promete.
+
+Dicen todos, riéndose en la sala,
+que en el grupo su fama ya resbala:
+si hace falta un recado o un favor,
+él responde primero, sin pudor.
+
+Así pasa las horas, encerrado,
+entre luces, cascos y un sofá,
+muy valiente detrás de su teclado,
+esperando que alguien le diga qué…</div>
+          </div>
+        </section>
+
+        <!-- SLIDE 9: LOS 13 CROMOS FIFA + BIO & MOROSOS -->
+        <section class="slide" data-index="9">
+          <span class="kicker">09 · PLANTILLA OFICIAL 2026</span>
+          <h2>Los 13 Cromos del Grupo</h2>
+          <p class="lead">Toca cualquier carta para ver su frase del año y estadísticas reales. (Incluye carta secreta).</p>
+
+          <div class="fifa-grid" id="fifaGrid"></div>
+
+          <div class="card">
+            <div class="tl-date">DESCRIPCIÓN OFICIAL & MURO DE MOROSOS</div>
+            <div class="tl-desc" style="margin-top:4px">
+              🥇 <b>Imanol:</b> Insinuador de oro ⚽ · Especulador de oro 🏘️ · Correa de oro 🐕‍🦺 · <i>"nos cae mal"</i>.<br>
+              💸 <b>Morosos históricos:</b> Pedro (10 € a Dani) · Abel (café a Dani 😘) · David (taxi a Nico y cena a Imanol).<br>
+              🏖️ <b>Mención especial:</b> La traición del gato de Nico (que se fue con la de la moto) y la gala del <b>Balón de Playa 2026</b>.
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 10: TRIVIA QUIÉN SOLTÓ ESTA PERLA -->
+        <section class="slide" data-index="10">
+          <span class="kicker">10 · MINIJUEGO INTERACTIVO</span>
+          <h2>¿Quién soltó esta perla?</h2>
+          <p class="lead">10 citas literales de 2026. 10 miembros distintos. A ver cuánto conoces al grupo.</p>
+
+          <div class="card" id="quizBox">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-family:var(--font-mono);font-size:12px;color:var(--accent)">
+              <span id="quizProgress">PREGUNTA 1 / 10</span>
+              <span id="quizScore">PUNTOS: 0</span>
+            </div>
+            <div class="quiz-quote" id="quizQuote"></div>
+            <div class="quiz-opts" id="quizOpts" style="margin-top:12px"></div>
+            <div id="quizFeedback" style="font-size:12.5px;margin-top:10px;min-height:36px;color:var(--muted);line-height:1.35"></div>
+            <button class="cta-btn" id="quizNextBtn" type="button" style="margin-top:8px;display:none" onclick="nextQuizQuestion()">Siguiente pregunta →</button>
+          </div>
+        </section>
+
+        <!-- SLIDE 11: RULETA CARNAVAL 2027 + TARJETA PNG -->
+        <section class="slide" data-index="11">
+          <span class="kicker">11 · GRAN FINAL · FELIZ 2027</span>
+          <h2>Ruleta Carnaval 2027</h2>
+          <p class="lead">Los finalistas oficiales del 17 de diciembre. <i>(Regla: prohibido hacerlo a mano).</i></p>
+
+          <div class="card wheel-wrap">
+            <div class="wheel-pointer"></div>
+            <canvas id="wheelCanvas" width="320" height="320"></canvas>
+            <div id="wheelResult" style="font-family:var(--font-display);font-size:17px;color:var(--accent);text-align:center;min-height:24px">¡Gira la ruleta para decidir 2027!</div>
+            <button class="cta-btn" id="spinBtn" type="button" onclick="spinWheel()">🎰 GIRAR RULETA</button>
+          </div>
+
+          <div class="card card-accent">
+            <h3 style="margin-bottom:6px">🪪 Tu Tarjeta Personalizada (PNG)</h3>
+            <p class="lead" style="font-size:12px;margin-bottom:10px">Elige quién eres y descarga tu tarjeta oficial con tus stats reales para pasarla por el grupo.</p>
+            <select class="styled-select" id="memberSelect" onchange="updateSharePreview()"></select>
+            <div id="sharePreview" style="margin-top:10px;padding:12px;border-radius:14px;background:rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.12);font-size:12.5px;line-height:1.45"></div>
+            <button class="cta-btn" type="button" style="margin-top:10px;background:#00f0ff;color:#080810" onclick="downloadPersonalCard()">⬇️ Descargar mi Tarjeta PNG</button>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Bottom Navigation -->
+      <nav class="bottom-nav">
+        <button class="nav-btn" id="prevBtn" type="button" onclick="prevSlide()">← Anterior</button>
+        <button class="nav-btn primary" id="nextBtn" type="button" onclick="nextSlide()">Siguiente →</button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Story Index Drawer Modal -->
+  <div class="overlay-modal" id="drawerModal" onclick="if(event.target===this) closeModal('drawerModal')">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h3>Índice de Stories</h3>
+        <button class="menu-btn" type="button" onclick="closeModal('drawerModal')">✕</button>
+      </div>
+      <div id="drawerList" style="display:flex;flex-direction:column;gap:7px"></div>
+    </div>
+  </div>
+
+  <!-- FIFA Card Detail Modal -->
+  <div class="overlay-modal" id="fifaModal" onclick="if(event.target===this) closeModal('fifaModal')">
+    <div class="modal-box" id="fifaModalContent"></div>
+  </div>
+
+  <script>
+    /* ============================
+       DATA (100% REAL 2026 STATS)
+    ============================ */
+    const STORY_TITLES = [
+      "00 · Portada Wrapped 2026",
+      "01 · Las cifras que dan miedo",
+      "02 · Podio de cotorras & Lore",
+      "03 · La Ley de las Encuestas",
+      "04 · Crónica Negra de Fiestas",
+      "05 · Academia 'Nadie va a clase'",
+      "06 · Era IA, Token & Spotify",
+      "07 · Mapa de Exiliados + Carnets",
+      "08 · El Universo Sergio™",
+      "09 · Los 13 Cromos FIFA",
+      "10 · Trivia: ¿Quién soltó esto?",
+      "11 · Ruleta Carnaval 2027 & PNG"
+    ];
+
+    const MONTH_DATA = [
+      { l: "E", v: 1691 }, { l: "F", v: 1573 }, { l: "M", v: 2181 }, { l: "A", v: 1369 },
+      { l: "M", v: 2638 }, { l: "J", v: 5614, peak: true }, { l: "J", v: 3639 }, { l: "A", v: 3802 },
+      { l: "S", v: 3726 }, { l: "O", v: 6033, peak: true }, { l: "N", v: 2628 }, { l: "D", v: 3277 }
+    ];
+
+    const HOUR_DATA = [
+      { l: "0", v: 1085 }, { l: "2", v: 875 }, { l: "4", v: 743 }, { l: "6", v: 440 },
+      { l: "8", v: 552 }, { l: "10", v: 2335 }, { l: "12", v: 3948 }, { l: "14", v: 5003, peak: true },
+      { l: "16", v: 4522 }, { l: "18", v: 5260 }, { l: "20", v: 5219 }, { l: "22", v: 6577, peak: true }
+    ];
+
+    const MEMBERS = [
+      {
+        id: "nico", name: "Nico", handle: "nicopico🥸", emoji: "🥸", ovr: 97, pos: "MCO",
+        msgs: 12711, pct: 33.3, stickers: 597, night: 787, polls: 90,
+        tag: "El 33% del Chat · 200+ Cubatas",
+        stats: ["FIE 99", "RAM 64", "SAL 01"],
+        bio: "200 cubatas desde mayo, 64 GB de RAM, 1 cucharada de sal en 4 huevos, traicionado por un gato y metiéndose en maleteros por voluntad propia.",
+        quote: "«¿Las webs inglesas usan biscuits en vez de cookies?» (20 sep, 5:12 AM)",
+        img: "img/cromos/nico.jpg"
+      },
+      {
+        id: "dani", name: "Dani", handle: "Daniel", emoji: "💻", ovr: 93, pos: "ING",
+        msgs: 4532, pct: 11.9, stickers: 168, night: 237, polls: 16,
+        tag: "Creador de Webs & Gemini Pro",
+        stats: ["IA 99", "MAD 88", "FOT 12"],
+        bio: "25 €/mes en IA, programador de la web de Sergio y de este Wrapped, rey de los desayunos en La Cañada y autor de las fotos rotas en modo doble.",
+        quote: "«Ojalá salga el PSOE de nuevo para decir +4 añitos» (8 nov)",
+        img: "img/cromos/dani.jpg"
+      },
+      {
+        id: "imanol", name: "Imanol", handle: "Ima🎺nol⛹️", emoji: "🎺", ovr: 90, pos: "COR",
+        msgs: 3392, pct: 8.9, stickers: 256, night: 167, polls: 9,
+        tag: "Correa de Oro · Carnet Express",
+        stats: ["TRO 95", "COR 99", "WC 32"],
+        bio: "Insinuador, especulador y correa de oro. 32 visitas al baño post-toros, cronometrando trompeta en el YPT y estrenando coche el día del atropello en esCuéllar.",
+        quote: "«He cagado (cifras reales) 32 veces en dos días, ninguna sólida» (6 sep)",
+        img: "img/cromos/imanol.jpg"
+      },
+      {
+        id: "nicolas", name: "Nicolás", handle: "El Rallado", emoji: "🧱", ovr: 89, pos: "BUR",
+        msgs: 2808, pct: 7.4, stickers: 63, night: 143, polls: 2,
+        tag: "Exiliado en Burgos · Veterano Autoescuela",
+        stats: ["VIN 94", "CAD 10", "OBR 91"],
+        bio: "Odia AutoCAD y 120 piedras, entra a Geología faltando 5 min, saca 9 y 10 bebiendo vino y mira cómo trabajan en obra como el final boss de los jubilados.",
+        quote: "«Vagabundo antes que trabajador» (21 oct)",
+        img: "img/cromos/nicolas.jpg"
+      },
+      {
+        id: "vasil", name: "Vasil", handle: "Vasil", emoji: "🇧🇬", ovr: 88, pos: "ADM",
+        msgs: 2223, pct: 5.8, stickers: 107, night: 44, polls: 1,
+        tag: "Único Admin · Copiador Élite",
+        stats: ["COP 99", "ORT 14", "VOL 92"],
+        bio: "30 faltas en abril ('las gasto antes de la extra'), aprueba sin saber el tema activando el 'Vasil del pasado' y voló en la capea por salvar a Yeray.",
+        quote: "«O paráis o en este grupo empiezo a poder hablar solo yo» (30 nov)",
+        img: "img/cromos/vasil.jpg"
+      },
+      {
+        id: "pedro", name: "Pedro", handle: "Pedro 🏀", emoji: "🎧", ovr: 87, pos: "DJ",
+        msgs: 2029, pct: 5.3, stickers: 67, night: 306, polls: 2,
+        tag: "DJ con Mesa Real · 0 Patatero",
+        stats: ["DJ 93", "NOC 96", "FOR 99"],
+        bio: "2º mayor búho nocturno (306 msgs de madrugada), +0,47 en Física, chantajista de salsa de pepinillos y superviviente sin Fortasec en Fuentesaúco.",
+        quote: "«Te falta multiverso para correr, ¿me escuchas?» (3 oct)",
+        img: "img/cromos/pedro.jpg"
+      },
+      {
+        id: "sergio", name: "Sergio", handle: "Sergio nazario", emoji: "🍳", ovr: 91, pos: "MVP",
+        msgs: 1886, pct: 4.9, stickers: 217, night: 79, polls: 2,
+        tag: "Opción 4 en 97 Encuestas · Rey del Token",
+        stats: ["ENC 99", "TOK 98", "MEM 05"],
+        bio: "Billete falso de 100 € en Año Nuevo, peligro al volante, único con el Token del Fortnite, protagonista de su propia web y musa del poema épico de Abel.",
+        quote: "«¿Quién hostias te escribe un correo en big 2026?» (1 dic)",
+        img: "img/cromos/sergio.jpg"
+      },
+      {
+        id: "jairo", name: "Jairo", handle: "Jairo", emoji: "🐑", ovr: 86, pos: "SAL",
+        msgs: 1784, pct: 4.7, stickers: 149, night: 46, polls: 1,
+        tag: "Salamanca Prime · Velada 7",
+        stats: ["NOV 95", "BIN 92", "KEB 96"],
+        bio: "Pitufo, oveja y pijo en las novatadas, descubridor del kebab con portero a las 6 AM, rey del bingo salmantino y aspirante a la Velada del Año 7 contra Sergio.",
+        quote: "«Acabo de entrar a un kebab que tenía portero» (30 oct, 5:58 AM)",
+        img: "img/cromos/jairo.jpg"
+      },
+      {
+        id: "david", name: "David", handle: "David 🏀", emoji: "🌾", ovr: 87, pos: "UVA",
+        msgs: 1772, pct: 4.6, stickers: 196, night: 85, polls: 2,
+        tag: "El Extraordinario · Capea 7N",
+        stats: ["YPT 91", "EXT 99", "INT 08"],
+        bio: "50h de estudio para la UVa, teórico tras año y medio, superviviente de la vaca del 7N ('perilla de raspones') y filósofo de la matrícula amortizada.",
+        quote: "«Yo sé hacer integrales triples, pero no sé integrar» (21 dic)",
+        img: "img/cromos/david.jpg"
+      },
+      {
+        id: "jose", name: "Jose", handle: "Jose 🏀", emoji: "🚜", ovr: 86, pos: "FEU",
+        msgs: 1713, pct: 4.5, stickers: 24, night: 42, polls: 1,
+        tag: "El Feudo · Peugeot 309 Offroad",
+        stats: ["309 98", "LEÑ 95", "IA 00"],
+        bio: "Dueño del 309 todoterreno, salvador de Imanol en Cobos, enemigo jurado de las apps de móvil, 60 años de edad musical y único inmune a la IA.",
+        quote: "«Os vais a quedar todos sin trabajo menos yo» (21 oct)",
+        img: "img/cromos/jose.jpg"
+      },
+      {
+        id: "yeray", name: "Yeray", handle: "Yeriiii", emoji: "🏛️", ovr: 85, pos: "POL",
+        msgs: 1496, pct: 3.9, stickers: 136, night: 40, polls: 2,
+        tag: "Diputado Honorífico · Toros VIP",
+        stats: ["HUE 99", "TOR 97", "CL 12"],
+        bio: "Puros y abono en la plaza hasta que le pusieron municipales en la puerta, 66 años musicales, alérgico al conejo de Pedro y maestro del escaqueo por huelga.",
+        quote: "«Estudiar en mi carrera es opcional, de hecho está mal visto» (9 oct)",
+        img: "img/cromos/yeray.jpg"
+      },
+      {
+        id: "abel", name: "Abel", handle: "Abel Hijo de Ángela", emoji: "☕", ovr: 84, pos: "POE",
+        msgs: 1022, pct: 2.7, stickers: 16, night: 43, polls: 3,
+        tag: "Poeta del Grupo · Café & Curro",
+        stats: ["CUR 96", "CAF 94", "POE 99"],
+        bio: "El único que curra de verdad mientras los demás vuelven a las 7:57 AM, devoto del café mañanero, fan del Estival +18 y autor del poema inmortal de Sergio.",
+        quote: "«En la cueva del teclado vive Sergio, rey sin sol…» (28 dic)",
+        img: "img/cromos/abel.jpg"
+      },
+      {
+        id: "pablo", name: "Pablo", handle: "Pablo 010", emoji: "📚", ovr: 83, pos: "LIT",
+        msgs: 682, pct: 1.8, stickers: 18, night: 39, polls: 0,
+        tag: "Lector Feminista · 30 Años Musicales",
+        stats: ["LIT 95", "STK 89", "PRE 99"],
+        bio: "Se queda en casa leyendo literatura feminista, celebró su prepuversario en noviembre, tiene 30 años musicales y sufrió los stickers con audio en clase.",
+        quote: "«Me he quedado en casa leyendo literatura feminista» (1 nov)",
+        img: "img/cromos/pablo.jpg"
+      },
+      {
+        id: "meta", name: "Meta AI", handle: "Invitado Especial", emoji: "🤖", ovr: 99, pos: "BOT",
+        msgs: 121, pct: 0.3, stickers: 0, night: 0, polls: 0,
+        tag: "CARTA SECRETA · 121 Mensajes",
+        stats: ["TXT 99", "HUM 04", "RIP 26"],
+        bio: "Entró en junio para puntuar cartas FIFA, dar sermones legales y ser invocada por todo el grupo hasta que desapareció misteriosamente del chat.",
+        quote: "«La nota de Pedro depende de su rendimiento, no de su religión» (21 jun)",
+        img: "img/cromos/meta.jpg"
+      }
+    ];
+
+    const LORE_WORDS = [
+      { k: "Sergio", n: 660, top: "Nico (263), Nicolás (93), Dani (58)", note: "Mencionado casi 2 veces al día de media todo el año." },
+      { k: "Estudiar / Examen", n: 569, top: "Nico (190), Nicolás (101), Dani (59)", note: "Hablar de estudiar: 569 veces. Ir a clase: bastante menos." },
+      { k: "Fiesta / Salir", n: 325, top: "Nico (128), Imanol (37), Nicolás (32)", note: "El motor que mantiene vivo este grupo de enero a diciembre." },
+      { k: "IA / Gemini / GPT", n: 213, top: "Dani (86), Nico (66), Meta AI (14)", note: "De resolver tangentes a calcular 109 m de film verde." },
+      { k: "Café / Palacio", n: 172, top: "Dani (42), Abel (30), Vasil (27)", note: "El Palacio y La Cañada: vuestras verdaderas segundas casas." },
+      { k: "Estival", n: 160, top: "Nico (73), Dani (14), Imanol (13)", note: "Del aforo cerrado a la guerra de entradas de 10 € y +18." },
+      { k: "Facto", n: 79, top: "Imanol (22), Nico (16), Sergio (10)", note: "Imanol lidera el ministerio oficial de los factos." },
+      { k: "Aura", n: 52, top: "Nico (12), Imanol (12), Dani (10)", note: "Ganada en disfraces, perdida cuando Jose no prende la lumbre." },
+      { k: "Correa", n: 42, top: "Nico (17), Imanol (9), Nicolás (6)", note: "El premio más prestigioso de la bio oficial del grupo." },
+      { k: "Burgos", n: 41, top: "Nicolás (15), Nico (10), Sergio (7)", note: "La ciudad que recibió más hate que el Real Valladolid." }
+    ];
+
+    const PARTY_ERAS = {
+      early: [
+        { d: "1 DE ENERO", t: "Billete falso de 100 € y Año Nuevo", b: "Sergio estrenando el año con un billete falso de 100 € mientras Nicolás se perdía la comida familiar." },
+        { d: "14 DE FEBRERO", t: "La resurrección de Nico", b: "A las 17:00 muriéndose de fiebre en casa; a la 1:16 AM escribiendo: «¿dónde ostias estáis?»." },
+        { d: "21 DE JUNIO", t: "Fiebre Meta AI & Cartas FIFA", b: "588 mensajes en un día invocando a Meta AI para puntuar al grupo y hacer cartas personalizadas." },
+        { d: "JULIO – AGOSTO", t: "Verano de pueblos y taxis a 200", b: "Macarrones de Fuentesaúco, Cogeces, Vallelado, y el plan de escape en taxi por caminos." }
+      ],
+      toros: [
+        { d: "27 AGOSTO", t: "Las gafas de Nico", b: "Foto de lupas nuevas y sentencia histórica de David: «con esas pintas te convalidan 2 años de ingeniería informática»." },
+        { d: "31 AGO – 3 SEP", t: "Toros de Cuéllar Prime", b: "Sujetadores de flores en el chino de Hao, DJ Pedro pinchando «con mesa y todo» y la nevera de Nicolás rota." },
+        { d: "6 SEPTIEMBRE", t: "La Epidemia Post-Toros", b: "David 2 veces a urgencias, Imanol 32 viajes al baño (ninguno sólido) y Nico vomitando totalmente transparente." },
+        { d: "26 SEPTIEMBRE", t: "Yeray vs. El Presidente", b: "Discusión tan intensa en la plaza de toros que le plantaron a los municipales en la puerta de la entrada." }
+      ],
+      late: [
+        { d: "3–4 OCTUBRE", t: "Olombrada & Los Cangrejos", b: "Operación rescate a Imanol en Cobos («la cruisingneta»), Nico a las 7:40 AM sin sobras («solo hay cangrejos») cruzándose con Abel saliendo de currar." },
+        { d: "11 OCTUBRE", t: "Titular del año en Cuéllar", b: "«Chico de 17 años desaparece tras meterse en un maletero por voluntad propia». Nico a las 10:39: «ps llegué vivito»." },
+        { d: "31 OCTUBRE", t: "Tortugas Ninja al Vacío", b: "Gemini calculando 109 m de film verde («poniendo que estamos gordos»), robazo en el concurso y veto eterno a disfraces a mano." },
+        { d: "7 NOVIEMBRE", t: "La Capea del 7N", b: "Vasil volando por salvar a Yeray (hombro a urgencias), David con «perilla de raspones» y apagón de memoria de Sergio." },
+        { d: "5 & 19 DIC", t: "Estival 600 personas & Fuentesaúco", b: "Nico colándose siendo menor, Sergio hablando en mexicano de los 80, la encuesta del Fortasec de Pedro (0 patatero) y las fotos en modo doble de Dani." }
+      ]
+    };
+
+    const STUDENTS = [
+      {
+        name: "Nico",
+        sub: "2º Bachillerato · Biblioteca & Gemini",
+        grades: [
+          { m: "Física (MAS)", g: "0,6", pass: false },
+          { m: "Integrales (Dic)", g: "1,2", pass: false },
+          { m: "Química (4,79 tachado)", g: "4,0", pass: false },
+          { m: "Historia ('RECADERO')", g: "7,0", pass: true }
+        ],
+        note: "La profe de Historia escribió RECADERO en la pizarra y la de Química le tachó un 5 a boli para ponerle un 4 («¿alguien conoce a un sicario?»)."
+      },
+      {
+        name: "Vasil",
+        sub: "FP · Modo 'Vasil del Pasado'",
+        grades: [
+          { m: "Ortografía (Abril)", g: "30 faltas", pass: false },
+          { m: "Examen IP (Tema erróneo)", g: "APROBADO", pass: true },
+          { m: "Siesta en presentación", g: "BRONCA", pass: false }
+        ],
+        note: "«Las faltas las gasto ahora para no ponerlas en la extra». En octubre estudió el tema que no era, activó habilidad de copia y salió invicto."
+      },
+      {
+        name: "Nicolás",
+        sub: "Burgos · Ingeniería & Vino",
+        grades: [
+          { m: "Geología (Entró faltando 5 min)", g: "EXPULSADO", pass: false },
+          { m: "Prácticas bebiendo vino", g: "9 y 10", pass: true },
+          { m: "Examen Dic (Copiado íntegro)", g: "PLENO", pass: true }
+        ],
+        note: "Fue a una visita de obra a mirar cómo otros cogían la pala, se coló en un museo con la clase de Pablo y se enfrentó a 120 piedras."
+      },
+      {
+        name: "David",
+        sub: "UVa · El Extraordinario",
+        grades: [
+          { m: "Récord días seguidos clase", g: "2 DÍAS", pass: true },
+          { m: "Progreso Dic (8% curso)", g: "0,8", pass: false },
+          { m: "Integrales triples (sin saber integrar)", g: "FE", pass: true }
+        ],
+        note: "Casi se quema su facultad («una pena que no ardiera entera»). Lema de vida: «en la extraordinaria es donde se forjan los guerreros»."
+      },
+      {
+        name: "Yeray & Pedro",
+        sub: "Políticas (Madrid) & Bach",
+        grades: [
+          { m: "Yeray: Derecho (por foto/asistencia)", g: "9,0", pass: true },
+          { m: "Yeray: Huelgas aprovechadas", g: "TODAS", pass: true },
+          { m: "Pedro: Trabajo extra Física", g: "+0,47", pass: true }
+        ],
+        note: "Yeray anunció el 29 oct: «hoy me comprometo a ver de qué coño va la asignatura». Al +0,47 de Pedro, Imanol pidió: «ya que está que te añada 0,π»."
+      }
+    ];
+
+    const CITIES = [
+      {
+        name: "Cuéllar", emoji: "🏰", who: "Cuartel General",
+        text: "El Palacio, La Cañada, La Avenida, la peña y la montaña rusa del Estival + Fontys (del caos de menores a las entradas de 10 € con 600 personas). Mención a la cruzada antivaper para proteger el aroma a lavanda del Froiz."
+      },
+      {
+        name: "Burgos", emoji: "❄️", who: "Nicolás El Rallado",
+        text: "AutoCAD, 120 piedras, tintos gigantes a 4 €, bono de pintas, un concierto therian en directo, 1h30 de bus aguantando críticas de geometría y un piso desconocido a las 4:12 AM («solo era un cruising spot oculto»)."
+      },
+      {
+        name: "Salamanca", emoji: "🐸", who: "Jairo",
+        text: "Novatadas de pitufo, oveja y pijo; haciendo mudanzas de desconocidos; 250 € entre tragaperras y bingo; un kebab CON PORTERO a las 6 AM y un volquete histórico en la habitación."
+      },
+      {
+        name: "Valladolid", emoji: "🟣", who: "David & Abel",
+        text: "Jueves universitarios, colchón hinchable para tres, la UVa casi en llamas, ferias de septiembre y el milagroso 5–0 del Pucela el 12 de octubre («haced foto que no se repite»)."
+      },
+      {
+        name: "Madrid", emoji: "🚇", who: "Dani & Yeray",
+        text: "Cercanías, 12 °C mientras Cuéllar está a -2 °C, aviso de bomba en la calle de Yeray, debate con Almeida, panettones a 26 € y el eterno grito de guerra: «bombardeen Somosaguas»."
+      }
+    ];
+
+    const QUIZ = [
+      { q: "«¿Las webs inglesas usan biscuits en vez de cookies?»", a: "Nico", opts: ["Nico", "Dani", "Pedro", "Imanol"], ctx: "20 sep a las 5:12 AM, recenando empanada de hojaldre." },
+      { q: "«Estudiar en mi carrera es opcional, de hecho está mal visto»", a: "Yeray", opts: ["Vasil", "Yeray", "Nicolás", "Sergio"], ctx: "9 oct, defendiendo su horario de Políticas desde los toros." },
+      { q: "«Acabo de entrar a un kebab que tenía portero»", a: "Jairo", opts: ["David", "Abel", "Jairo", "Pedro"], ctx: "30 oct a las 5:58 AM en Salamanca." },
+      { q: "«Yo sé hacer integrales triples, pero no sé integrar»", a: "David", opts: ["Dani", "Nicolás", "Nico", "David"], ctx: "21 dic, resumiendo el milagro de aprobar mates en la UVa." },
+      { q: "«Vagabundo antes que trabajador»", a: "Nicolás", opts: ["Nicolás", "Sergio", "Yeray", "Imanol"], ctx: "21 oct, en pleno debate sobre si la IA quitará empleos." },
+      { q: "«Me he quedado en casa leyendo literatura feminista»", a: "Pablo", opts: ["Imanol", "Pablo", "Abel", "Pedro"], ctx: "1 nov, quejándose de que no le avisaron en Halloween." },
+      { q: "«Os vais a quedar todos sin trabajo menos yo»", a: "Jose", opts: ["Abel", "Vasil", "Jose", "Yeray"], ctx: "21 oct, recordando que el feudo es inmune a la IA." },
+      { q: "«Si se sacó bachillerato se puede sacar un examen de IP [copiando]»", a: "Vasil", opts: ["Vasil", "Nico", "David", "Sergio"], ctx: "27 oct, justo antes de aprobar sin haberse estudiado el tema." },
+      { q: "«He cagado (cifras reales) 32 veces en dos días, ninguna sólida»", a: "Imanol", opts: ["Pedro", "David", "Imanol", "Nico"], ctx: "6 sep, parte médico oficial de la epidemia post-toros." },
+      { q: "«¿Quién hostias te escribe un correo en big 2026?»", a: "Sergio", opts: ["Sergio", "Jose", "Jairo", "Vasil"], ctx: "1 dic, dejando su correo real publicado en su propia web." }
+    ];
+
+    const CARNIVAL_ITEMS = [
+      "EUROgetafe", "Naranjito", "Resacón Vegas", "Porro gigante",
+      "Gorra hélice", "Judíos", "Sevillanas", "Marcos Llorente",
+      "Duffman", "Jägermeister", "Telepizza", "Feudales & Jose",
+      "Juanmi Latasa", "Mariano Delgado", "Perry Ornitorrinco"
+    ];
+
+    /* ============================
+       STATE & NAVIGATION
+    ============================ */
+    let currentSlide = 0;
+    const totalSlides = STORY_TITLES.length;
+    const storyFrame = document.getElementById('storyFrame');
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const progressBar = document.getElementById('progressBar');
+    const slideCounter = document.getElementById('slideCounter');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    function initProgressAndDrawer() {
+      progressBar.innerHTML = '';
+      const drawerList = document.getElementById('drawerList');
+      drawerList.innerHTML = '';
+      for (let i = 0; i < totalSlides; i++) {
+        const seg = document.createElement('div');
+        seg.className = 'progress-seg';
+        seg.innerHTML = '<div class="progress-fill"></div>';
+        seg.onclick = () => goToSlide(i);
+        progressBar.appendChild(seg);
+
+        const item = document.createElement('button');
+        item.type = 'button';
+        item.className = 'drawer-item';
+        item.textContent = STORY_TITLES[i];
+        item.onclick = () => { goToSlide(i); closeModal('drawerModal'); };
+        drawerList.appendChild(item);
+      }
+    }
+
+    function goToSlide(idx) {
+      if (idx < 0 || idx >= totalSlides) return;
+      currentSlide = idx;
+
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      slides[idx].scrollTop = 0;
+
+      storyFrame.className = `story-frame theme-${idx}`;
+      slideCounter.textContent = `${idx + 1} / ${totalSlides}`;
+      prevBtn.disabled = idx === 0;
+      nextBtn.textContent = idx === totalSlides - 1 ? '↻ Volver al inicio' : 'Siguiente →';
+
+      const segs = progressBar.querySelectorAll('.progress-seg');
+      segs.forEach((seg, i) => {
+        seg.classList.toggle('done', i < idx);
+        seg.classList.toggle('active', i === idx);
+      });
+
+      const dItems = document.querySelectorAll('.drawer-item');
+      dItems.forEach((it, i) => it.classList.toggle('active', i === idx));
+
+      if (idx === 1) animateCounts();
+      if (idx === 11) drawWheel();
+    }
+
+    function nextSlide() {
+      if (currentSlide === totalSlides - 1) goToSlide(0);
+      else goToSlide(currentSlide + 1);
+    }
+    function prevSlide() {
+      if (currentSlide > 0) goToSlide(currentSlide - 1);
+    }
+
+    document.getElementById('openDrawerBtn').onclick = () => openModal('drawerModal');
+    function openModal(id) { document.getElementById(id).classList.add('open'); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+    // Keyboard nav
+    document.addEventListener('keydown', (e) => {
+      if (document.querySelector('.overlay-modal.open')) {
+        if (e.key === 'Escape') { closeModal('drawerModal'); closeModal('fifaModal'); }
+        return;
+      }
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+
+    // Touch swipe nav
+    let touchStartX = 0, touchStartY = 0;
+    storyFrame.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+      touchStartY = e.touches[0].clientY;
+    }, { passive: true });
+    storyFrame.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      const dy = e.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        if (dx < 0 && currentSlide < totalSlides - 1) nextSlide();
+        if (dx > 0 && currentSlide > 0) prevSlide();
+      }
+    }, { passive: true });
+
+    /* ============================
+       SLIDE 1: COUNTS & CHARTS
+    ============================ */
+    let countedOnce = false;
+    function animateCounts() {
+      if (countedOnce) return;
+      countedOnce = true;
+      document.querySelectorAll('[data-count]').forEach(el => {
+        const target = parseInt(el.dataset.count, 10);
+        const dur = 750;
+        const start = performance.now();
+        function step(now) {
+          const p = Math.min(1, (now - start) / dur);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.floor(eased * target).toLocaleString('es-ES');
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }
+
+    function renderActivityChart(mode, btn) {
+      if (btn) {
+        btn.parentElement.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      const data = mode === 'month' ? MONTH_DATA : HOUR_DATA;
+      const maxVal = Math.max(...data.map(d => d.v));
+      const container = document.getElementById('activityChart');
+      container.innerHTML = data.map(d => {
+        const h = Math.max(8, Math.round((d.v / maxVal) * 100));
+        return `<div class="chart-col" title="${d.l}: ${d.v.toLocaleString('es-ES')} msgs">
+          <div class="chart-bar ${d.peak ? 'peak' : ''}" style="height:${h}%"></div>
+          <span class="chart-lbl">${d.l}</span>
+        </div>`;
+      }).join('');
+
+      document.getElementById('chartTitle').textContent = mode === 'month' ? 'Mensajes por mes' : 'Mensajes por franja (2h)';
+      document.getElementById('chartCaption').innerHTML = mode === 'month'
+        ? '📈 Meses pico: <b>Octubre (6.033)</b> y <b>Junio (5.614)</b>. El mes más tranquilo: Abril (1.369).'
+        : '🌙 Hora punta absoluta: <b>21:00–22:59 (6.577 msgs)</b>. Pero entre las 01:00 y 06:59 se mandaron <b>2.058</b> mensajes.';
+    }
+
+    /* ============================
+       SLIDE 2: RANKING & LORE
+    ============================ */
+    function initRankingAndLore() {
+      const list = document.getElementById('rankingList');
+      const maxMsgs = MEMBERS[0].msgs;
+      const medals = ['🥇', '🥈', '🥉'];
+      list.innerHTML = MEMBERS.map((m, i) => `
+        <div class="rank-row">
+          <span class="rank-pos">${medals[i] || (i + 1) + 'º'}</span>
+          <div class="rank-mid">
+            <span class="rank-name">${m.emoji} ${m.name} <span style="font-weight:400;color:var(--muted);font-size:11px">(${m.pct}%)</span></span>
+            <div class="rank-track"><div class="rank-fill" style="width:${Math.max(4, Math.round(m.msgs / maxMsgs * 100))}%"></div></div>
+          </div>
+          <span class="rank-val">${m.msgs.toLocaleString('es-ES')}</span>
+        </div>
+      `).join('');
+
+      const chips = document.getElementById('loreChips');
+      chips.innerHTML = LORE_WORDS.map((w, i) =>
+        `<button class="tab-btn ${i===0?'active':''}" type="button" onclick="selectLore(${i}, this)">${w.k}</button>`
+      ).join('');
+      selectLore(0);
+    }
+
+    function selectLore(idx, btn) {
+      if (btn) {
+        btn.parentElement.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      const w = LORE_WORDS[idx];
+      document.getElementById('loreDetail').innerHTML = `
+        <div style="font-size:22px;font-family:var(--font-display);font-weight:800;color:var(--accent)">${w.n} veces en 2026</div>
+        <div style="margin-top:4px"><b style="color:#fff">Top spammers:</b> ${w.top}</div>
+        <div style="margin-top:4px">${w.note}</div>
+      `;
+    }
+
+    /* ============================
+       SLIDE 3: INTERACTIVE POLL
+    ============================ */
+    const SERGIO_EMOJIS = ['🤡', '☠️', '🍳', '🤮', '🧌', '🍑', '🥵', '🚑'];
+    let sergioEmojiIdx = 0;
+    let pollVoted = false;
+
+    function initPoll() {
+      const opts = [
+        { label: "El 0,6 en Física y los 200 cubatas de Nico", pct: 18 },
+        { label: "La capea del 7N y el hombro de Yeray", pct: 15 },
+        { label: "Tortugas Ninja al vacío en Halloween", pct: 11 },
+        { label: "Sergio", isSergio: true, pct: 56 }
+      ];
+      const box = document.getElementById('pollContainer');
+      box.innerHTML = opts.map((o, i) => `
+        <button class="poll-opt" type="button" data-idx="${i}" onclick="votePoll(${i})">
+          <div class="poll-bar"></div>
+          <span class="poll-label">${o.isSergio ? 'Sergio <span id="sergioEmoji">🤡</span>' : o.label}</span>
+          <span class="poll-pct"></span>
+        </button>
+      `).join('');
+
+      setInterval(() => {
+        const el = document.getElementById('sergioEmoji');
+        if (el) {
+          sergioEmojiIdx = (sergioEmojiIdx + 1) % SERGIO_EMOJIS.length;
+          el.textContent = SERGIO_EMOJIS[sergioEmojiIdx];
+        }
+      }, 1100);
+    }
+
+    function votePoll(choice) {
+      const pcts = choice === 3 ? [12, 10, 8, 70] : [22, 16, 13, 49];
+      const btns = document.querySelectorAll('#pollContainer .poll-opt');
+      btns.forEach((b, i) => {
+        b.classList.toggle('selected', i === choice);
+        b.querySelector('.poll-bar').style.width = pcts[i] + '%';
+        b.querySelector('.poll-pct').textContent = pcts[i] + '%';
+      });
+      document.getElementById('pollFeedback').textContent = choice === 3
+        ? "✔ Como dicta la Constitución de cerveja: Sergio arrasa."
+        : "⚠ Da igual lo que votes: Sergio gana igual (o te toca salsa de pepinillos).";
+      if (!pollVoted) { pollVoted = true; fireConfetti(35); }
+    }
+
+    /* ============================
+       SLIDE 4: PARTY TIMELINE
+    ============================ */
+    function renderPartyTimeline(era, btn) {
+      if (btn) {
+        btn.parentElement.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      const list = PARTY_ERAS[era];
+      document.getElementById('partyTimeline').innerHTML = list.map(it => `
+        <div class="tl-item">
+          <div class="tl-date">${it.d}</div>
+          <div class="tl-title">${it.t}</div>
+          <div class="tl-desc">${it.b}</div>
+        </div>
+      `).join('');
+    }
+
+    /* ============================
+       SLIDE 5: STUDENTS REPORT
+    ============================ */
+    function initStudents() {
+      const tabs = document.getElementById('studentTabs');
+      tabs.innerHTML = STUDENTS.map((s, i) =>
+        `<button class="tab-btn ${i===0?'active':''}" type="button" onclick="selectStudent(${i}, this)">${s.name}</button>`
+      ).join('');
+      selectStudent(0);
+    }
+
+    function selectStudent(idx, btn) {
+      if (btn) {
+        btn.parentElement.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      const s = STUDENTS[idx];
+      document.getElementById('studentCard').innerHTML = `
+        <div class="kicker">${s.sub}</div>
+        <h3 style="font-size:20px;margin:4px 0 8px">${s.name}</h3>
+        <div>
+          ${s.grades.map(g => `
+            <div class="grade-row">
+              <span style="font-size:13px">${g.m}</span>
+              <span class="grade-pill ${g.pass?'pass':''}">${g.g}</span>
+            </div>
+          `).join('')}
+        </div>
+        <p class="lead" style="font-size:12.5px;margin-top:10px">${s.note}</p>
+      `;
+    }
+
+    /* ============================
+       SLIDE 7: CITIES MAP
+    ============================ */
+    function initCities() {
+      const tabs = document.getElementById('cityTabs');
+      tabs.innerHTML = CITIES.map((c, i) =>
+        `<button class="tab-btn ${i===0?'active':''}" type="button" onclick="selectCity(${i}, this)">${c.emoji} ${c.name}</button>`
+      ).join('');
+      selectCity(0);
+    }
+
+    function selectCity(idx, btn) {
+      if (btn) {
+        btn.parentElement.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      const c = CITIES[idx];
+      document.getElementById('cityCard').innerHTML = `
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+          <span style="font-size:32px">${c.emoji}</span>
+          <div>
+            <h3 style="font-size:19px">${c.name}</h3>
+            <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent)">${c.who}</div>
+          </div>
+        </div>
+        <div class="tl-desc" style="font-size:13px">${c.text}</div>
+      `;
+    }
+
+    /* ============================
+       SLIDE 8: UNIVERSO SERGIO
+    ============================ */
+    const rejectBtn = document.getElementById('rejectBtn');
+    const sergioArena = document.getElementById('sergioArena');
+    let dodgeCount = 0;
+
+    function dodgeReject(e) {
+      e.preventDefault();
+      dodgeCount++;
+      const maxX = Math.max(40, sergioArena.clientWidth - rejectBtn.offsetWidth - 20);
+      const maxY = Math.max(30, sergioArena.clientHeight - rejectBtn.offsetHeight - 16);
+      rejectBtn.style.position = 'absolute';
+      rejectBtn.style.left = (10 + Math.random() * maxX) + 'px';
+      rejectBtn.style.top = (8 + Math.random() * maxY) + 'px';
+      const lines = [
+        "En Cuéllar solo rechaza Sergio 💅",
+        "No se puede, como en la realidad 🏃‍♂️",
+        "¡Que le des a Match, payaso!",
+        "Rendirse es de cobardes (como estudiar en Burgos)"
+      ];
+      document.getElementById('arenaText').textContent = lines[dodgeCount % lines.length];
+    }
+
+    rejectBtn.addEventListener('mouseenter', dodgeReject);
+    rejectBtn.addEventListener('touchstart', dodgeReject);
+    rejectBtn.addEventListener('click', dodgeReject);
+
+    function matchSergio() {
+      document.getElementById('arenaText').innerHTML = "💖 <span style='color:#ff6b9d'>¡MATCH CONFIRMADO!</span> Sergio ya está preparando el kalimotxo.";
+      fireConfetti(70);
+    }
+
+    function togglePoem(btn) {
+      const box = document.getElementById('abelPoem');
+      const open = box.classList.toggle('open');
+      btn.textContent = open ? 'Ocultar' : 'Leer';
+    }
+
+    /* ============================
+       SLIDE 9: FIFA CARDS
+    ============================ */
+    function initFifaGrid() {
+      const grid = document.getElementById('fifaGrid');
+      grid.innerHTML = MEMBERS.map((m, i) => `
+        <div class="fifa-card" onclick="openFifaModal(${i})">
+          <div class="fifa-top">
+            <div>
+              <div class="fifa-ovr">${m.ovr}</div>
+              <div class="fifa-pos">${m.pos} · #${i + 1}</div>
+            </div>
+            <div class="fifa-avatar">
+              <img src="${m.img}" alt="${m.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <span style="display:none;align-items:center;justify-content:center;width:100%;height:100%">${m.emoji}</span>
+            </div>
+          </div>
+          <div>
+            <div class="fifa-name">${m.name}</div>
+            <div class="fifa-tag">${m.tag}</div>
+          </div>
+          <div class="fifa-mini">${m.msgs.toLocaleString('es-ES')} msgs · ${m.stickers} stickers</div>
+          <div class="fifa-stats">
+            <span>${m.stats[0]}</span>
+            <span>${m.stats[1]}</span>
+            <span>${m.stats[2]}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openFifaModal(idx) {
+      const m = MEMBERS[idx];
+      document.getElementById('fifaModalContent').innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="fifa-avatar" style="width:62px;height:62px;font-size:34px">
+              <img src="${m.img}" alt="${m.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <span style="display:none;align-items:center;justify-content:center;width:100%;height:100%">${m.emoji}</span>
+            </div>
+            <div>
+              <div class="kicker">${m.pos} · OVR ${m.ovr} · #${idx + 1} EN EL CHAT</div>
+              <h2 style="font-size:24px">${m.name}</h2>
+              <div style="font-size:12px;color:var(--muted)">${m.handle}</div>
+            </div>
+          </div>
+          <button class="menu-btn" type="button" onclick="closeModal('fifaModal')">✕</button>
+        </div>
+        <div class="badge-row">
+          <span class="badge">💬 ${m.msgs.toLocaleString('es-ES')} msgs (${m.pct}%)</span>
+          <span class="badge">🎭 ${m.stickers} stickers</span>
+          <span class="badge">🌙 ${m.night} madrugada</span>
+        </div>
+        <div class="card" style="font-size:13.5px;line-height:1.45">${m.bio}</div>
+        <div class="card" style="border-left:3px solid var(--accent);font-size:13px;font-style:italic;color:#fff">${m.quote}</div>
+      `;
+      openModal('fifaModal');
+    }
+
+    /* ============================
+       SLIDE 10: TRIVIA
+    ============================ */
+    let qIdx = 0, qScore = 0;
+
+    function renderQuiz() {
+      const box = document.getElementById('quizBox');
+      if (qIdx >= QUIZ.length) {
+        let rank = "Eres literalmente Sergio 🤡";
+        if (qScore >= 9) rank = "👑 Dios Supremo de la Peña";
+        else if (qScore >= 7) rank = "🍺 Veterano del Descoloke";
+        else if (qScore >= 5) rank = "📚 Nini de Categoría";
+        else if (qScore >= 3) rank = "🚌 Exiliado despistado";
+        box.innerHTML = `
+          <div style="text-align:center;padding:12px 4px">
+            <div class="kicker">RESULTADO FINAL</div>
+            <div style="font-family:var(--font-display);font-size:48px;font-weight:800;color:var(--accent);margin:6px 0">${qScore} / ${QUIZ.length}</div>
+            <h3 style="font-size:20px;margin-bottom:8px">${rank}</h3>
+            <p class="lead" style="margin-bottom:14px">Pasa captura por el grupo para demostrar quién lee y quién solo manda stickers.</p>
+            <button class="cta-btn" type="button" onclick="resetQuiz()">↻ Jugar otra vez</button>
+          </div>
+        `;
+        if (qScore >= 6) fireConfetti(70);
+        return;
+      }
+
+      const item = QUIZ[qIdx];
+      document.getElementById('quizProgress').textContent = `PREGUNTA ${qIdx + 1} / ${QUIZ.length}`;
+      document.getElementById('quizScore').textContent = `PUNTOS: ${qScore}`;
+      document.getElementById('quizQuote').textContent = item.q;
+      document.getElementById('quizFeedback').textContent = '';
+      document.getElementById('quizNextBtn').style.display = 'none';
+
+      document.getElementById('quizOpts').innerHTML = item.opts.map(opt =>
+        `<button class="quiz-opt" type="button" onclick="answerQuiz(this, '${opt.replace(/'/g, "\\'")}')">${opt}</button>`
+      ).join('');
+    }
+
+    function answerQuiz(btn, choice) {
+      const item = QUIZ[qIdx];
+      const allBtns = document.querySelectorAll('#quizOpts .quiz-opt');
+      allBtns.forEach(b => {
+        b.disabled = true;
+        if (b.textContent === item.a) b.classList.add('correct');
+      });
+      if (choice === item.a) {
+        qScore++;
+        document.getElementById('quizScore').textContent = `PUNTOS: ${qScore}`;
+        document.getElementById('quizFeedback').innerHTML = `<b style="color:#38f2af">¡CLAVADO!</b> Fue <b>${item.a}</b> · ${item.ctx}`;
+      } else {
+        btn.classList.add('wrong');
+        document.getElementById('quizFeedback').innerHTML = `<b style="color:#ff8a80">Fallo.</b> La soltó <b>${item.a}</b> · ${item.ctx}`;
+      }
+      const nxt = document.getElementById('quizNextBtn');
+      nxt.style.display = 'block';
+      nxt.textContent = qIdx === QUIZ.length - 1 ? 'Ver mi rango final 🏆' : 'Siguiente pregunta →';
+    }
+
+    function nextQuizQuestion() {
+      qIdx++;
+      renderQuiz();
+    }
+
+    function resetQuiz() {
+      qIdx = 0; qScore = 0;
+      document.getElementById('quizBox').innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-family:var(--font-mono);font-size:12px;color:var(--accent)">
+          <span id="quizProgress"></span><span id="quizScore"></span>
+        </div>
+        <div class="quiz-quote" id="quizQuote"></div>
+        <div class="quiz-opts" id="quizOpts" style="margin-top:12px"></div>
+        <div id="quizFeedback" style="font-size:12.5px;margin-top:10px;min-height:36px;color:var(--muted);line-height:1.35"></div>
+        <button class="cta-btn" id="quizNextBtn" type="button" style="margin-top:8px;display:none" onclick="nextQuizQuestion()">Siguiente pregunta →</button>
+      `;
+      renderQuiz();
+    }
+
+    /* ============================
+       SLIDE 11: CARNIVAL WHEEL
+    ============================ */
+    let wheelAngle = 0;
+    let spinning = false;
+    const WHEEL_COLORS = ['#c8ff00', '#ff2e93', '#00f0ff', '#ff7a00', '#9b5cff', '#38f2af', '#ffd43b', '#ff5757'];
+
+    function drawWheel() {
+      const canvas = document.getElementById('wheelCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const cx = canvas.width / 2, cy = canvas.height / 2, r = cx - 8;
+      const n = CARNIVAL_ITEMS.length;
+      const arc = (2 * Math.PI) / n;
+
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(wheelAngle);
+
+      for (let i = 0; i < n; i++) {
+        const start = i * arc;
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.arc(0, 0, r, start, start + arc);
+        ctx.closePath();
+        ctx.fillStyle = WHEEL_COLORS[i % WHEEL_COLORS.length];
+        ctx.fill();
+        ctx.strokeStyle = '#0c0c14';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.save();
+        ctx.rotate(start + arc / 2);
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#090910';
+        ctx.font = '700 11px "Space Grotesk", sans-serif';
+        ctx.fillText(CARNIVAL_ITEMS[i], r - 12, 4);
+        ctx.restore();
+      }
+
+      ctx.beginPath();
+      ctx.arc(0, 0, 22, 0, 2 * Math.PI);
+      ctx.fillStyle = '#0e0e18';
+      ctx.fill();
+      ctx.strokeStyle = '#fff';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+      ctx.fillStyle = '#fff';
+      ctx.font = '700 13px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('27', 0, 5);
+      ctx.restore();
+    }
+
+    function spinWheel() {
+      if (spinning) return;
+      spinning = true;
+      document.getElementById('spinBtn').disabled = true;
+      document.getElementById('wheelResult').textContent = 'Girando destino de Carnaval 2027...';
+
+      const startAngle = wheelAngle;
+      const extraSpin = (5 + Math.random() * 4) * 2 * Math.PI;
+      const duration = 3400;
+      const startTime = performance.now();
+
+      function animate(now) {
+        const t = Math.min(1, (now - startTime) / duration);
+        const ease = 1 - Math.pow(1 - t, 3.5);
+        wheelAngle = startAngle + extraSpin * ease;
+        drawWheel();
+        if (t < 1) {
+          requestAnimationFrame(animate);
+        } else {
+          spinning = false;
+          document.getElementById('spinBtn').disabled = false;
+          const n = CARNIVAL_ITEMS.length;
+          const arc = (2 * Math.PI) / n;
+          // Pointer is at top (-PI/2)
+          let norm = ((-Math.PI / 2 - wheelAngle) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI);
+          const winnerIdx = Math.floor(norm / arc) % n;
+          document.getElementById('wheelResult').innerHTML = `🎉 GANADOR 2027: <u>${CARNIVAL_ITEMS[winnerIdx]}</u>`;
+          fireConfetti(85);
+        }
+      }
+      requestAnimationFrame(animate);
+    }
+
+    /* ============================
+       PERSONAL PNG CARD GENERATOR
+    ============================ */
+    function initShareSelector() {
+      const sel = document.getElementById('memberSelect');
+      sel.innerHTML = MEMBERS.filter(m => m.id !== 'meta').map((m, i) =>
+        `<option value="${i}">${m.emoji} ${m.name} (${m.msgs.toLocaleString('es-ES')} msgs)</option>`
+      ).join('');
+      updateSharePreview();
+    }
+
+    function updateSharePreview() {
+      const idx = parseInt(document.getElementById('memberSelect').value, 10) || 0;
+      const m = MEMBERS[idx];
+      document.getElementById('sharePreview').innerHTML = `
+        <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent)">#${idx + 1} DEL GRUPO · OVR ${m.ovr}</div>
+        <div style="font-family:var(--font-display);font-size:20px;font-weight:800;margin:2px 0">${m.emoji} ${m.name}</div>
+        <div style="color:#fff;font-weight:600">${m.tag}</div>
+        <div style="color:var(--muted);margin-top:4px">${m.msgs.toLocaleString('es-ES')} mensajes (${m.pct}%) · ${m.stickers} stickers · ${m.night} de madrugada</div>
+      `;
+    }
+
+    function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight) {
+      const words = text.split(' ');
+      let line = '';
+      for (let n = 0; n < words.length; n++) {
+        const testLine = line + words[n] + ' ';
+        if (ctx.measureText(testLine).width > maxWidth && n > 0) {
+          ctx.fillText(line.trim(), x, y);
+          line = words[n] + ' ';
+          y += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      ctx.fillText(line.trim(), x, y);
+      return y;
+    }
+
+    function downloadPersonalCard() {
+      const idx = parseInt(document.getElementById('memberSelect').value, 10) || 0;
+      const m = MEMBERS[idx];
+      const c = document.createElement('canvas');
+      c.width = 1080;
+      c.height = 1350;
+      const ctx = c.getContext('2d');
+
+      // Background gradient
+      const grd = ctx.createLinearGradient(0, 0, 1080, 1350);
+      grd.addColorStop(0, '#131b05');
+      grd.addColorStop(0.5, '#0c0b1a');
+      grd.addColorStop(1, '#26081a');
+      ctx.fillStyle = grd;
+      ctx.fillRect(0, 0, 1080, 1350);
+
+      // Glows
+      const g1 = ctx.createRadialGradient(900, 180, 30, 900, 180, 480);
+      g1.addColorStop(0, 'rgba(200,255,0,0.28)');
+      g1.addColorStop(1, 'rgba(200,255,0,0)');
+      ctx.fillStyle = g1;
+      ctx.fillRect(0, 0, 1080, 1350);
+
+      // Border card
+      ctx.strokeStyle = 'rgba(255,255,255,0.2)';
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.roundRect(56, 56, 968, 1238, 44);
+      ctx.stroke();
+
+      // Header
+      ctx.fillStyle = '#c8ff00';
+      ctx.font = '700 32px monospace';
+      ctx.fillText('CERVEJA WRAPPED 2026 · TARJETA OFICIAL', 110, 145);
+
+      // Rank & OVR
+      ctx.fillStyle = '#ffd43b';
+      ctx.font = '800 92px sans-serif';
+      ctx.fillText(`OVR ${m.ovr}`, 110, 265);
+      ctx.fillStyle = 'rgba(255,255,255,0.75)';
+      ctx.font = '700 34px monospace';
+      ctx.fillText(`#${idx + 1} EN EL CHAT · POS ${m.pos}`, 110, 320);
+
+      // Emoji badge
+      ctx.font = '150px sans-serif';
+      ctx.fillText(m.emoji, 770, 290);
+
+      // Name & Tag
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '800 84px sans-serif';
+      ctx.fillText(m.name, 110, 455);
+      ctx.fillStyle = '#00f0ff';
+      ctx.font = '700 36px sans-serif';
+      wrapCanvasText(ctx, m.tag, 110, 515, 860, 44);
+
+      // Stat Boxes
+      const boxes = [
+        { k: 'MENSAJES', v: m.msgs.toLocaleString('es-ES'), s: `${m.pct}% del grupo` },
+        { k: 'STICKERS', v: String(m.stickers), s: 'enviados en 2026' },
+        { k: 'MADRUGADA', v: String(m.night), s: 'entre 01h y 06h' }
+      ];
+      boxes.forEach((b, i) => {
+        const bx = 110 + i * 296;
+        ctx.fillStyle = 'rgba(255,255,255,0.08)';
+        ctx.beginPath();
+        ctx.roundRect(bx, 585, 272, 195, 26);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(255,255,255,0.16)';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = '#c8ff00';
+        ctx.font = '700 22px monospace';
+        ctx.fillText(b.k, bx + 24, 635);
+        ctx.fillStyle = '#ffffff';
+        ctx.font = '800 54px sans-serif';
+        ctx.fillText(b.v, bx + 24, 705);
+        ctx.fillStyle = 'rgba(255,255,255,0.65)';
+        ctx.font = '500 22px sans-serif';
+        ctx.fillText(b.s, bx + 24, 748);
+      });
+
+      // Bio
+      ctx.fillStyle = 'rgba(255,255,255,0.88)';
+      ctx.font = '500 33px sans-serif';
+      wrapCanvasText(ctx, m.bio, 110, 865, 860, 46);
+
+      // Quote box
+      ctx.fillStyle = 'rgba(255,46,147,0.15)';
+      ctx.beginPath();
+      ctx.roundRect(110, 1020, 860, 155, 24);
+      ctx.fill();
+      ctx.fillStyle = '#ff6b9d';
+      ctx.fillRect(110, 1020, 10, 155);
+      ctx.fillStyle = '#ffffff';
+      ctx.font = 'italic 600 30px sans-serif';
+      wrapCanvasText(ctx, m.quote, 145, 1078, 800, 42);
+
+      // Footer
+      ctx.fillStyle = 'rgba(255,255,255,0.55)';
+      ctx.font = '700 26px monospace';
+      ctx.fillText('cerveja🍺🇧🇬🦧 · 38.171 MENSAJES · FELIZ 2027', 110, 1245);
+
+      const link = document.createElement('a');
+      link.download = `cerveja-wrapped-2026-${m.id}.png`;
+      link.href = c.toDataURL('image/png');
+      link.click();
+      fireConfetti(45);
+    }
+
+    /* ============================
+       CONFETTI ENGINE
+    ============================ */
+    const confCanvas = document.getElementById('confettiCanvas');
+    const confCtx = confCanvas.getContext('2d');
+    let confettiPieces = [];
+
+    function resizeConfetti() {
+      confCanvas.width = window.innerWidth;
+      confCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeConfetti);
+    resizeConfetti();
+
+    function fireConfetti(count = 60) {
+      const colors = ['#c8ff00', '#ff2e93', '#00f0ff', '#ffd43b', '#ff7a00', '#ffffff'];
+      for (let i = 0; i < count; i++) {
+        confettiPieces.push({
+          x: window.innerWidth * (0.25 + Math.random() * 0.5),
+          y: window.innerHeight * 0.45,
+          vx: (Math.random() - 0.5) * 14,
+          vy: -Math.random() * 14 - 4,
+          size: 5 + Math.random() * 7,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rot: Math.random() * 360,
+          vrot: (Math.random() - 0.5) * 12,
+          life: 95 + Math.random() * 40
+        });
+      }
+      if (confettiPieces.length === count) requestAnimationFrame(stepConfetti);
+    }
+
+    function stepConfetti() {
+      confCtx.clearRect(0, 0, confCanvas.width, confCanvas.height);
+      confettiPieces = confettiPieces.filter(p => p.life > 0);
+      for (const p of confettiPieces) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.36;
+        p.rot += p.vrot;
+        p.life--;
+        confCtx.save();
+        confCtx.translate(p.x, p.y);
+        confCtx.rotate(p.rot * Math.PI / 180);
+        confCtx.fillStyle = p.color;
+        confCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+        confCtx.restore();
+      }
+      if (confettiPieces.length > 0) requestAnimationFrame(stepConfetti);
+    }
+
+    /* ============================
+       BOOT
+    ============================ */
+    initProgressAndDrawer();
+    renderActivityChart('month');
+    initRankingAndLore();
+    initPoll();
+    renderPartyTimeline('early');
+    initStudents();
+    initCities();
+    initFifaGrid();
+    renderQuiz();
+    drawWheel();
+    initShareSelector();
+    goToSlide(0);
+  </script>
+</body>
+</html>
