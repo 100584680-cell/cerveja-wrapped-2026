@@ -313,7 +313,7 @@
     .poster-box {
       position: relative;
       width: 100%;
-      height: 195px;
+      height: 230px;
       border: 3px solid #111111;
       border-radius: 8px;
       background: #111111;
@@ -323,7 +323,7 @@
       align-items: center;
       justify-content: center;
     }
-    .poster-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .poster-box img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
 
     .poster-fallback {
       position: absolute;
@@ -485,7 +485,7 @@
     .chart-bar.peak { background: var(--red); }
     .chart-lbl {
       font-family: var(--font-mono);
-      font-size: 9.5px;
+      font-size: 8.5px;
       font-weight: 700;
       color: var(--ink);
       padding-bottom: 2px;
@@ -638,7 +638,7 @@
     .photo-strip {
       position: relative;
       width: 100%;
-      height: 112px;
+      height: 190px;
       border: var(--border);
       border-radius: 6px;
       background: #111111;
@@ -649,7 +649,7 @@
       justify-content: center;
       box-shadow: var(--shadow-sm);
     }
-    .photo-strip img { width: 100%; height: 100%; object-fit: cover; }
+    .photo-strip img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display:block; }
     .strip-fallback {
       position: absolute;
       inset: 0;
@@ -826,7 +826,7 @@
       font-size: 22px;
       flex-shrink: 0;
     }
-    .sticker-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .sticker-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display:block; }
     .sticker-name { font-family: var(--font-display); font-size: 14px; text-transform: uppercase; line-height: 1.05; }
     .sticker-sub { font-size: 11px; color: #555; font-weight: 700; }
     .sticker-tag { font-size: 11px; color: #111; line-height: 1.28; }
@@ -1101,14 +1101,14 @@
 
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
-              <h3 id="chartTitle">MENSAJES POR MES</h3>
+              <h3 id="chartTitle" style="font-size:12.5px;white-space:nowrap">MENSAJES POR MES</h3>
               <div class="tabs">
                 <button class="tab-btn active" type="button" onclick="renderActivityChart('month', this)">MESES</button>
                 <button class="tab-btn" type="button" onclick="renderActivityChart('hour', this)">HORAS</button>
               </div>
             </div>
             <div class="mini-chart" id="activityChart"></div>
-            <p id="chartCaption" style="font-size:12px;margin-top:8px"></p>
+            <p id="chartCaption" style="font-size:12px;margin-top:8px;min-height:34px"></p>
           </div>
 
           <div class="card card-yellow" style="font-size:12.5px">
@@ -1282,7 +1282,7 @@
             <p class="lead">Del cartel vetado por 27 € (<i>"prohibido divertirse"</i>) a tener web propia, bot y poema épico.</p>
           </div>
 
-          <div class="photo-strip" style="height:100px">
+          <div class="photo-strip" style="height:190px">
             <img src="img/sergio.jpg" alt="Sergio" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="strip-fallback" style="display:none">
               <span style="font-size:34px">💘</span>
@@ -1890,7 +1890,7 @@ esperando que alguien le diga qué…</div>
         </div>`;
       }).join('');
 
-      document.getElementById('chartTitle').textContent = mode === 'month' ? 'MENSAJES POR MES' : 'MENSAJES POR FRANJA (2H)';
+      document.getElementById('chartTitle').textContent = mode === 'month' ? 'MENSAJES POR MES' : 'MENSAJES POR HORA (2H)';
       document.getElementById('chartCaption').innerHTML = mode === 'month'
         ? '📈 Meses pico en rojo: <b>Octubre (6.033)</b> y <b>Junio (5.614)</b>. El más tranquilo: Abril (1.369).'
         : '🌙 Hora punta: <b>21:00–22:59 (6.577 msgs)</b>. Entre 01:00 y 06:59 se mandaron <b>2.058</b> mensajes.';
