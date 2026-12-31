@@ -312,7 +312,7 @@
     .poster-box {
       position: relative;
       width: 100%;
-      height: 230px;
+      aspect-ratio: 4 / 3;
       border: 3px solid #111111;
       border-radius: 8px;
       background: #111111;
@@ -322,7 +322,7 @@
       align-items: center;
       justify-content: center;
     }
-    .poster-box img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
+    .poster-box img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; display: block; }
 
     .poster-fallback {
       position: absolute;
@@ -637,7 +637,7 @@
     .photo-strip {
       position: relative;
       width: 100%;
-      height: 190px;
+      aspect-ratio: 4 / 3;
       border: var(--border);
       border-radius: 6px;
       background: #111111;
@@ -648,7 +648,7 @@
       justify-content: center;
       box-shadow: var(--shadow-sm);
     }
-    .photo-strip img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display:block; }
+    .photo-strip img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; display:block; }
     .strip-fallback {
       position: absolute;
       inset: 0;
@@ -794,7 +794,7 @@
       font-size: 10.5px;
       font-weight: 700;
     }
-    .sticker-ovr {
+    .sticker-ovr { white-space: nowrap;
       background: #111;
       color: #FFFDF9;
       padding: 1px 6px;
@@ -813,8 +813,8 @@
       gap: 8px;
     }
     .sticker-avatar {
-      width: 42px;
-      height: 42px;
+      width: 56px;
+      height: 56px;
       border: var(--border);
       border-radius: 4px;
       overflow: hidden;
@@ -965,7 +965,7 @@
       color: #FFFDF9;
     }
     .theme-1 .nav-btn.primary,
-    .theme-10 .nav-btn.primary {
+    .theme-9 .nav-btn.primary {
       background: var(--s-accent);
       color: #111111;
     }
@@ -1259,7 +1259,7 @@
             <p class="lead">Del cartel vetado por 27 € (<i>"prohibido divertirse"</i>) a tener web propia, bot y poema épico.</p>
           </div>
 
-          <div class="photo-strip" style="height:190px">
+          <div class="photo-strip">
             <img src="img/sergio.jpg" alt="Sergio" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="strip-fallback" style="display:none">
               <span style="font-size:34px">💘</span>
@@ -1880,7 +1880,7 @@ esperando que alguien le diga qué…</div>
       document.getElementById('chartTitle').textContent = mode === 'month' ? 'MENSAJES POR MES' : 'MENSAJES POR HORA (2H)';
       document.getElementById('chartCaption').innerHTML = mode === 'month'
         ? '📈 Meses pico en rojo: <b>Octubre (6.033)</b> y <b>Junio (5.614)</b>. El más tranquilo: Abril (1.369).'
-        : '🌙 Hora punta: <b>21:00–22:59 (6.577 msgs)</b>. Entre 01:00 y 06:59 se mandaron <b>2.058</b> mensajes.';
+        : '🌙 Hora punta: <b>22:00–23:59 (6.577 msgs)</b>, en rojo junto a las 14:00. Entre 01:00 y 06:59 se mandaron <b>2.058</b> mensajes.';
     }
 
     /* ============================
@@ -2137,15 +2137,13 @@ esperando que alguien le diga qué…</div>
           <span style="font-family:var(--font-mono);font-size:11.5px;font-weight:700">#${idx + 1} DEL CHAT · ${m.pos} · MEDIA ${m.ovr}</span>
           <button class="menu-btn" type="button" onclick="closeModal('fifaModal')">✕</button>
         </div>
-        <div style="display:flex;gap:12px;align-items:center">
-          <div class="sticker-avatar" style="width:64px;height:64px;font-size:34px">
-            <img src="${m.img}" alt="${m.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <span style="display:none;align-items:center;justify-content:center;width:100%;height:100%">${m.emoji}</span>
-          </div>
-          <div>
-            <div style="font-family:var(--font-display);font-size:24px;text-transform:uppercase;line-height:1">${m.name}</div>
-            <div style="font-family:var(--font-mono);font-size:11.5px;color:#555;margin-top:3px">${m.handle}</div>
-          </div>
+        <div style="border:2px solid #111;overflow:hidden;background:#ECE7DC">
+          <img src="${m.img}" alt="${m.name}" style="width:100%;height:280px;object-fit:cover;object-position:50% 30%;display:block" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <span style="display:none;align-items:center;justify-content:center;width:100%;height:280px;font-size:90px">${m.emoji}</span>
+        </div>
+        <div>
+          <div style="font-family:var(--font-display);font-size:28px;text-transform:uppercase;line-height:1">${m.name}</div>
+          <div style="font-family:var(--font-mono);font-size:11.5px;color:#555;margin-top:3px">${m.handle} · ${m.pos} · MEDIA ${m.ovr}</div>
         </div>
         <div class="chip-row">
           <span class="chip">${m.msgs.toLocaleString('es-ES')} MSGS (${m.pct}%)</span>
@@ -2338,7 +2336,8 @@ esperando que alguien le diga qué…</div>
       const idx = parseInt(document.getElementById('memberSelect').value, 10) || 0;
       const m = MEMBERS[idx];
       document.getElementById('sharePreview').innerHTML = `
-        <div style="font-family:var(--font-mono);font-size:11px;font-weight:700">#${idx + 1} DEL GRUPO // OVR ${m.ovr}</div>
+        <img src="${m.img}" alt="${m.name}" style="width:100%;height:190px;object-fit:cover;object-position:50% 30%;display:block;border:2px solid #111;margin-bottom:8px" onerror="this.style.display='none'" />
+        <div style="font-family:var(--font-mono);font-size:11px;font-weight:700">#${idx + 1} DEL GRUPO // MEDIA ${m.ovr}</div>
         <div style="font-family:var(--font-display);font-size:19px;text-transform:uppercase;margin:2px 0">${m.emoji} ${m.name}</div>
         <div style="font-weight:700">${m.tag}</div>
         <div style="color:#444;margin-top:3px">${m.msgs.toLocaleString('es-ES')} mensajes (${m.pct}%) · ${m.stickers} stickers · ${m.night} madrugada</div>
@@ -2362,10 +2361,11 @@ esperando que alguien le diga qué…</div>
       return y;
     }
 
-    function downloadPersonalCard() {
+    async function downloadPersonalCard() {
       const idx = parseInt(document.getElementById('memberSelect').value, 10) || 0;
       const m = MEMBERS[idx];
       const accent = BAND_COLORS[idx % BAND_COLORS.length];
+      const photo = await new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = m.img; });
       const c = document.createElement('canvas');
       c.width = 1080;
       c.height = 1350;
@@ -2409,18 +2409,27 @@ esperando que alguien le diga qué…</div>
       ctx.strokeRect(88, 178, 250, 148);
       ctx.fillStyle = '#111111';
       ctx.font = '700 24px monospace';
-      ctx.fillText(`#${idx + 1} · POS ${m.pos}`, 112, 218);
+      ctx.fillText(`#${idx + 1} · ${m.pos}`, 112, 218);
       ctx.font = '900 84px sans-serif';
       ctx.fillText(String(m.ovr), 112, 305);
 
-      // Emoji box on right
+      // Photo box on right (emoji fallback)
       ctx.fillStyle = '#111111';
-      ctx.fillRect(796, 186, 170, 148);
+      ctx.fillRect(726, 186, 252, 172);
       ctx.fillStyle = '#FFFDF9';
-      ctx.fillRect(788, 178, 170, 148);
-      ctx.strokeRect(788, 178, 170, 148);
-      ctx.font = '104px sans-serif';
-      ctx.fillText(m.emoji, 818, 288);
+      ctx.fillRect(718, 178, 252, 172);
+      if (photo) {
+        const scale = Math.max(252 / photo.width, 172 / photo.height);
+        const dw = photo.width * scale, dh = photo.height * scale;
+        ctx.save();
+        ctx.beginPath(); ctx.rect(718, 178, 252, 172); ctx.clip();
+        ctx.drawImage(photo, 718 + (252 - dw) / 2, 178 + (172 - dh) * 0.3, dw, dh);
+        ctx.restore();
+      } else {
+        ctx.font = '104px sans-serif';
+        ctx.fillText(m.emoji, 788, 300);
+      }
+      ctx.strokeRect(718, 178, 252, 172);
 
       // Name & Tag
       ctx.fillStyle = '#111111';
