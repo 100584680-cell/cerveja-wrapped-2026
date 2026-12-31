@@ -832,13 +832,15 @@
     .sticker-tag { font-size: 11px; color: #111; line-height: 1.28; }
     .sticker-foot {
       display: flex;
-      justify-content: space-between;
-      padding: 5px 8px;
+      flex-direction: column;
+      gap: 1px;
+      padding: 6px 8px;
       background: #F4EFE6;
       border-top: 1.5px solid #111;
       font-family: var(--font-mono);
-      font-size: 9.5px;
+      font-size: 10.5px;
       font-weight: 700;
+      line-height: 1.35;
     }
 
     /* Bar Tab Receipt */
@@ -1485,46 +1487,46 @@ esperando que alguien le diga qué…</div>
 
     const MEMBERS = [
       {
-        id: "nico", name: "Nico", handle: "nicopico🥸", emoji: "🥸", ovr: 97, pos: "MCO",
+        id: "nico", name: "Nico", handle: "nicopico🥸", emoji: "🥸", ovr: 97, pos: "EL 33% DEL CHAT",
         msgs: 12711, pct: 33.3, stickers: 597, night: 787, polls: 90,
         tag: "El 33% del Chat · 200+ Cubatas",
-        stats: ["FIE 99", "RAM 64", "SAL 01"],
+        stats: ["Fiesta 99", "RAM del PC 64", "Sal en huevos 01"],
         bio: "200 cubatas desde mayo, 64 GB de RAM, 1 cucharada de sal en 4 huevos, traicionado por un gato y metiéndose en maleteros por voluntad propia.",
         quote: "«¿Las webs inglesas usan biscuits en vez de cookies?» (20 sep, 5:12 AM)",
         img: "img/cromos/nico.jpg"
       },
       {
-        id: "dani", name: "Dani", handle: "Daniel", emoji: "💻", ovr: 93, pos: "ING",
+        id: "dani", name: "Dani", handle: "Daniel", emoji: "💻", ovr: 93, pos: "INGENIERO IA",
         msgs: 4532, pct: 11.9, stickers: 168, night: 237, polls: 16,
         tag: "Fantasma de Aula & Gemini Pro",
-        stats: ["IA 99", "MAD 88", "CL 01"],
+        stats: ["IA 99", "Madrugar 88", "Ir a clase 01"],
         bio: "No pisa clase ni medio día («vuelve a clase» -> «no»), pide Fortnite a las 10:09 AM, deja 260 diapositivas para las 22:53, gasta 25 €/mes en IA y programó la web de Sergio y este Wrapped.",
         quote: "«Ojalá salga el PSOE de nuevo para decir +4 añitos» (8 nov)",
         img: "img/cromos/dani.jpg"
       },
       {
-        id: "imanol", name: "Imanol", handle: "Ima🎺nol⛹️", emoji: "🎺", ovr: 90, pos: "COR",
+        id: "imanol", name: "Imanol", handle: "Ima🎺nol⛹️", emoji: "🎺", ovr: 90, pos: "CORREA DE ORO",
         msgs: 3392, pct: 8.9, stickers: 256, night: 167, polls: 9,
         tag: "Correa de Oro · Carnet Express",
-        stats: ["TRO 95", "COR 99", "WC 32"],
+        stats: ["Trompeta 95", "Correa 99", "Baño post-toros 32"],
         bio: "Insinuador, especulador y correa de oro. 32 visitas al baño post-toros, cronometrando trompeta en el YPT y estrenando coche el día del atropello en esCuéllar.",
         quote: "«He cagado (cifras reales) 32 veces en dos días, ninguna sólida» (6 sep)",
         img: "img/cromos/imanol.jpg"
       },
       {
-        id: "nicolas", name: "Nicolás", handle: "El Rallado", emoji: "🧱", ovr: 89, pos: "BUR",
+        id: "nicolas", name: "Nicolás", handle: "El Rallado", emoji: "🧱", ovr: 89, pos: "BURGOS",
         msgs: 2808, pct: 7.4, stickers: 63, night: 143, polls: 2,
         tag: "Exiliado en Burgos · Autoescuela",
-        stats: ["VIN 94", "CAD 10", "OBR 91"],
+        stats: ["Vino 94", "AutoCAD 10", "Mirar obras 91"],
         bio: "Odia AutoCAD y 120 piedras, entra a Geología faltando 5 min, saca 9 y 10 bebiendo vino y mira cómo trabajan en obra como el final boss de los jubilados.",
         quote: "«Vagabundo antes que trabajador» (21 oct)",
         img: "img/cromos/nicolas.jpg"
       },
       {
-        id: "vasil", name: "Vasil", handle: "Vasil", emoji: "🇧🇬", ovr: 88, pos: "ADM",
+        id: "vasil", name: "Vasil", handle: "Vasil", emoji: "🇧🇬", ovr: 88, pos: "ADMIN",
         msgs: 2223, pct: 5.8, stickers: 107, night: 44, polls: 1,
         tag: "Único Admin · Copiador Élite",
-        stats: ["COP 99", "ORT 14", "VOL 92"],
+        stats: ["Copiar 99", "Ortografía 14", "Volar en capea 92"],
         bio: "30 faltas en abril ('las gasto antes de la extra'), aprueba sin saber el tema activando el 'Vasil del pasado' y voló en la capea por salvar a Yeray.",
         quote: "«O paráis o en este grupo empiezo a poder hablar solo yo» (30 nov)",
         img: "img/cromos/vasil.jpg"
@@ -1533,7 +1535,7 @@ esperando que alguien le diga qué…</div>
         id: "pedro", name: "Pedro", handle: "Pedro 🏀", emoji: "🎧", ovr: 87, pos: "DJ",
         msgs: 2029, pct: 5.3, stickers: 67, night: 306, polls: 2,
         tag: "DJ con Mesa Real · 0 Patatero",
-        stats: ["DJ 93", "NOC 96", "FOR 99"],
+        stats: ["DJ 93", "Nocturno 96", "Fortasec 99"],
         bio: "2º mayor búho nocturno (306 msgs de madrugada), +0,47 en Física, chantajista de salsa de pepinillos y superviviente sin Fortasec en Fuentesaúco.",
         quote: "«Te falta multiverso para correr, ¿me escuchas?» (3 oct)",
         img: "img/cromos/pedro.jpg"
@@ -1542,16 +1544,16 @@ esperando que alguien le diga qué…</div>
         id: "sergio", name: "Sergio", handle: "Sergio nazario", emoji: "🍳", ovr: 91, pos: "MVP",
         msgs: 1886, pct: 4.9, stickers: 217, night: 79, polls: 2,
         tag: "Opción 4 en 97 Encuestas · Token",
-        stats: ["ENC 99", "TOK 98", "MEM 05"],
+        stats: ["Encuestas 99", "Token Fortnite 98", "Memoria 05"],
         bio: "Billete falso de 100 € en Año Nuevo, peligro al volante, único con el Token del Fortnite, protagonista de su propia web y musa del poema épico de Abel.",
         quote: "«¿Quién hostias te escribe un correo en big 2026?» (1 dic)",
         img: "img/cromos/sergio.jpg"
       },
       {
-        id: "jairo", name: "Jairo", handle: "Jairo", emoji: "🐑", ovr: 86, pos: "SAL",
+        id: "jairo", name: "Jairo", handle: "Jairo", emoji: "🐑", ovr: 86, pos: "SALAMANCA",
         msgs: 1784, pct: 4.7, stickers: 149, night: 46, polls: 1,
         tag: "Salamanca Prime · Velada 7",
-        stats: ["NOV 95", "BIN 92", "KEB 96"],
+        stats: ["Novatadas 95", "Bingo 92", "Kebab 96"],
         bio: "Pitufo, oveja y pijo en las novatadas, descubridor del kebab con portero a las 6 AM, rey del bingo salmantino y aspirante a la Velada del Año 7 contra Sergio.",
         quote: "«Acabo de entrar a un kebab que tenía portero» (30 oct, 5:58 AM)",
         img: "img/cromos/jairo.jpg"
@@ -1560,43 +1562,43 @@ esperando que alguien le diga qué…</div>
         id: "david", name: "David", handle: "David 🏀", emoji: "🌾", ovr: 87, pos: "UVA",
         msgs: 1772, pct: 4.6, stickers: 196, night: 85, polls: 2,
         tag: "El Extraordinario · Batman Panchitero",
-        stats: ["YPT 91", "EXT 99", "INT 08"],
+        stats: ["Estudio UVa 91", "Extraordinaria 99", "Integrales 08"],
         bio: "50h de estudio para la UVa, teórico tras año y medio y superviviente de la vaca del 7N. Desde septiembre, lore oficial: su fetiche con las panchas le convirtió en el dedeapanchas del grupo, patrullando de noche como el Batman panchitero (1 dic).",
         quote: "«Yo sé hacer integrales triples, pero no sé integrar» (21 dic)",
         img: "img/cromos/david.jpg"
       },
       {
-        id: "jose", name: "Jose", handle: "Jose 🏀", emoji: "🚜", ovr: 86, pos: "FEU",
+        id: "jose", name: "Jose", handle: "Jose 🏀", emoji: "🚜", ovr: 86, pos: "EL FEUDO",
         msgs: 1713, pct: 4.5, stickers: 24, night: 42, polls: 1,
         tag: "El Feudo · Peugeot 309 Offroad",
-        stats: ["309 98", "LEÑ 95", "IA 00"],
+        stats: ["Peugeot 309 98", "Leña 95", "IA 00"],
         bio: "Dueño del 309 todoterreno, salvador de Imanol en Cobos, enemigo jurado de las apps de móvil, 60 años de edad musical y único inmune a la IA.",
         quote: "«Os vais a quedar todos sin trabajo menos yo» (21 oct)",
         img: "img/cromos/jose.jpg"
       },
       {
-        id: "yeray", name: "Yeray", handle: "Yeriiii", emoji: "🏛️", ovr: 85, pos: "POL",
+        id: "yeray", name: "Yeray", handle: "Yeriiii", emoji: "🏛️", ovr: 85, pos: "POLÍTICAS",
         msgs: 1496, pct: 3.9, stickers: 136, night: 40, polls: 2,
         tag: "Diputado Honorífico · Bono Cultural",
-        stats: ["HUE 99", "TOR 97", "CL 12"],
+        stats: ["Huelgas 99", "Toros 97", "Ir a clase 12"],
         bio: "Puros y abono en la plaza hasta que le pusieron municipales en la puerta, 66 años musicales y maestro del escaqueo por huelga. Su gran causa política de 2026: que el Bono Cultural cubriera también las putas, porque «es cultura» y Ábalos se había gastado la partida (25 mar).",
         quote: "«Estudiar en mi carrera es opcional, de hecho está mal visto» (9 oct)",
         img: "img/cromos/yeray.jpg"
       },
       {
-        id: "abel", name: "Abel", handle: "Abel Hijo de Ángela", emoji: "☕", ovr: 84, pos: "POE",
+        id: "abel", name: "Abel", handle: "Abel Hijo de Ángela", emoji: "☕", ovr: 84, pos: "POETA",
         msgs: 1022, pct: 2.7, stickers: 16, night: 43, polls: 3,
         tag: "Poeta del Grupo · Café & Curro",
-        stats: ["CUR 96", "CAF 94", "POE 99"],
+        stats: ["Currar 96", "Café 94", "Poesía 99"],
         bio: "El único que curra de verdad mientras los demás vuelven a las 7:57 AM, devoto del café mañanero, fan del Estival +18 y autor del poema inmortal de Sergio.",
         quote: "«En la cueva del teclado vive Sergio, rey sin sol…» (28 dic)",
         img: "img/cromos/abel.jpg"
       },
       {
-        id: "pablo", name: "Pablo", handle: "Pablo 010", emoji: "📚", ovr: 83, pos: "LIT",
+        id: "pablo", name: "Pablo", handle: "Pablo 010", emoji: "📚", ovr: 83, pos: "LECTOR",
         msgs: 682, pct: 1.8, stickers: 18, night: 39, polls: 0,
         tag: "Lector Feminista · 30 Años Musicales",
-        stats: ["LIT 95", "STK 89", "PRE 99"],
+        stats: ["Literatura 95", "Stickers 89", "Prepuversario 99"],
         bio: "Se queda en casa leyendo literatura feminista, celebró su prepuversario en noviembre, tiene 30 años musicales y sufrió los stickers con audio en clase.",
         quote: "«Me he quedado en casa leyendo literatura feminista» (1 nov)",
         img: "img/cromos/pablo.jpg"
@@ -1605,7 +1607,7 @@ esperando que alguien le diga qué…</div>
         id: "meta", name: "Meta AI", handle: "Invitado Especial", emoji: "🤖", ovr: 99, pos: "BOT",
         msgs: 121, pct: 0.3, stickers: 0, night: 0, polls: 0,
         tag: "CARTA SECRETA · 121 Mensajes",
-        stats: ["TXT 99", "HUM 04", "RIP 26"],
+        stats: ["Texto 99", "Humor 04", "Desaparecer 26"],
         bio: "Entró en junio para puntuar cartas FIFA, dar sermones legales y ser invocada por todo el grupo hasta que desapareció misteriosamente del chat.",
         quote: "«La nota de Pedro depende de su rendimiento, no de su religión» (21 jun)",
         img: "img/cromos/meta.jpg"
@@ -2117,7 +2119,7 @@ esperando que alguien le diga qué…</div>
         <div class="sticker-card" onclick="openFifaModal(${i})">
           <div class="sticker-band" style="background:${band}">
             <span>#${i + 1} · ${m.pos}</span>
-            <span class="sticker-ovr">${m.ovr}</span>
+            <span class="sticker-ovr">MEDIA ${m.ovr}</span>
           </div>
           <div class="sticker-body">
             <div class="sticker-head">
@@ -2147,7 +2149,7 @@ esperando que alguien le diga qué…</div>
       const band = BAND_COLORS[idx % BAND_COLORS.length];
       document.getElementById('fifaModalContent').innerHTML = `
         <div style="display:flex;justify-content:space-between;align-items:center;background:${band};border:2px solid #111;padding:8px 10px">
-          <span style="font-family:var(--font-mono);font-size:11.5px;font-weight:700">#${idx + 1} DEL CHAT · POS ${m.pos} · OVR ${m.ovr}</span>
+          <span style="font-family:var(--font-mono);font-size:11.5px;font-weight:700">#${idx + 1} DEL CHAT · ${m.pos} · MEDIA ${m.ovr}</span>
           <button class="menu-btn" type="button" onclick="closeModal('fifaModal')">✕</button>
         </div>
         <div style="display:flex;gap:12px;align-items:center">
